@@ -1,10 +1,11 @@
 export const SITE_CONFIG = {
   siteName: 'LA Event Staging & Tent Guide',
-  siteUrl: 'https://laeventstagingguide.pages.dev',
-  // Paste your live Stripe Payment Link for the $199/mo Featured Warehouse plan here:
-  STRIPE_FEATURED_CHECKOUT_URL: 'https://buy.stripe.com/configure-your-featured-warehouse-link',
-  // Paste your live Formspree or Cloudflare Pages Function endpoint here:
-  RFQ_FORM_ENDPOINT: 'https://formspree.io/f/configure-your-rfq-endpoint',
+  siteUrl: 'https://laeventstaging.com',
+  // Optional: paste your live Stripe Payment Link for the $199/mo Featured Warehouse plan here.
+  // When empty, /get-featured/ routes inquiries straight to /api/rfq with inquiryType="featured_slot_199".
+  STRIPE_FEATURED_CHECKOUT_URL: '',
+  // Native zero-cost Cloudflare Pages Function (functions/api/rfq.js):
+  RFQ_FORM_ENDPOINT: '/api/rfq',
   featuredMonthlyPrice: 199,
   featuredSlotsPerCategory: 3,
   partnerPhotography: {

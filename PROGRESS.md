@@ -18,9 +18,11 @@ Build a zero-framework, static B2B directory and interactive cost-estimator site
 24 / 20+ (24/24 live HTTP 200 on 2026-12-27; zero fabricated companies or `555-` numbers)
 
 ## Known Constraints
-- Replace `STRIPE_FEATURED_CHECKOUT_URL`, `RFQ_FORM_ENDPOINT`, and `siteUrl` in `config.mjs` with live production endpoints before connecting to Cloudflare Pages
-- Monthly GitHub Actions workflow requires standard `GITHUB_TOKEN` PR permissions (already declared in `.github/workflows/monthly-verify.yml`)
+- `siteUrl` is configured to `https://laeventstaging.com` (update in `config.mjs` if registering a different `.com` domain)
+- Native `/api/rfq` Pages Function (`functions/api/rfq.js`) requires `RESEND_API_KEY` + `NOTIFY_EMAIL` (or `WEB3FORMS_ACCESS_KEY`) in Cloudflare Pages Environment Variables
+- `STRIPE_FEATURED_CHECKOUT_URL` is intentionally empty until a live Stripe Payment Link is created; `/get-featured/` routes cleanly to `/api/rfq` (`inquiryType: "featured_slot_199"`) with zero broken links
 
 ## Next
-- Connect repository to Cloudflare Pages (`Build command: node build.mjs`, `Build output directory: dist`)
-- Paste live Stripe `$199/mo` payment link and Formspree/Pages Function endpoint in `config.mjs`
+- Connect `kyleespeleta/la-event-rentals-guide` in Cloudflare Pages (`Build command: node build.mjs`, `Build output directory: dist`)
+- Add `RESEND_API_KEY` and `NOTIFY_EMAIL` in Cloudflare Pages → Settings → Environment Variables
+- Attach custom domain and submit `sitemap.xml` in Google Search Console

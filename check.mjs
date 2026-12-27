@@ -37,6 +37,7 @@ const PLACEHOLDER_TOKENS = [
   'Lorem ipsum',
   'example.com',
   '[Insert',
+  'configure-your-',
 ];
 
 const REQUIRED_CATEGORIES = ['tents', 'staging', 'lighting-av', 'props-scenic'];

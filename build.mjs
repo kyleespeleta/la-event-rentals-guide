@@ -614,6 +614,11 @@ function buildHomepage(vendors, latestCheck) {
             <h3>Send Spec to LA Warehouses (Direct RFQ)</h3>
             <p class="vendor-notes" style="margin-bottom: 12px;">Your calculated tent, stage, surface, and power spec auto-fills below. Submit to route to featured LA County warehouses or copy the text block directly into your own vendor emails.</p>
             <form action="${escapeHtml(SITE_CONFIG.RFQ_FORM_ENDPOINT)}" method="POST" class="rfq-grid">
+              <input type="hidden" name="inquiryType" value="planner_rfq">
+              <div class="hp-field" aria-hidden="true">
+                <label for="rfq-hp">Leave this field empty</label>
+                <input id="rfq-hp" name="website_url" type="text" tabindex="-1" autocomplete="off">
+              </div>
               <div>
                 <label class="field-label" for="rfq-name">Your Name</label>
                 <input id="rfq-name" name="name" type="text" required placeholder="Alex Rivera">
@@ -911,6 +916,17 @@ function buildCategoryPage(cat, allVendors, latestCheck) {
 }
 
 function buildGetFeaturedPage(vendors, latestCheck) {
+  const hasStripeLink = Boolean(
+    SITE_CONFIG.STRIPE_FEATURED_CHECKOUT_URL &&
+      SITE_CONFIG.STRIPE_FEATURED_CHECKOUT_URL.trim()
+  );
+  const primaryCtaHtml = hasStripeLink
+    ? `<a class="btn btn-primary" href="${escapeHtml(SITE_CONFIG.STRIPE_FEATURED_CHECKOUT_URL)}" target="_blank" rel="noopener">Subscribe via Stripe ($${SITE_CONFIG.featuredMonthlyPrice}/mo) &rarr;</a>`
+    : `<a class="btn btn-primary" href="#featured-onboarding">Claim a Featured Slot ($${SITE_CONFIG.featuredMonthlyPrice}/mo) &rarr;</a>`;
+  const billingNote = hasStripeLink
+    ? 'Billed monthly via Stripe. Cancel anytime from your Stripe receipt link. No long-term agency retainers or per-lead markups.'
+    : 'Flat monthly billing via Stripe invoice once your LA County warehouse slot is confirmed. Cancel anytime—no retainers or per-lead markups.';
+
   const bodyHtml = `
     <section class="hero">
       <div class="container">
@@ -926,7 +942,7 @@ function buildGetFeaturedPage(vendors, latestCheck) {
           <div class="panel">
             <span class="badge verified">Verified Warehouse Tier</span>
             <div class="price-figure">$${SITE_CONFIG.featuredMonthlyPrice}<span style="font-size:1rem;color:var(--muted);font-weight:400;"> / month flat</span></div>
-            <p class="vendor-notes" style="margin-bottom: 14px;">Billed monthly via Stripe. Cancel anytime from your Stripe receipt link. No long-term agency retainers or per-lead markups.</p>
+            <p class="vendor-notes" style="margin-bottom: 14px;">${escapeHtml(billingNote)}</p>
 
             <h3>What Is Included</h3>
             <ul class="cap-list" style="margin-bottom: 16px;">
@@ -944,16 +960,20 @@ function buildGetFeaturedPage(vendors, latestCheck) {
             </ul>
 
             <div class="btn-row">
-              <a class="btn btn-primary" href="${escapeHtml(SITE_CONFIG.STRIPE_FEATURED_CHECKOUT_URL)}" target="_blank" rel="noopener">Subscribe via Stripe ($${SITE_CONFIG.featuredMonthlyPrice}/mo) &rarr;</a>
+              ${primaryCtaHtml}
               <a class="btn btn-secondary" href="/#directory">View Live Directory</a>
             </div>
           </div>
 
-          <div class="panel">
-            <h2>Warehouse Onboarding (3 Fields)</h2>
-            <p class="vendor-notes" style="margin-bottom: 16px;">After completing Stripe checkout—or to confirm open slot availability in your category first—submit your warehouse details below.</p>
+          <div class="panel" id="featured-onboarding">
+            <h2>Claim a Featured Slot &mdash; $${SITE_CONFIG.featuredMonthlyPrice}/mo</h2>
+            <p class="vendor-notes" style="margin-bottom: 16px;">Submit your LA County warehouse details below to confirm open category slot availability and activate direct RFQ routing.</p>
             <form action="${escapeHtml(SITE_CONFIG.RFQ_FORM_ENDPOINT)}" method="POST">
-              <input type="hidden" name="form_type" value="featured_warehouse_onboarding">
+              <input type="hidden" name="inquiryType" value="featured_slot_199">
+              <div class="hp-field" aria-hidden="true">
+                <label for="feat-hp">Leave this field empty</label>
+                <input id="feat-hp" name="website_url" type="text" tabindex="-1" autocomplete="off">
+              </div>
               <div class="form-group">
                 <label class="field-label" for="feat-company">Warehouse / Company Name</label>
                 <input id="feat-company" name="warehouse_name" type="text" required placeholder="Exact legal or DBA name in LA County">
@@ -972,7 +992,7 @@ function buildGetFeaturedPage(vendors, latestCheck) {
                 <input id="feat-email" name="contact_email" type="email" required placeholder="quotes@yourwarehouse.com">
               </div>
               <div class="btn-row" style="margin-top: 16px;">
-                <button type="submit" class="btn btn-primary">Submit Onboarding Info</button>
+                <button type="submit" class="btn btn-primary">Claim Featured Slot ($${SITE_CONFIG.featuredMonthlyPrice}/mo)</button>
               </div>
             </form>
           </div>

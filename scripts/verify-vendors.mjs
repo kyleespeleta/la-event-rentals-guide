@@ -26,7 +26,13 @@ async function probeUrl(url, timeoutMs = 15000) {
         },
       });
       clearTimeout(timer);
-      return { status: res.status, finalUrl: res.url, error: null };
+      const result = { status: res.status, finalUrl: res.url, error: null };
+      try {
+        await res.body?.cancel();
+      } catch {
+        // ignore stream cancel errors
+      }
+      return result;
     } catch (err) {
       clearTimeout(timer);
       if (attempt === 2) {

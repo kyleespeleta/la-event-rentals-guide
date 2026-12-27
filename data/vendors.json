@@ -254,24 +254,23 @@
     "httpStatus": 200
   },
   {
-    "id": "all-valley-party-rentals",
-    "name": "All Valley Party Rentals",
+    "id": "steeldeck-inc",
+    "name": "Steeldeck, Inc.",
     "categories": [
-      "tents",
       "staging"
     ],
-    "region": "San Fernando Valley",
-    "address": "10241 Woodley Ave, North Hills, CA 91343",
-    "phone": "(818) 891-3676",
-    "website": "https://allvalleypartyrentals.com/",
-    "foundedOrScale": "North Hills commercial warehouse",
+    "region": "South Bay / Harbor",
+    "address": "13147 S Western Ave, Gardena, CA 90249",
+    "phone": "(323) 290-2100",
+    "website": "https://steeldeck.com/",
+    "foundedOrScale": "Los Angeles staging manufacturer & rental headquarters",
     "capabilities": [
-      "Canopy tents and shade structures",
-      "White, wood, and checkered dance floors",
-      "Modular stage risers with steps and skirting",
-      "San Fernando Valley and Burbank delivery fleet"
+      "Modular Steeldeck stage platforms and custom curved risers",
+      "Engineered seating tiers, rolling risers, and camera platforms",
+      "ADA ramps, stair units, and code-compliant guardrails",
+      "Direct factory rental stock from Gardena loading dock"
     ],
-    "notes": "San Fernando Valley rental yard supplying staging, dance floors, and tenting across SFV, Glendale, and Burbank.",
+    "notes": "Gardena staging headquarters supplying heavy-duty modular decks for corporate keynotes, concerts, and studio productions.",
     "featured": false,
     "lastChecked": "2026-12-27",
     "httpStatus": 200
@@ -351,17 +350,17 @@
       "lighting-av"
     ],
     "region": "Burbank / NoHo",
-    "address": "722 Thompson Ave, Glendale, CA 91201",
+    "address": "5435 W San Fernando Rd, Los Angeles, CA 90039",
     "phone": "(310) 837-3204",
     "website": "https://kineticlighting.com/",
     "foundedOrScale": "Operating since 1996",
     "capabilities": [
-      "Theatrical and corporate LED lighting rentals",
-      "Truss towers, rigging gear, and DMX control",
+      "Corporate, exhibit, and live-event LED lighting rentals",
+      "Truss towers, rigging gear, and DMX control consoles",
       "Wireless battery uplighting for historic venues",
-      "Show prep, testing, and Glendale dock pickup"
+      "Show prep, testing, and San Fernando Rd dock pickup"
     ],
-    "notes": "Glendale/Burbank-corridor lighting and rigging rental house serving corporate conferences, museums, and studios.",
+    "notes": "Burbank/Glendale-corridor lighting and rigging warehouse serving corporate conferences, museums, and studios.",
     "featured": false,
     "lastChecked": "2026-12-27",
     "httpStatus": 200
@@ -390,45 +389,46 @@
     "httpStatus": 200
   },
   {
-    "id": "orlans-avl",
-    "name": "Orlans AVL",
+    "id": "wova-event-technology",
+    "name": "WOVA (World of Video & Audio)",
     "categories": [
-      "lighting-av"
+      "lighting-av",
+      "staging"
     ],
     "region": "Westside / Central LA",
-    "address": "Los Angeles, CA 90039 (Atwater Village dispatch; full dock address on booking)",
-    "phone": "(323) 810-4999",
-    "website": "https://www.orlansaudio.com/",
-    "foundedOrScale": "Central LA AV & lighting inventory",
+    "address": "5148 W Washington Blvd, Los Angeles, CA 90016",
+    "phone": "(310) 659-5959",
+    "website": "https://wova.com/",
+    "foundedOrScale": "Operating in Los Angeles since 1982",
     "capabilities": [
-      "QSC, Shure, and Dynacord PA sound systems",
-      "Wireless LED uplights, PARs, and DMX controllers",
-      "Box truss structures and podium AV packages",
-      "Same-week delivery and setup in Central LA"
+      "Indoor/outdoor LED video walls and laser projection",
+      "Corporate keynote audio, wireless mics, and mixers",
+      "Rigging, box truss, and stage lighting packages",
+      "Full-service LA Basin delivery and show technicians"
     ],
-    "notes": "Central LA audio, video, and lighting rental supplier for corporate panels, receptions, and outdoor activations.",
+    "notes": "Mid-City Los Angeles AV, lighting, and rigging warehouse serving corporate meetings, galas, and red-carpet builds.",
     "featured": false,
     "lastChecked": "2026-12-27",
     "httpStatus": 200
   },
   {
-    "id": "los-angeles-temporary-power",
-    "name": "Los Angeles Temporary Power",
+    "id": "warner-bros-property-dept",
+    "name": "Warner Bros. Property Department",
     "categories": [
-      "lighting-av"
+      "props-scenic"
     ],
-    "region": "Westside / Central LA",
-    "address": "5617 Hollywood Blvd, Los Angeles, CA 90028",
-    "phone": "(818) 463-2446",
-    "website": "https://losangelestemppower.com/",
-    "foundedOrScale": "Hollywood temporary power & generator fleet",
+    "region": "Burbank / NoHo",
+    "address": "4000 Warner Blvd, Bldg 30, Burbank, CA 91522",
+    "phone": "(818) 954-2181",
+    "website": "https://property.warnerbros.com/",
+    "foundedOrScale": "Major Burbank studio lot property warehouse",
     "capabilities": [
-      "Quiet sound-attenuated event and film generators",
-      "Temporary power poles and cam-lock distribution",
-      "Site lighting towers and cable ramp runs",
-      "Permit coordination and rapid Hollywood/Central LA dispatch"
+      "Modern, mid-century, industrial, and period furniture",
+      "Practical lighting fixtures, artwork, and set dressing",
+      "Online searchable catalog with set-list pulls",
+      "Studio lot dock pickup and commercial COI billing"
     ],
-    "notes": "Dedicated temporary power supplier for outdoor lots, studio locations, and non-venue corporate builds across LA.",
+    "notes": "Burbank studio property house renting furniture, lighting fixtures, and scenic pieces to productions and corporate events.",
     "featured": false,
     "lastChecked": "2026-12-27",
     "httpStatus": 200

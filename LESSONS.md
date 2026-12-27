@@ -9,3 +9,4 @@
 7. **Placeholder Hygiene:** `check.mjs` must reject `TODO`, `Lorem ipsum`, `example.com`, and `[Insert` in `data/vendors.json` and `dist/`. Note: configurable endpoint placeholders in `config.mjs` must never use `example.com`.
 8. **Human Approval Gate on Automated Health Checks:** Monthly verification opens a Pull Request rather than force-pushing directly to `main`, especially if any vendor URL goes dead.
 9. **Stop-After-Two Rule:** If the same check fails twice in a row after two distinct fixes, log root cause and state in `LOOP_LOG.md` and pause for human review.
+10. **Drain or Cancel `fetch()` Bodies:** Always call `await res.body?.cancel()` in Node HTTP health-check loops so unread keep-alive sockets never hang CLI or GitHub Actions exits.

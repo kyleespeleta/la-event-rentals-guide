@@ -2,26 +2,34 @@
 
 Zero-framework static B2B directory and interactive tent, stage, and whisper-generator sizing calculator for Los Angeles County corporate event planners and production managers.
 
-## Configure Stripe & RFQ Endpoints (2 Lines in `config.mjs`)
+## Configure Domain & Optional Stripe Link (`config.mjs`)
 
-Edit `config.mjs` and replace these two constants before deploying:
+- `siteUrl` is set to `https://laeventstaging.com` (update in `config.mjs` if you register a different `.com` domain so `sitemap.xml` and `<link rel="canonical">` match on Day 1).
+- `RFQ_FORM_ENDPOINT` is wired to `/api/rfq` (native zero-cost Cloudflare Pages Function in `functions/api/rfq.js`).
+- `STRIPE_FEATURED_CHECKOUT_URL` defaults to `''` so `/get-featured/` submits `inquiryType: "featured_slot_199"` directly through `/api/rfq` with zero broken placeholder links. When you create a `$199/mo` Stripe Payment Link, paste it into `STRIPE_FEATURED_CHECKOUT_URL` in `config.mjs` and push.
 
-```js
-STRIPE_FEATURED_CHECKOUT_URL: 'https://buy.stripe.com/your-live-199-monthly-link',
-RFQ_FORM_ENDPOINT: 'https://formspree.io/f/your-live-form-id',
-```
+## Cloudflare Pages Environment Variables (Zero-Cost Email Forwarding)
 
-(Also update `siteUrl` in `config.mjs` once your custom domain is mapped on Cloudflare Pages.)
+In **Cloudflare Pages → Settings → Environment Variables** (Production), add:
 
-## Deploy to Cloudflare Pages (4 Commands)
+1. `RESEND_API_KEY` — free Resend API key
+2. `NOTIFY_EMAIL` — your inbox email address where planner RFQs and Featured Slot inquiries are delivered
+
+Optional:
+- `RESEND_FROM_EMAIL` — verified sender address (defaults to `LA Event Staging Guide <onboarding@resend.dev>`)
+- `WEB3FORMS_ACCESS_KEY` — automatic fallback if you prefer Web3Forms instead of Resend
+
+## Deploy to Cloudflare Pages
 
 ```bash
-git init && git add . && git commit -m "Initial build: LA Event Staging & Tent Guide"
-git branch -M main && git remote add origin https://github.com/<YOUR_USER>/la-event-rentals-guide.git
-git push -u origin main
+git clone https://github.com/kyleespeleta/la-event-rentals-guide.git
+cd la-event-rentals-guide && npm install
+node build.mjs && npm test
 # In Cloudflare Pages -> Workers & Pages -> Create -> Pages -> Connect to Git:
-# Build command: node build.mjs | Build output directory: dist
+# Repo: kyleespeleta/la-event-rentals-guide | Build command: node build.mjs | Build output directory: dist
 ```
+
+Cloudflare Pages automatically detects and deploys `functions/api/rfq.js` at `/api/rfq` alongside the static `dist/` output.
 
 ## Local Build & Verification
 
@@ -32,7 +40,7 @@ npm test
 ```
 
 - `node build.mjs` compiles all 6 static pages, CSS, vanilla JS, `sitemap.xml`, `robots.txt`, and `_headers` into `dist/`.
-- `npm test` (`node check.mjs`) verifies all 24 real LA vendors, SEO tags, JSON-LD validity, zero banned AI-slop copy, form `<label>` accessibility, internal links, mobile/desktop zero-overflow rendering (`390x844` and `1440x900`), and live interactive calculator state updates in Playwright, writing QA screenshots to `artifacts/qa-mobile.png` and `artifacts/qa-desktop.png`.
+- `npm test` (`node check.mjs`) verifies all 24 real LA warehouses, `functions/api/rfq.js` honeypot/validation logic, SEO tags, JSON-LD validity, zero banned AI-slop copy, zero placeholder URLs, form `<label>` accessibility, internal links, mobile/desktop zero-overflow rendering (`390x844` and `1440x900`), and live interactive calculator state updates in Playwright (`artifacts/qa-mobile.png`, `artifacts/qa-desktop.png`).
 - `npm run verify:vendors` (`node scripts/verify-vendors.mjs`) runs live HTTP status checks across every vendor in `data/vendors.json` and writes `artifacts/vendor-health-report.md`.
 
 ## Automated Monthly Health Check
