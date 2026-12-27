@@ -1,0 +1,89 @@
+name: Monthly Vendor Verification
+
+on:
+  schedule:
+    # Runs at 10:00 UTC on the 1st of every month
+    - cron: '0 10 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  verify-and-open-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Audit live vendor HTTP statuses
+        id: verify_vendors
+        run: node scripts/verify-vendors.mjs
+
+      - name: Build static site and run deterministic check.mjs
+        id: check_site
+        continue-on-error: true
+        run: node build.mjs && node check.mjs
+
+      - name: Open Pull Request for human approval (never force-push to main)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEAD_COUNT: ${{ steps.verify_vendors.outputs.dead_count }}
+          CHECKED_DATE: ${{ steps.verify_vendors.outputs.checked_date }}
+          CHECK_OUTCOME: ${{ steps.check_site.outcome }}
+        run: |
+          BRANCH="chore/monthly-vendor-verify-${CHECKED_DATE}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --quiet data/vendors.json; then
+            echo "No changes in data/vendors.json."
+            exit 0
+          fi
+
+          git checkout -B "$BRANCH"
+          git add data/vendors.json
+          git commit -m "chore: monthly vendor HTTP verification (${CHECKED_DATE})"
+          git push --force-with-lease origin "$BRANCH"
+
+          if [ "$DEAD_COUNT" -gt 0 ] || [ "$CHECK_OUTCOME" != "success" ]; then
+            TITLE="REVIEW REQUIRED: Monthly Vendor Audit (${CHECKED_DATE}) — ${DEAD_COUNT} dead URL(s)"
+          else
+            TITLE="chore: Monthly Vendor Audit (${CHECKED_DATE}) — All checks green"
+          fi
+
+          {
+            echo "Automated monthly HTTP verification run on **${CHECKED_DATE}**."
+            echo ""
+            echo "- \`node build.mjs && node check.mjs\`: **${CHECK_OUTCOME}**"
+            echo "- Dead / unreachable vendor URLs: **${DEAD_COUNT}**"
+            echo ""
+            echo "> Human approval gate: Changes are opened as a Pull Request and never pushed directly to \`main\`."
+            echo ""
+            cat artifacts/vendor-health-report.md
+          } > /tmp/pr-body.md
+
+          if gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number' | grep -q '[0-9]'; then
+            gh pr edit "$BRANCH" --title "$TITLE" --body-file /tmp/pr-body.md
+          else
+            gh pr create --base main --head "$BRANCH" --title "$TITLE" --body-file /tmp/pr-body.md
+          fi
+
+      - name: Fail workflow if check.mjs failed (PR remains open for manual fix)
+        if: steps.check_site.outcome != 'success'
+        run: |
+          echo "check.mjs failed (dead vendor URL or regression). Inspect the opened PR before merging."
+          exit 1

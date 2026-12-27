@@ -1,0 +1,15 @@
+{
+  "name": "la-event-rentals-guide",
+  "version": "1.0.0",
+  "description": "LA Event Staging & Tent Guide — zero-framework static B2B directory and interactive sizing/cost calculator for Los Angeles corporate event planners and production managers.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node check.mjs",
+    "verify:vendors": "node scripts/verify-vendors.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.52.0"
+  }
+}

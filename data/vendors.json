@@ -1,0 +1,546 @@
+[
+  {
+    "id": "modern-party-rentals",
+    "name": "Modern Party Rentals",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "San Fernando Valley",
+    "address": "19507 Business Center Dr, Northridge, CA 91324",
+    "phone": "(818) 717-8997",
+    "website": "https://www.modernpartyrentals.com/",
+    "foundedOrScale": "Family-owned since 1999",
+    "capabilities": [
+      "Frame tents and commercial canopies",
+      "Black modular staging and risers",
+      "Indoor/outdoor dance floors",
+      "Patio heaters and convention equipment"
+    ],
+    "notes": "Northridge warehouse serving the San Fernando Valley and greater Los Angeles County.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "california-party-rentals",
+    "name": "California Party Rentals",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av"
+    ],
+    "region": "San Gabriel Valley",
+    "address": "610 S 1st Ave, Arcadia, CA 91006",
+    "phone": "(626) 446-5444",
+    "website": "https://calpartyrentals.com/",
+    "foundedOrScale": "Operating since 2001",
+    "capabilities": [
+      "Commercial canopies and tent walls",
+      "Modular staging and dance floors",
+      "String, market, and perimeter event lighting",
+      "7-day fleet delivery from Arcadia showroom"
+    ],
+    "notes": "Arcadia warehouse covering Pasadena, San Gabriel Valley, and LA County corporate deliveries.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "bright-event-rentals-west-la",
+    "name": "Bright Event Rentals (Los Angeles)",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Westside / Central LA",
+    "address": "10531 W Pico Blvd, Los Angeles, CA 90064",
+    "phone": "(310) 202-0011",
+    "website": "https://bright.com/locations/west-los-angeles",
+    "foundedOrScale": "West Coast multi-branch commercial inventory",
+    "capabilities": [
+      "Large clearspan tent structures",
+      "Corporate staging and starlight dance floors",
+      "Power distribution and event lighting",
+      "Gala tabletop and commercial seating"
+    ],
+    "notes": "West Los Angeles showroom and logistics hub for large corporate galas and studio lots.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "del-rey-party-rentals",
+    "name": "Del Rey Party Rentals",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "Westside / Central LA",
+    "address": "4855 W Rosecrans Ave, Hawthorne, CA 90250",
+    "phone": "(310) 676-6363",
+    "website": "https://delreypartyrentals.com/",
+    "foundedOrScale": "Founded 2001",
+    "capabilities": [
+      "Commercial frame tents and canopies",
+      "Steeldeck staging and risers",
+      "Subflooring and dance floors",
+      "Itemized online catalog with Westside & South Bay delivery"
+    ],
+    "notes": "Hawthorne warehouse within 5 miles of El Segundo serving Westside, Culver City, and South Bay corporate campuses.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "special-events-rental",
+    "name": "Special Events Rental",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av"
+    ],
+    "region": "San Fernando Valley",
+    "address": "21037 Superior St, Chatsworth, CA 91311",
+    "phone": "(818) 734-2746",
+    "website": "https://specialeventsrental.com/",
+    "foundedOrScale": "Operating since 2003; Chatsworth & Compton yards",
+    "capabilities": [
+      "Commercial tenting and studio basecamp structures",
+      "Staging decks and crowd control barricades",
+      "35 kW and 60–70 kW quiet towable diesel generators",
+      "Temporary power distribution and cable ramps"
+    ],
+    "notes": "Multi-yard LA County operator handling basecamp tenting, staging, and quiet diesel generator packages.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "history-for-hire",
+    "name": "History For Hire",
+    "categories": [
+      "props-scenic"
+    ],
+    "region": "Burbank / NoHo",
+    "address": "7149 Fair Ave, North Hollywood, CA 91605",
+    "phone": "(818) 765-7767",
+    "website": "https://www.historyforhire.com/",
+    "foundedOrScale": "Est. 1985; 33,000 sq ft warehouse",
+    "capabilities": [
+      "Period and contemporary hand props",
+      "Set-dressing packages for activations and premieres",
+      "Custom themed prop pulls for corporate events",
+      "Dedicated studio billing and COI processing"
+    ],
+    "notes": "North Hollywood prop house serving studio productions, brand activations, and themed corporate events.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "lennie-marvins-prop-heaven",
+    "name": "Lennie Marvin's Prop Heaven",
+    "categories": [
+      "props-scenic"
+    ],
+    "region": "Burbank / NoHo",
+    "address": "3110 Winona Ave, Burbank, CA 91504",
+    "phone": "(818) 841-5882",
+    "website": "https://www.propheaven.com/",
+    "foundedOrScale": "90,000+ sq ft indoor showroom + 3.5-acre yard",
+    "capabilities": [
+      "Oversized scenic pieces and architectural elements",
+      "Vintage neon signage and backlit displays",
+      "Diner booths, bars, and lounge set dressing",
+      "Loading-dock pickup for box trucks"
+    ],
+    "notes": "Large-format Burbank prop warehouse with extensive indoor aisles and an outdoor scenic yard.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "choura",
+    "name": "Choura",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "South Bay / Harbor",
+    "address": "540 Hawaii Ave, Torrance, CA 90503",
+    "phone": "(310) 320-6200",
+    "website": "https://www.choura.co/",
+    "foundedOrScale": "Torrance event infrastructure headquarters",
+    "capabilities": [
+      "Large clearspan structures and hospitality pavilions",
+      "Engineered subflooring, elevated platforms, and decking",
+      "Runways, staging, turf, and commercial carpet",
+      "Full structural engineering and ballast packages"
+    ],
+    "notes": "Heavy-duty South Bay infrastructure vendor specializing in multi-structure festivals, sports, and corporate hospitality builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "la-party-rents",
+    "name": "LA Party Rents",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "San Fernando Valley",
+    "address": "13520 Saticoy St, Van Nuys, CA 91402",
+    "phone": "(818) 989-4300",
+    "website": "https://lapartyrents.com/",
+    "foundedOrScale": "Operating since 1987",
+    "capabilities": [
+      "Commercial canopies and gala tenting",
+      "Modular staging and custom dance floors",
+      "High-volume banquet tables and corporate seating",
+      "Custom bar builds and awards-show inventory"
+    ],
+    "notes": "Van Nuys commercial rental house serving studio awards programs, corporate galas, and Valley venues.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "pico-party-rents",
+    "name": "Pico Party Rents",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "South Bay / Harbor",
+    "address": "13414 S Figueroa St, Los Angeles, CA 90061",
+    "phone": "(323) 936-8268",
+    "website": "https://picopartyrents.com/",
+    "foundedOrScale": "Operating in Los Angeles since 1925",
+    "capabilities": [
+      "Frame canopies and commercial tent rentals",
+      "Portable staging platforms and skirting",
+      "Dance floors and banquet infrastructure",
+      "LA County commercial truck delivery"
+    ],
+    "notes": "Long-running Los Angeles rental warehouse positioned along the 110 corridor for South Bay and Central LA dispatch.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "pacific-tent-and-events",
+    "name": "Pacific Tent & Events",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "San Gabriel Valley",
+    "address": "16203 Ward Way, City of Industry, CA 91745",
+    "phone": "(626) 333-1866",
+    "website": "https://pacifictentandevents.com/",
+    "foundedOrScale": "Manufacturing and rentals since 2001",
+    "capabilities": [
+      "In-house tent manufacturing and custom canopy fabrication",
+      "Clearspan and high-peak commercial tent rentals",
+      "Staging decks, flooring, and ballast installations",
+      "Eastern LA County and SGV commercial delivery"
+    ],
+    "notes": "City of Industry tent manufacturer and rental yard supporting large corporate installs across SGV and LA Basin.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "all-valley-party-rentals",
+    "name": "All Valley Party Rentals",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "San Fernando Valley",
+    "address": "10241 Woodley Ave, North Hills, CA 91343",
+    "phone": "(818) 891-3676",
+    "website": "https://allvalleypartyrentals.com/",
+    "foundedOrScale": "North Hills commercial warehouse",
+    "capabilities": [
+      "Canopy tents and shade structures",
+      "White, wood, and checkered dance floors",
+      "Modular stage risers with steps and skirting",
+      "San Fernando Valley and Burbank delivery fleet"
+    ],
+    "notes": "San Fernando Valley rental yard supplying staging, dance floors, and tenting across SFV, Glendale, and Burbank.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "red-carpet-systems",
+    "name": "Red Carpet Systems",
+    "categories": [
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Westside / Central LA",
+    "address": "2001 W 60th St, Los Angeles, CA 90047",
+    "phone": "(323) 378-6975",
+    "website": "https://redcarpetsystems.com/",
+    "foundedOrScale": "Central LA production warehouse and print shop",
+    "capabilities": [
+      "Custom staging decks, press risers, and red carpet installs",
+      "Step-and-repeat walls and branded scenic fabrication",
+      "PA audio packages and perimeter arrival lighting",
+      "Turnkey delivery and strike crews across LA"
+    ],
+    "notes": "Los Angeles premiere and corporate brand-activation warehouse specializing in arrival staging, step-and-repeats, and audio.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "lighten-up-inc",
+    "name": "Lighten Up, Inc.",
+    "categories": [
+      "lighting-av"
+    ],
+    "region": "South Bay / Harbor",
+    "address": "8341 Hindry Ave, Los Angeles, CA 90045",
+    "phone": "(310) 670-8515",
+    "website": "https://lightenupinc.com/",
+    "foundedOrScale": "25+ years of live event production in LA",
+    "capabilities": [
+      "Corporate and concert production lighting packages",
+      "Box truss, chain hoists, and rigging hardware",
+      "Temporary power distribution and distro racks",
+      "Prep bays and on-site lighting technicians"
+    ],
+    "notes": "LAX-adjacent lighting, rigging, and power warehouse with quick access to South Bay, Westside, and Downtown venues.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "volt-lites",
+    "name": "Volt Lites",
+    "categories": [
+      "lighting-av"
+    ],
+    "region": "Burbank / NoHo",
+    "address": "3000 N Kenwood St, Burbank, CA 91505",
+    "phone": "(818) 433-7972",
+    "website": "https://voltlites.com/",
+    "foundedOrScale": "Burbank commercial lighting & production warehouse",
+    "capabilities": [
+      "Automated moving-head and LED lighting inventories",
+      "Broadcast and keynote stage lighting rigs",
+      "Truss, rigging, and control consoles",
+      "Brand activation and live-show technical crews"
+    ],
+    "notes": "Burbank lighting house supporting broadcast productions, corporate keynotes, and large brand activations.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "kinetic-lighting",
+    "name": "Kinetic Lighting",
+    "categories": [
+      "lighting-av"
+    ],
+    "region": "Burbank / NoHo",
+    "address": "722 Thompson Ave, Glendale, CA 91201",
+    "phone": "(310) 837-3204",
+    "website": "https://kineticlighting.com/",
+    "foundedOrScale": "Operating since 1996",
+    "capabilities": [
+      "Theatrical and corporate LED lighting rentals",
+      "Truss towers, rigging gear, and DMX control",
+      "Wireless battery uplighting for historic venues",
+      "Show prep, testing, and Glendale dock pickup"
+    ],
+    "notes": "Glendale/Burbank-corridor lighting and rigging rental house serving corporate conferences, museums, and studios.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "procore-productions",
+    "name": "ProCore Productions",
+    "categories": [
+      "lighting-av",
+      "staging"
+    ],
+    "region": "South Bay / Harbor",
+    "address": "17800 S Main St, Ste 304, Gardena, CA 90248",
+    "phone": "(888) 892-1790",
+    "website": "https://procoreproductions.com/",
+    "foundedOrScale": "Gardena AV & live production warehouse",
+    "capabilities": [
+      "Indoor/outdoor LED video walls and projection",
+      "Line-array sound systems and wireless microphones",
+      "Stage lighting, truss, and keynote risers",
+      "Full corporate show-calling and technical labor"
+    ],
+    "notes": "South Bay AV and staging production company positioned near the 110/91 interchange for LA Basin and Orange County dispatch.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "orlans-avl",
+    "name": "Orlans AVL",
+    "categories": [
+      "lighting-av"
+    ],
+    "region": "Westside / Central LA",
+    "address": "Los Angeles, CA 90039 (Atwater Village dispatch; full dock address on booking)",
+    "phone": "(323) 810-4999",
+    "website": "https://www.orlansaudio.com/",
+    "foundedOrScale": "Central LA AV & lighting inventory",
+    "capabilities": [
+      "QSC, Shure, and Dynacord PA sound systems",
+      "Wireless LED uplights, PARs, and DMX controllers",
+      "Box truss structures and podium AV packages",
+      "Same-week delivery and setup in Central LA"
+    ],
+    "notes": "Central LA audio, video, and lighting rental supplier for corporate panels, receptions, and outdoor activations.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "los-angeles-temporary-power",
+    "name": "Los Angeles Temporary Power",
+    "categories": [
+      "lighting-av"
+    ],
+    "region": "Westside / Central LA",
+    "address": "5617 Hollywood Blvd, Los Angeles, CA 90028",
+    "phone": "(818) 463-2446",
+    "website": "https://losangelestemppower.com/",
+    "foundedOrScale": "Hollywood temporary power & generator fleet",
+    "capabilities": [
+      "Quiet sound-attenuated event and film generators",
+      "Temporary power poles and cam-lock distribution",
+      "Site lighting towers and cable ramp runs",
+      "Permit coordination and rapid Hollywood/Central LA dispatch"
+    ],
+    "notes": "Dedicated temporary power supplier for outdoor lots, studio locations, and non-venue corporate builds across LA.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "independent-studio-services",
+    "name": "Independent Studio Services (ISS Props)",
+    "categories": [
+      "props-scenic"
+    ],
+    "region": "Burbank / NoHo",
+    "address": "9545 Wentworth St, Sunland, CA 91040",
+    "phone": "(818) 951-5600",
+    "website": "https://issprops.com/",
+    "foundedOrScale": "Large-scale Sunland studio prop headquarters",
+    "capabilities": [
+      "Extensive hand-prop and specialty equipment catalog",
+      "In-house custom prop fabrication and graphics",
+      "Period, tech, and corporate office set dressing",
+      "Commercial production accounts and COI billing"
+    ],
+    "notes": "Major Los Angeles studio prop warehouse handling high-volume commercial pulls and custom graphics.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "omega-cinema-props",
+    "name": "Omega Cinema Props",
+    "categories": [
+      "props-scenic"
+    ],
+    "region": "Westside / Central LA",
+    "address": "1515 E 15th St, Los Angeles, CA 90021",
+    "phone": "(323) 466-8201",
+    "website": "https://www.omegacinemaprops.com/",
+    "foundedOrScale": "DTLA multi-aisle furniture & set-dressing warehouse",
+    "capabilities": [
+      "Period and contemporary furniture sets",
+      "Decorative lighting, rugs, and architectural accents",
+      "Online searchable inventory and wishlist pulls",
+      "Dedicated loading dock hours (7:00 AM–4:00 PM M–F)"
+    ],
+    "notes": "Downtown LA prop and furniture warehouse convenient for DTLA, Culver City, and Westside event load-ins.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "hand-prop-room",
+    "name": "The Hand Prop Room (HPR)",
+    "categories": [
+      "props-scenic"
+    ],
+    "region": "Westside / Central LA",
+    "address": "5700 Venice Blvd, Los Angeles, CA 90019",
+    "phone": "(323) 931-1534",
+    "website": "https://www.hpr.com/",
+    "foundedOrScale": "Mid-City Los Angeles prop house & graphics department",
+    "capabilities": [
+      "Hand props, tabletop dressing, and specialty gear",
+      "In-house cleared graphics and custom signage",
+      "Walk-in rental desk (7:00 AM–5:00 PM M–F)",
+      "Standard COI and credit-application corporate billing"
+    ],
+    "notes": "Mid-City LA prop warehouse located between Culver City and Hollywood for fast activation pulls.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "rc-vintage-studio-rentals",
+    "name": "RC Vintage Studio Rentals",
+    "categories": [
+      "props-scenic"
+    ],
+    "region": "Burbank / NoHo",
+    "address": "7100 Tujunga Ave, North Hollywood, CA 91605",
+    "phone": "(818) 765-7107",
+    "website": "https://www.rcvintage.com/",
+    "foundedOrScale": "Operating since 1983",
+    "capabilities": [
+      "1930–2000 Americana and mid-century set dressing",
+      "Large vintage neon and practical lighting inventory",
+      "Retro commercial signage, booths, and counters",
+      "North Hollywood dock pickup for production trucks"
+    ],
+    "notes": "North Hollywood specialty warehouse focused on vintage Americana, neon, and mid-century activation builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "artery-props",
+    "name": "Artery Props",
+    "categories": [
+      "props-scenic"
+    ],
+    "region": "Burbank / NoHo",
+    "address": "7684 Clybourn Ave, 2nd Fl, Unit C, Sun Valley, CA 91352",
+    "phone": "(877) 732-7733",
+    "website": "https://www.arteryprops.com/",
+    "foundedOrScale": "Sun Valley cleared-art & scenic graphics house",
+    "capabilities": [
+      "Legally cleared fine art, framed prints, and posters",
+      "Large-format wall decor for VIP lounges and hospitality suites",
+      "Online catalog browsing and wishlist reservations",
+      "Studio and corporate ACH / credit card billing"
+    ],
+    "notes": "Sun Valley specialty house supplying cleared artwork and framed graphics for broadcast-safe events and brand activations.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]
