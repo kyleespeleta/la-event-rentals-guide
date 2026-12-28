@@ -1,0 +1,170 @@
+[
+  {
+    "id": "pro-em-phoenix",
+    "name": "PRO EM National Event Services (Phoenix HQ)",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Sky Harbor / E Grant St",
+    "address": "1450 E Grant St, Phoenix, AZ 85034",
+    "phone": "(480) 507-0999",
+    "website": "https://proem.org/",
+    "foundedOrScale": "National headquarters & flagship AZ yard",
+    "capabilities": [
+      "Large-scale clearspan tent structures",
+      "Engineered flooring, staging, and risers",
+      "Event lighting and power infrastructure",
+      "Major tournament and corporate event builds"
+    ],
+    "notes": "Flagship Phoenix facility near Sky Harbor serving WestWorld, TPC, and Downtown Phoenix.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "clearwing-productions-phoenix",
+    "name": "Clearwing Productions (Arizona)",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "SW Phoenix / Buckeye Rd",
+    "address": "4025 W Buckeye Rd, Phoenix, AZ 85009",
+    "phone": "(602) 850-6333",
+    "website": "https://clearwing.com/",
+    "foundedOrScale": "Major live-event production & rigging house",
+    "capabilities": [
+      "Motorized and counterweight rigging systems",
+      "Touring-grade audio and line-array rigs",
+      "Architectural and stage lighting packages",
+      "Corporate and festival staging support"
+    ],
+    "notes": "Buckeye Rd production warehouse supplying arenas, conventions, and desert festivals.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "big-az-tents-events",
+    "name": "Big AZ Tents & Events",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av"
+    ],
+    "region": "North Phoenix / Deer Valley",
+    "address": "23869 N 19th Ave, Ste 150, Phoenix, AZ 85085",
+    "phone": "(623) 869-0299",
+    "website": "https://www.bigaztents.com/",
+    "foundedOrScale": "North Valley clearspan & festival tent yard",
+    "capabilities": [
+      "Clearspan and high-peak commercial tents",
+      "Modular staging and dance flooring",
+      "Event lighting and PA sound rentals",
+      "Concrete ballast for desert caliche lots"
+    ],
+    "notes": "Deer Valley corridor facility positioned near North Scottsdale and WestWorld venues.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "event-rents-phoenix",
+    "name": "Event Rents Phoenix",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Phoenix / Scottsdale Metro",
+    "address": "Phoenix & Scottsdale, AZ (warehouse showroom)",
+    "phone": null,
+    "website": "https://www.eventrents.com/",
+    "foundedOrScale": "Commercial structure tent & corporate rental hub",
+    "capabilities": [
+      "Large-scale commercial structure tents",
+      "High-peak tents and dance floors",
+      "Modular staging and tent lighting",
+      "Corporate lounge and gala tabletop inventory"
+    ],
+    "notes": "Full-line Arizona event yard supporting Valley resorts and corporate conferences.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "abc-rental-world-scottsdale",
+    "name": "ABC Rental World",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "Scottsdale Airpark",
+    "address": "7741 E Gray Rd, Scottsdale, AZ 85260",
+    "phone": "(480) 894-9521",
+    "website": "https://www.abcrentalworld.com/",
+    "foundedOrScale": "Scottsdale Airpark tent & equipment yard",
+    "capabilities": [
+      "Commercial canopies and tent structures",
+      "Modular staging and risers",
+      "Event seating and infrastructure rentals",
+      "Scottsdale Airpark dispatch and will-call"
+    ],
+    "notes": "Gray Rd facility directly in Scottsdale Airpark near TPC and WestWorld.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "az-stages-phoenix",
+    "name": "AZ Stages",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Phoenix / Scottsdale Metro",
+    "address": "Phoenix / Scottsdale, AZ",
+    "phone": null,
+    "website": "https://azstages.com/",
+    "foundedOrScale": "Arizona portable stage & truss rental supplier",
+    "capabilities": [
+      "Portable and concert festival stages",
+      "Drum risers and modular deck kits",
+      "Aluminum truss and support systems",
+      "Complete event audio-visual production"
+    ],
+    "notes": "Supplies outdoor stages and truss packages across Phoenix, Scottsdale, and Tempe.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "party-people-az",
+    "name": "Party People Rentals",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Phoenix Metro",
+    "address": "Phoenix, AZ",
+    "phone": "(602) 264-0062",
+    "website": "https://www.partypeoplerentals.com/",
+    "foundedOrScale": "Established Phoenix corporate tent & AV yard",
+    "capabilities": [
+      "Commercial and clearspan structure tents",
+      "Corporate staging and elevated flooring",
+      "Event lighting and AV integration",
+      "High-volume Valley resort delivery"
+    ],
+    "notes": "Serves Downtown Phoenix, Camelback resorts, Scottsdale, and Tempe corporate venues.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

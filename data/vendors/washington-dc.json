@@ -1,0 +1,169 @@
+[
+  {
+    "id": "uniquely-dc-gaithersburg",
+    "name": "Uniquely DC",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Gaithersburg / Montgomery, MD",
+    "address": "7895 Cessna Ave, Suite N, Gaithersburg, MD 20879",
+    "phone": "(301) 963-3200",
+    "website": "https://uniquelydc.com/",
+    "foundedOrScale": "Full-service DMV production & tent warehouse",
+    "capabilities": [
+      "Commercial tent deployments across DMV",
+      "Corporate and government event staging",
+      "Audio-visual production and lighting",
+      "Specialty scenic and gala rental inventory"
+    ],
+    "notes": "Gaithersburg warehouse supporting Washington, D.C., National Harbor, and Northern VA.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "allied-event-solutions-beltsville",
+    "name": "Allied Event Solutions",
+    "categories": [
+      "tents",
+      "staging",
+      "props-scenic"
+    ],
+    "region": "Beltsville / Prince George's, MD",
+    "address": "5640 Sunnyside Ave, Suite J, Beltsville, MD 20705",
+    "phone": "(301) 986-0067",
+    "website": "https://www.alliedpartyrentals.com/",
+    "foundedOrScale": "50+ years serving DC, MD & VA",
+    "capabilities": [
+      "High-capacity clearspan tent structures",
+      "Heavy-duty commercial frame tents",
+      "Flooring, staging, and dance floors",
+      "Association and government event logistics"
+    ],
+    "notes": "Beltsville industrial hub offering direct I-95/Beltway access to DC and National Harbor.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "all-stage-and-sound-laytonsville",
+    "name": "All Stage & Sound, Inc.",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Laytonsville / Montgomery, MD",
+    "address": "Laytonsville, MD 20882",
+    "phone": "(202) 897-2740",
+    "website": "https://allstageandsound.com/",
+    "foundedOrScale": "Mid-Atlantic mobile stage & rigging warehouse",
+    "capabilities": [
+      "Mobile hydraulic festival stages with roofs",
+      "Modular stage rentals and risers",
+      "Event lighting, audio-visual, and rigging",
+      "Crowd control barricades for public events"
+    ],
+    "notes": "Serves National Mall permitted builds, DC street festivals, and Baltimore/VA venues.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "trivision-event-production-chantilly",
+    "name": "TriVision Event Production",
+    "categories": [
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Chantilly / Dulles South, VA",
+    "address": "3856 Dulles South Ct, Suite L, Chantilly, VA 20151",
+    "phone": "(703) 608-9680",
+    "website": "https://trivisioneventproduction.com/",
+    "foundedOrScale": "Northern VA & DC corporate AV/staging hub",
+    "capabilities": [
+      "Modular staging and custom scenic design",
+      "Structural rigging and LED video walls",
+      "Corporate conference lighting and audio",
+      "Federal summit and hybrid event management"
+    ],
+    "notes": "Maintains Chantilly HQ plus Connecticut Ave NW Washington, D.C. client office.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "aa-rental-springfield",
+    "name": "A.A. Rental",
+    "categories": [
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Springfield / Fairfax, VA",
+    "address": "6869 Springfield Blvd, Springfield, VA 22150",
+    "phone": "(703) 644-1660",
+    "website": "https://aarental.com/",
+    "foundedOrScale": "DMV press-conference & corporate AV yard",
+    "capabilities": [
+      "Corporate event and press-conference staging",
+      "Audio-visual rentals and podium setups",
+      "Pipe-and-drape and crowd barricades",
+      "DC, Maryland, and Virginia delivery fleet"
+    ],
+    "notes": "Springfield warehouse plus L Street NW Washington, D.C. presence for Capitol Hill events.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "party-rental-ltd-dc",
+    "name": "Party Rental Ltd. (Washington, D.C.)",
+    "categories": [
+      "tents",
+      "staging",
+      "props-scenic"
+    ],
+    "region": "Washington, D.C. / NW",
+    "address": "2001 S St NW, Suite 250, Washington, DC 20009",
+    "phone": null,
+    "website": "https://www.partyrentalltd.com/",
+    "foundedOrScale": "Regional corporate gala & tenting supplier",
+    "capabilities": [
+      "Large-scale corporate gala tent coordination",
+      "Staging and dance floor rentals",
+      "High-volume banquet seating and tabletop",
+      "DC, Maryland, and Virginia delivery"
+    ],
+    "notes": "NW DC design studio coordinating embassy galas, summits, and museum buyouts.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "dmv-party-rental-woodbridge",
+    "name": "DMV Party Rental",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "Woodbridge / I-95 VA",
+    "address": "2899 PS Business Center Dr, Woodbridge, VA 22192",
+    "phone": "(202) 609-9783",
+    "website": "https://dmvpartyrental.com/",
+    "foundedOrScale": "Northern VA corporate tent & flooring yard",
+    "capabilities": [
+      "Commercial tent canopies and sidewalls",
+      "Modular staging and event flooring",
+      "Tables, chairs, and corporate packages",
+      "Dispatches across DC, MD, and Northern VA"
+    ],
+    "notes": "I-95 corridor warehouse serving National Harbor, Arlington, and Washington, D.C.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

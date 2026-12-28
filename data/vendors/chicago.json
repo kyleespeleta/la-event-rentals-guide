@@ -1,0 +1,168 @@
+[
+  {
+    "id": "pro-em-chicago",
+    "name": "PRO EM National Event Services (Chicago)",
+    "categories": [
+      "tents",
+      "staging",
+      "props-scenic"
+    ],
+    "region": "NW Suburbs / Rolling Meadows",
+    "address": "5300 Newport Dr, Rolling Meadows, IL 60008",
+    "phone": "(847) 967-6800",
+    "website": "https://proem.org/",
+    "foundedOrScale": "Formerly Partytime-HDO Productions",
+    "capabilities": [
+      "Large-scale clearspan tent structures",
+      "Temporary warehousing and festival infrastructure",
+      "Modular staging and elevated flooring",
+      "Corporate gala and outdoor production rentals"
+    ],
+    "notes": "Rolling Meadows warehouse supplying McCormick Place, lakefront events, and Midwest tours.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "chicago-tent-rentals",
+    "name": "Chicago Tent Rentals & Sales",
+    "categories": [
+      "tents",
+      "staging",
+      "power-climate",
+      "lighting-av"
+    ],
+    "region": "Burr Ridge / I-55 Corridor",
+    "address": "8100 S Madison St, Burr Ridge, IL 60527",
+    "phone": "(312) 420-2200",
+    "website": "https://www.chicagotentrental.com/",
+    "foundedOrScale": "Chicagoland commercial tent & climate warehouse",
+    "capabilities": [
+      "Clearspan and heavy-duty frame tent setups",
+      "Subflooring, cassette decks, and dance floors",
+      "Heaters, climate control, and sidewalls",
+      "Integrated tent lighting and staging packages"
+    ],
+    "notes": "Burr Ridge facility handling corporate campuses, downtown plazas, and seasonal installs.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "chicago-audio-lighting-schaumburg",
+    "name": "Chicago Audio & Lighting",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "NW Suburbs / Schaumburg",
+    "address": "1803 W Wise Rd, Suite A, Schaumburg, IL 60108",
+    "phone": "(630) 688-2886",
+    "website": "https://achicagoavrentals.com/",
+    "foundedOrScale": "Technical AV, rigging & truss warehouse",
+    "capabilities": [
+      "Structural truss and overhead rigging",
+      "Intelligent moving lights and stage wash rigs",
+      "LED video walls and corporate audio",
+      "Modular staging and deck installs"
+    ],
+    "notes": "Schaumburg production house serving Rosemont, Downtown Chicago, and suburban venues.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "big-tent-events-st-charles",
+    "name": "Big Tent Events",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "power-climate"
+    ],
+    "region": "West Suburbs / St. Charles",
+    "address": "3755 Swenson Ave, St. Charles, IL 60174",
+    "phone": "(630) 690-8500",
+    "website": "https://bigtentevents.com/",
+    "foundedOrScale": "Full-service Chicagoland tent & power yard",
+    "capabilities": [
+      "Commercial tent and canopy inventory",
+      "Portable staging and dance floors",
+      "Event lighting and AV gear",
+      "Generators and temporary power accessories"
+    ],
+    "notes": "St. Charles warehouse dispatching corporate festival and campus tent packages across Chicagoland.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "dupage-tents-events",
+    "name": "DuPage Tents & Events",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "DuPage / Lombard",
+    "address": "63 Eisenhower Ln S, Lombard, IL 60148",
+    "phone": "(630) 930-2557",
+    "website": "https://dupagetents.com/",
+    "foundedOrScale": "Suburban corporate tent & staging supplier",
+    "capabilities": [
+      "Frame tents and commercial canopies",
+      "Portable staging and modular risers",
+      "Indoor/outdoor dance floors",
+      "Tables, chairs, and festival infrastructure"
+    ],
+    "notes": "Lombard warehouse near I-88/I-355 covering western suburbs and downtown Chicago.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "vantage-production-group-il",
+    "name": "Vantage Production Group",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "SW Suburbs / Lemont",
+    "address": "1385 101st St, Ste F, Lemont, IL 60439",
+    "phone": "(815) 469-0000",
+    "website": "https://vantagepg.com/",
+    "foundedOrScale": "Formerly Sound Works Productions / Vantage AV",
+    "capabilities": [
+      "Mobile stages and outdoor concert staging",
+      "Line-array audio and front-of-house consoles",
+      "Event lighting rigs and LED video",
+      "Corporate and festival technical production"
+    ],
+    "notes": "Lemont warehouse supplying mobile stages and touring AV across Northern Illinois.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "prime-ees-chicago",
+    "name": "Prime EES (Electrical & Rigging)",
+    "categories": [
+      "lighting-av",
+      "power-climate"
+    ],
+    "region": "Chicago City",
+    "address": "Chicago, IL",
+    "phone": "(312) 226-6738",
+    "website": "https://www.primeees.com/",
+    "foundedOrScale": "Chicago trade-show electrical & rigging contractor",
+    "capabilities": [
+      "Trade-show and stage rigging design",
+      "Hanging truss and motor-hoist systems",
+      "Temporary electrical and power distribution",
+      "Convention lighting integration"
+    ],
+    "notes": "Chicago-based rigging and temporary power specialist focused on exhibits and corporate halls.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

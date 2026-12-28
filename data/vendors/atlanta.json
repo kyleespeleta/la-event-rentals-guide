@@ -1,0 +1,170 @@
+[
+  {
+    "id": "classic-tents-events-atlanta",
+    "name": "Classic Tents & Events",
+    "categories": [
+      "tents",
+      "staging",
+      "power-climate",
+      "lighting-av"
+    ],
+    "region": "Norcross / NE Atlanta",
+    "address": "6380 Best Friend Rd, Norcross, GA 30071",
+    "phone": "(770) 449-1010",
+    "website": "https://classic-tents.com/",
+    "foundedOrScale": "Flagship Southeast clearspan structure yard",
+    "capabilities": [
+      "Large clearspan structure tents (P5 series)",
+      "Modular staging and raised event flooring",
+      "Generators, climate control, and sidewalls",
+      "Commercial tent lighting packages"
+    ],
+    "notes": "Norcross I-85 warehouse serving Metro Atlanta and major Southeast corporate builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "atlanta-tent-company",
+    "name": "Atlanta Tent Company",
+    "categories": [
+      "tents",
+      "staging",
+      "power-climate",
+      "lighting-av"
+    ],
+    "region": "Metro Atlanta",
+    "address": "Metro Atlanta, GA",
+    "phone": "(470) 857-7757",
+    "website": "https://atlantatentcompany.com/",
+    "foundedOrScale": "Clearspan & semi-permanent tent contractor",
+    "capabilities": [
+      "Clearspan and semi-permanent structures",
+      "Custom CAD tent layout engineering",
+      "HVAC climate control and power generation",
+      "Staging, flooring, and specialized lighting"
+    ],
+    "notes": "Full-service Atlanta structure-tent operator handling corporate and multi-day builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "atlanta-party-rentals-west-midtown",
+    "name": "Atlanta Party Rentals",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "West Midtown",
+    "address": "2160 Hills Ave NW, Suite D, Atlanta, GA 30318",
+    "phone": "(404) 425-9966",
+    "website": "https://www.atlantapartyrentals.com/",
+    "foundedOrScale": "West Midtown tent & event furnishings house",
+    "capabilities": [
+      "Clearspan and engineered structure tents",
+      "Modular staging and dance floors",
+      "Tent lighting accessories and rigging hooks",
+      "Corporate lounge furniture and tabletop"
+    ],
+    "notes": "Hills Ave NW warehouse minutes from Downtown Atlanta, Midtown, and Buckhead.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "on-services-norcross",
+    "name": "ON Services",
+    "categories": [
+      "staging",
+      "lighting-av",
+      "power-climate"
+    ],
+    "region": "Norcross / NE Atlanta",
+    "address": "6779 Crescent Dr, Norcross, GA 30071",
+    "phone": "(770) 457-0966",
+    "website": "https://www.onservices.com/",
+    "foundedOrScale": "National AV & rigging headquarters in Atlanta",
+    "capabilities": [
+      "Full audio-visual and LED wall production",
+      "Rigging design and lighting packages",
+      "Corporate staging and scenic sets",
+      "Temporary power distribution for conferences"
+    ],
+    "notes": "Operational HQ in Norcross serving GWCC, Downtown hotels, and nationwide shows.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "atlanta-pro-av",
+    "name": "Atlanta Pro AV",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "West Midtown",
+    "address": "2095 General Truman St NW, Suite B, Atlanta, GA 30318",
+    "phone": "(404) 835-2230",
+    "website": "https://www.atlantaproav.com/",
+    "foundedOrScale": "West Midtown corporate AV & staging house",
+    "capabilities": [
+      "Corporate conference audio and video rentals",
+      "Staging decks, draping, and backdrops",
+      "Event lighting and LED displays",
+      "On-site technical production crews"
+    ],
+    "notes": "General Truman St NW facility with quick access to Midtown and Downtown Atlanta.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "nationwide-video-atlanta",
+    "name": "Nationwide Video (Atlanta Hub)",
+    "categories": [
+      "lighting-av",
+      "staging"
+    ],
+    "region": "Fulton Industrial / SW",
+    "address": "440 Great Southwest Pkwy, Atlanta, GA 30036",
+    "phone": null,
+    "website": "https://www.nationwidevideo.com/",
+    "foundedOrScale": "Sub-rental video, LED & projection warehouse",
+    "capabilities": [
+      "High-lumen projection and LED video walls",
+      "Broadcast cameras and video switching",
+      "Pro audio and staging support hardware",
+      "B2B cross-rental and logistics dock"
+    ],
+    "notes": "Fulton Industrial video hub supplying corporate production agencies across the Southeast.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "music-matters-productions-atl",
+    "name": "Music Matters Productions",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Metro Atlanta",
+    "address": "Metro Atlanta, GA",
+    "phone": null,
+    "website": "https://www.musicmattersproductions.com/",
+    "foundedOrScale": "Full-service Atlanta live production & rigging house",
+    "capabilities": [
+      "Custom staging and structural rigging",
+      "Concert audio and PA rental inventory",
+      "Automated lighting and console systems",
+      "Interactive video and LED wall builds"
+    ],
+    "notes": "Production house handling corporate general sessions, festivals, and arena tours.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

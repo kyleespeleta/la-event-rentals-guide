@@ -1,0 +1,167 @@
+[
+  {
+    "id": "aztec-events-and-tents-houston",
+    "name": "Aztec Events & Tents",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Brittmoore / West Beltway 8",
+    "address": "5515 Brittmoore Rd, Houston, TX 77041",
+    "phone": "(713) 699-0088",
+    "website": "https://aztecusa.com/",
+    "foundedOrScale": "Flagship Houston commercial tent & staging house",
+    "capabilities": [
+      "Engineered clearspan structure and pole tents",
+      "Custom corporate staging and raised flooring",
+      "Event lighting and perimeter illumination",
+      "Large-scale corporate lounge and gala inventory"
+    ],
+    "notes": "Major Brittmoore Rd warehouse serving George R. Brown, NRG Park, and corporate campuses.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "acme-party-and-tent-houston",
+    "name": "ACME Party and Tent",
+    "categories": [
+      "tents",
+      "staging",
+      "power-climate",
+      "lighting-av"
+    ],
+    "region": "S Post Oak / SW Industrial",
+    "address": "11144 S Post Oak Rd, Houston, TX 77035",
+    "phone": "(713) 729-2424",
+    "website": "https://acmerental.com/",
+    "foundedOrScale": "24/7 commercial & industrial clearspan operator",
+    "capabilities": [
+      "Commercial and industrial clearspan structures",
+      "HVAC climate control and power distribution",
+      "Staging, dance floors, truss, and rigging",
+      "Lighting and audio-visual equipment rentals"
+    ],
+    "notes": "SW Houston facility offering rapid-response corporate and industrial tent deployments.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "bright-event-rentals-houston",
+    "name": "Bright Event Rentals (Houston)",
+    "categories": [
+      "tents",
+      "staging",
+      "props-scenic"
+    ],
+    "region": "Heights / W 11th St",
+    "address": "3800 W 11th St, Houston, TX 77055",
+    "phone": "(713) 231-7375",
+    "website": "https://www.bright.com/locations/houston",
+    "foundedOrScale": "Regional corporate event & tent hub",
+    "capabilities": [
+      "Structure, pole, and sailcloth tenting",
+      "Staging decks and dance floors",
+      "Corporate dining and gala furnishings",
+      "Subflooring and venue logistics"
+    ],
+    "notes": "NW Inner Loop location serving Galleria, Downtown Houston, and River Oaks venues.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "total-tent-solutions-houston",
+    "name": "Total Tent Solutions",
+    "categories": [
+      "tents",
+      "power-climate"
+    ],
+    "region": "Greater Houston Industrial",
+    "address": "Greater Houston Area, TX",
+    "phone": null,
+    "website": "https://www.totaltentsolutions.com/",
+    "foundedOrScale": "Industrial clearspan & turnaround structure firm",
+    "capabilities": [
+      "Engineered clearspan temporary buildings",
+      "Semi-permanent industrial and job-site structures",
+      "Climate control and heavy-duty flooring",
+      "Gulf Coast wind-load engineering"
+    ],
+    "notes": "Specializes in heavy-duty clearspan builds for industrial plants and large outdoor sites.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "lerner-productions-houston",
+    "name": "Lerner Productions",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Northside / E 40th St",
+    "address": "1355 E 40th St, Houston, TX 77022",
+    "phone": null,
+    "website": "https://lernerproductions.com/",
+    "foundedOrScale": "Houston AV, rigging & LED wall warehouse",
+    "capabilities": [
+      "Full-service corporate AV and staging",
+      "LED video walls and playback systems",
+      "Overhead rigging and truss structures",
+      "Event lighting and audio production"
+    ],
+    "notes": "Northside warehouse providing turnkey technical production across Greater Houston.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "ezy-sound-productions-houston",
+    "name": "EZY Sound Productions",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Spring Branch / Hammerly",
+    "address": "7906 Hammerly Blvd, Houston, TX 77055",
+    "phone": "(832) 622-2567",
+    "website": "https://ezyproductions.com/",
+    "foundedOrScale": "West Houston audio, lighting & LED house",
+    "capabilities": [
+      "Line-array sound and concert backline",
+      "Stage lighting packages and DMX consoles",
+      "Modular LED video walls",
+      "Turnkey event production staffing"
+    ],
+    "notes": "Spring Branch production facility covering Galleria, Energy Corridor, and Downtown.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "aura-systems-humble-houston",
+    "name": "AURA Systems",
+    "categories": [
+      "lighting-av"
+    ],
+    "region": "Humble / IAH Corridor",
+    "address": "8111 Teal Park Ct, Humble, TX 77396",
+    "phone": "(281) 441-7653",
+    "website": "https://aurasystems.net/",
+    "foundedOrScale": "North Houston AV & backline rental house",
+    "capabilities": [
+      "Audiovisual and pro-sound rentals",
+      "LED video screens and stage lighting",
+      "Concert and corporate backline gear",
+      "Technical crew and delivery support"
+    ],
+    "notes": "IAH corridor facility supporting The Woodlands, North Houston, and Downtown events.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

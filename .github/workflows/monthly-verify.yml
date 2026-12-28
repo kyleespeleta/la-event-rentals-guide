@@ -29,8 +29,10 @@ jobs:
       - name: Install Playwright Chromium
         run: npx playwright install --with-deps chromium
 
-      - name: Audit live vendor HTTP statuses
+      - name: Audit live vendor HTTP statuses across all markets
         id: verify_vendors
+        env:
+          NODE_OPTIONS: '--dns-result-order=ipv4first'
         run: node scripts/verify-vendors.mjs
 
       - name: Build static site and run deterministic check.mjs
@@ -49,13 +51,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if git diff --quiet data/vendors.json; then
-            echo "No changes in data/vendors.json."
+          if git diff --quiet data/vendors/; then
+            echo "No changes in data/vendors/."
             exit 0
           fi
 
           git checkout -B "$BRANCH"
-          git add data/vendors.json
+          git add data/vendors/
           git commit -m "chore: monthly vendor HTTP verification (${CHECKED_DATE})"
           git push --force-with-lease origin "$BRANCH"
 

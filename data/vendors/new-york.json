@@ -1,0 +1,144 @@
+[
+  {
+    "id": "everything-entertainment-nyc",
+    "name": "Everything Entertainment",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "power-climate"
+    ],
+    "region": "NYC / Tri-State",
+    "address": "New York Metro & Secaucus, NJ service hubs",
+    "phone": "(718) 556-3430",
+    "website": "https://www.everythingentertainment.com/",
+    "foundedOrScale": "Full-service NYC & NJ structure-tent production",
+    "capabilities": [
+      "Clearspan, frame, and clear-top structure tents",
+      "Engineered flooring, staging, and ballasting",
+      "Lighting rigging and fabric liners",
+      "Climate control and AV coordination"
+    ],
+    "notes": "Handles large corporate activations, rooftops, and waterfront builds across NYC and NJ.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "cabaret-party-rentals-ny",
+    "name": "Cabaret Party Rentals",
+    "categories": [
+      "tents",
+      "power-climate",
+      "props-scenic"
+    ],
+    "region": "NYC & Westchester",
+    "address": "Serving all 5 NYC boroughs, Westchester, LI & NJ",
+    "phone": null,
+    "website": "https://cabaretpartyrental.com/",
+    "foundedOrScale": "Long-standing NY metro clearspan tent supplier",
+    "capabilities": [
+      "Large-scale engineered clearspan tents",
+      "Frame tents and weather-sealed sidewalls",
+      "Event flooring and subfloors",
+      "Climate control and gala infrastructure"
+    ],
+    "notes": "Covers Manhattan, Brooklyn, Queens, Westchester, Rockland, Long Island, and New Jersey.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "ace-canvas-and-tent-ny",
+    "name": "Ace Canvas & Tent",
+    "categories": [
+      "tents",
+      "power-climate"
+    ],
+    "region": "Long Island / Tri-State",
+    "address": "Serving NY, Long Island, NJ & CT",
+    "phone": null,
+    "website": "https://www.acecanvasandtent.com/",
+    "foundedOrScale": "Commercial clearspan & semi-permanent tent fabricator",
+    "capabilities": [
+      "Clearspan tent rentals and installations",
+      "Permanent and semi-permanent commercial structures",
+      "Engineered wind-rated aluminum frames",
+      "Corporate and municipal campus builds"
+    ],
+    "notes": "Regional structure-tent provider engineered for Northeast building and snow codes.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "av-rentals-nyc",
+    "name": "AV Rentals NYC / Staging Rental NYC",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Manhattan & Outer Boroughs",
+    "address": "Midtown Manhattan & Tri-State depots",
+    "phone": "(888) 691-4991",
+    "website": "https://www.avrentalsnyc.com/",
+    "foundedOrScale": "NYC modular stage, truss & AV rental house",
+    "capabilities": [
+      "Portable and modular corporate stage decks",
+      "Heavy-duty box truss and rigging hardware",
+      "LED video walls and presentation audio",
+      "Event lighting and pipe-and-drape kits"
+    ],
+    "notes": "Dispatches staging, lighting, and AV packages across Manhattan, Brooklyn, Queens, and NJ.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "bml-blackbird-nj",
+    "name": "BML-Blackbird",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Northern NJ / Meadowlands",
+    "address": "40,000 sq ft Northern NJ rental warehouse serving NYC",
+    "phone": null,
+    "website": "https://www.bmlblackbird.com/",
+    "foundedOrScale": "40,000 sq ft Tri-State production warehouse",
+    "capabilities": [
+      "Professional concert and corporate lighting",
+      "Chain hoists, truss, and overhead rigging",
+      "Pro audio and LED video wall rentals",
+      "Custom staging fabrication and crews"
+    ],
+    "notes": "Full-service Northern NJ production house supplying touring and NYC venue builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "stamford-tent-event-services",
+    "name": "Stamford Tent & Event Services",
+    "categories": [
+      "tents",
+      "staging",
+      "power-climate"
+    ],
+    "region": "Westchester / CT Tri-State",
+    "address": "Serving NYC, Westchester, NJ & Connecticut",
+    "phone": null,
+    "website": "https://www.stamfordtent.com/",
+    "foundedOrScale": "Tri-State large-span clearspan & estate tent specialist",
+    "capabilities": [
+      "Engineered clearspan aluminum structures",
+      "Sailcloth and custom corporate event tents",
+      "Subflooring, decking, and staging",
+      "Heaters, A/C, and power coordination"
+    ],
+    "notes": "Long-running Tri-State operator for large corporate galas, campuses, and estate builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

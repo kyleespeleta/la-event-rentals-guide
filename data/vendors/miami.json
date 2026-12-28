@@ -1,0 +1,146 @@
+[
+  {
+    "id": "the-event-depot-miami",
+    "name": "The Event Depot",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Miramar / West Broward",
+    "address": "14359 Miramar Pkwy #333, Miramar, FL 33027",
+    "phone": "(305) 234-4555",
+    "website": "https://theeventdepot.com/",
+    "foundedOrScale": "South Florida full-service tent & AV supplier",
+    "capabilities": [
+      "Commercial clearspan structure tents",
+      "Modular staging, flooring, and pipe-and-drape",
+      "Event lighting and audio-visual production",
+      "Miami-Dade and Broward corporate delivery"
+    ],
+    "notes": "Miramar hub serving Miami, Miami Beach, and Fort Lauderdale corporate productions.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "rumbas-event-rentals-miami",
+    "name": "Rumbas Event Rentals",
+    "categories": [
+      "tents",
+      "staging",
+      "power-climate",
+      "lighting-av"
+    ],
+    "region": "Doral Industrial",
+    "address": "10505 NW 29th Ter, Doral, FL 33172",
+    "phone": "(305) 380-8088",
+    "website": "https://rumbaseventrentals.com/",
+    "foundedOrScale": "Doral clearspan & wind-rated tent house",
+    "capabilities": [
+      "Wind-rated Solar Series clearspan structures",
+      "Clear-top and sailcloth event tents",
+      "Integrated flooring, staging, and lighting",
+      "HVAC climate control for South Florida builds"
+    ],
+    "notes": "Doral warehouse engineered around South Florida wind ratings and corporate galas.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "gm-events-miami",
+    "name": "GM Events",
+    "categories": [
+      "tents",
+      "staging",
+      "power-climate"
+    ],
+    "region": "Doral Industrial",
+    "address": "10850 NW 21st St, Ste 150, Miami, FL 33172",
+    "phone": "(305) 614-1651",
+    "website": "https://gmevents.info/",
+    "foundedOrScale": "Miami clearspan, AC & pool-cover specialist",
+    "capabilities": [
+      "Clearspan structure and clear-top tents",
+      "Air-conditioned tent packages",
+      "Portable staging and dance floors",
+      "Engineered pool covers for estate events"
+    ],
+    "notes": "NW 21st St Doral warehouse supplying Miami Beach, Coral Gables, and Wynwood builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "tentlogix-south-florida",
+    "name": "TentLogix (South Florida HQ)",
+    "categories": [
+      "tents",
+      "staging",
+      "power-climate"
+    ],
+    "region": "South Florida / Regional",
+    "address": "Indiantown / Jensen Beach, FL (serves Miami-Dade & Broward)",
+    "phone": "(772) 781-4804",
+    "website": "https://www.tentlogix.com/",
+    "foundedOrScale": "Florida large-span clearspan & flooring HQ",
+    "capabilities": [
+      "Large-span clearspan structures (25m–40m+)",
+      "Heavy-duty cassette flooring and staging",
+      "High-tonnage tent HVAC and power generation",
+      "Lighting truss grids inside clearspan frames"
+    ],
+    "notes": "Major South Florida structural tenting provider for marine, sports, and Art Basel builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "presentation-partners-av-doral",
+    "name": "Presentation Partners AV",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Doral Industrial",
+    "address": "8092 NW 67th St, Doral, FL 33166",
+    "phone": "(800) 987-3869",
+    "website": "https://presentationpartnersav.com/",
+    "foundedOrScale": "Doral corporate AV & LED production house",
+    "capabilities": [
+      "Large-format LED video walls and playback",
+      "Corporate staging and scenic framing",
+      "Stage lighting and conference audio",
+      "Live-stream encoding and show crews"
+    ],
+    "notes": "Doral headquarters supporting Miami Beach Convention Center and South Florida resorts.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "master-sound-productions-ftl",
+    "name": "Master Sound Productions",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Fort Lauderdale / NW 27th",
+    "address": "2944 NW 27th St, Fort Lauderdale, FL 33311",
+    "phone": "(954) 945-4434",
+    "website": "https://mastersoundpro.com/",
+    "foundedOrScale": "Broward & Miami-Dade full production yard",
+    "capabilities": [
+      "Modular staging and outdoor festival decks",
+      "Pro audio systems and line arrays",
+      "Lighting design, truss, and rigging",
+      "Technical labor crews across South Florida"
+    ],
+    "notes": "Fort Lauderdale warehouse dispatching across Broward, Miami-Dade, and Palm Beach.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

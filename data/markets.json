@@ -1,0 +1,1277 @@
+[
+  {
+    "slug": "los-angeles",
+    "name": "Los Angeles & Southern California",
+    "shortName": "Los Angeles",
+    "state": "CA",
+    "stateName": "California",
+    "regionGroup": "West",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Los Angeles Tent, Stage & Rigging Rentals (24 Yards)",
+    "metaDescription": "24 link-checked LA County tent, staging, lighting, AV & prop yards. Includes LAFD 400/700 sq ft permit triggers, ballast notes & free sizing calculator.",
+    "heroSummary": "Link-checked B2B rental yards across LA County supporting studio backlots, coastal brand activations, hotel courtyards, and DTLA convention builds.",
+    "conventionAnchors": [
+      "Los Angeles Convention Center (DTLA)",
+      "Barker Hangar (Santa Monica)",
+      "Shrine Auditorium & Expo Hall",
+      "Hollywood & Burbank Studio Backlots",
+      "Beverly Hills & Century City Hotel Courtyards"
+    ],
+    "weatherAndBallastNotes": "Coastal sites from Santa Monica to El Segundo see afternoon marine gusts requiring clearspan frames and weighted sidewalls. Asphalt lots and studio backlots almost never allow staking—budget 400 lb water barrels or 500–2,000 lb concrete blocks per leg. Hillside estates in Bel Air, Beverly Crest, and Pasadena foothills frequently require ring-lock scaffold subflooring to level sloped lawns.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): Under California Fire Code as enforced by LAFD and LA County Fire, enclosed tents over 400 sq ft and open-sided canopies over 700 sq ft require a temporary membrane-structure permit. Submit scaled site plans, egress widths, and California State Fire Marshal (CSFM) flame-retardancy certificates 14–30 days prior to load-in, with exit signage and 2A:10BC extinguishers.",
+    "warehouseCorridors": [
+      "Burbank & North Hollywood",
+      "Sun Valley & Chatsworth (SFV)",
+      "Vernon & DTLA Industrial",
+      "Hawthorne, Gardena & Carson (South Bay)",
+      "Arcadia & El Monte (San Gabriel Valley)"
+    ],
+    "permitShortFlag": "Los Angeles (LAFD / LA County Fire): Enclosed tents >400 sq ft and open canopies >700 sq ft require temporary permits plus CSFM flame-retardancy certificates 14–30 days ahead. Confirm requirements with your local AHJ.",
+    "nearbyMarkets": [
+      "san-diego",
+      "las-vegas",
+      "san-francisco",
+      "phoenix"
+    ],
+    "faqs": [
+      {
+        "q": "When does a tent in Los Angeles require a Fire Department permit?",
+        "a": "LAFD and LA County Fire generally require temporary membrane-structure permits for enclosed tents over 400 sq ft and open-sided canopies over 700 sq ft, along with CSFM flame certificates, illuminated exit signs, and fire extinguishers. Confirm exact triggers with the local Authority Having Jurisdiction (AHJ)."
+      },
+      {
+        "q": "Which LA industrial corridors hold the largest staging and prop warehouses?",
+        "a": "Film prop houses cluster in Burbank, North Hollywood, and Sun Valley. Large tent, staging, and whisper-generator yards operate out of Chatsworth, Vernon, Hawthorne, Compton, and Carson."
+      },
+      {
+        "q": "Can LA rental yards stake tents into asphalt parking lots or studio lots?",
+        "a": "Almost never without written owner approval and asphalt patch bonds. Plan on forklift-delivered concrete ballast blocks or filled water barrels for asphalt and concrete installs."
+      },
+      {
+        "q": "When do Los Angeles tent and staging yards book out fastest?",
+        "a": "Reserve 40ft+ clearspan tents and modular staging 6–8 weeks ahead for awards/upfront season (March–June) and corporate holiday events (September–December). LAFD temporary structure filings typically need 14–30 days before load-in."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "LAFD & LA County Fire",
+      "permitLeadTime": "14–30 days",
+      "peakSeasons": "Awards/Upfronts (Mar–Jun), Holiday (Sep–Dec)",
+      "unionAndDockNotes": "LA Convention Center and major studio stages use IATSE/Teamsters labor and strict dock appointments. Private lots, backlots, and hotel courtyards vary by property manager—confirm union vs. non-union crew rules and freight-elevator clearance before quoting.",
+      "ballastAndWindSummary": "Coastal gusts; concrete/water ballast on asphalt; scaffold subflooring on sloped hills"
+    }
+  },
+  {
+    "slug": "las-vegas",
+    "name": "Las Vegas, NV",
+    "shortName": "Las Vegas",
+    "state": "NV",
+    "stateName": "Nevada",
+    "regionGroup": "West",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Las Vegas Tent, Stage & Rigging Rentals (8 Yards)",
+    "metaDescription": "8 link-checked Las Vegas tent, staging, rigging & power yards near LVCC and the Strip. Clark County permit rules, desert wind ballast & sizing tool.",
+    "heroSummary": "Trade-show and outdoor festival production yards positioned along the Arville, Pecos, and Sunset industrial corridors serving Strip resorts and off-Strip lots.",
+    "conventionAnchors": [
+      "Las Vegas Convention Center (LVCC)",
+      "The Venetian Expo",
+      "Mandalay Bay Convention Center",
+      "Wynn & Resorts World Event Pavilions",
+      "Las Vegas Festival Grounds & Fremont East"
+    ],
+    "weatherAndBallastNotes": "Mojave desert gusts frequently exceed 35–50 mph in spring and fall, demanding engineered aluminum clearspans rated for high wind uplift with heavy concrete ballast blocks (water barrels evaporate or require tanker fills on dry desert lots). Caliche rock soils prevent standard hand staking; mechanical auger anchoring or non-penetrating blocks are standard. May–September outdoor builds require heavy HVAC tonnage and radiant shade planning.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): Clark County Fire Department (CCFD) and Las Vegas Fire & Rescue generally enforce IFC membrane-structure permits above 400 sq ft enclosed / 700 sq ft open canopy, plus NFPA 701 flame certificates and PE-stamped structural drawings for large clearspans and overhead truss towers. Resort properties also require property engineering approval and dedicated union rigging clearances.",
+    "warehouseCorridors": [
+      "Arville & Industrial Rd (West of Strip)",
+      "North Las Vegas & N Pecos Rd",
+      "Sunset Rd / McCarran Airport Industrial",
+      "Henderson & Warm Springs",
+      "Edmond St & Placid St Production Zone"
+    ],
+    "permitShortFlag": "Las Vegas (Clark County Fire / LVFR): Plan on IFC 400/700 sq ft permit triggers, NFPA 701 certs, PE-stamped wind drawings for large spans, and concrete ballast (desert caliche limits staking). Confirm with local AHJ.",
+    "nearbyMarkets": [
+      "los-angeles",
+      "phoenix",
+      "san-diego",
+      "dallas"
+    ],
+    "faqs": [
+      {
+        "q": "Why is concrete ballast preferred over staking for Las Vegas outdoor tents?",
+        "a": "Hard desert caliche soil and paved resort parking decks prevent reliable hand staking. Engineered concrete ballast blocks provide predictable wind-uplift resistance against sudden spring and fall desert gusts."
+      },
+      {
+        "q": "How do rigging and union rules affect Las Vegas resort productions?",
+        "a": "Major Strip convention halls operate under exclusive house rigging agreements or IATSE Local 720 labor calls. Confirm truck dock schedules, rigging point fees, and power tie-in jurisdiction before quoting dry-hire gear."
+      },
+      {
+        "q": "When should outdoor HVAC or cooling be added to Las Vegas tent specs?",
+        "a": "From late April through early October, sealed clearspan structures trap solar heat quickly. Budget high-tonnage package A/C units on dedicated whisper diesel generators rather than misting fans alone."
+      },
+      {
+        "q": "How early should gear be booked for Strip events during CES or F1?",
+        "a": "Major trade shows (CES in January, NAB in April, SEMA and Formula 1 in November) absorb regional clearspan, truss, and generator fleets 8–12 weeks in advance. Lock in rigging and HVAC tonnage early and confirm marshaling-yard drayage schedules."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "Clark County Fire Dept (CCFD)",
+      "permitLeadTime": "14–21 days (30+ on Strip)",
+      "peakSeasons": "CES (Jan), NAB (Apr), SEMA & F1 (Nov)",
+      "unionAndDockNotes": "LVCC, Venetian Expo, and Mandalay Bay operate under exclusive general-contractor drayage (Freeman/GES) and Teamsters/IATSE union marshaling yards. Off-Strip private lots allow direct warehouse trucks with property-owner sign-off.",
+      "ballastAndWindSummary": "35–50 mph Mojave gusts; heavy concrete ballast (no staking in caliche rock)"
+    }
+  },
+  {
+    "slug": "orlando",
+    "name": "Orlando, FL",
+    "shortName": "Orlando",
+    "state": "FL",
+    "stateName": "Florida",
+    "regionGroup": "South",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Orlando Clearspan Tent & Stage Rentals (7 Yards)",
+    "metaDescription": "7 link-checked Orlando tent, staging, lighting & AV yards serving OCCC and resort campuses. Florida wind-load rules, fire permits & free sizing calculator.",
+    "heroSummary": "Commercial tent, staging, and corporate AV warehouses clustered near International Drive, Orange Blossom Trail, and the Orlando International Airport industrial belt.",
+    "conventionAnchors": [
+      "Orange County Convention Center (OCCC)",
+      "Rosen Shingle Creek & Rosen Centre",
+      "Orlando World Center Marriott",
+      "Gaylord Palms Resort & Convention Center",
+      "Walt Disney World / Lake Buena Vista Resort Corridor"
+    ],
+    "weatherAndBallastNotes": "Central Florida combines intense daily afternoon thunderstorms (May–October) with hurricane-season wind gusts and high humidity. Specify high-wind engineered clearspans with sealed gutter kits for multi-bay connections, elevated cassette flooring over saturated turf, and dehumidifying A/C tonnage sized for humid air loads. Lightning evacuation protocols must be posted for outdoor stage crews.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): Orange County Fire Rescue and City of Orlando Fire Department follow Florida Fire Prevention Code thresholds (typically permits required for tents over 400 sq ft enclosed or 700–900 sq ft open depending on jurisdiction), NFPA 701 flame certificates, exit lighting, and PE-sealed structural wind drawings for larger temporary buildings. Submit packages 21–30 days before load-in.",
+    "warehouseCorridors": [
+      "Orange Blossom Trail & Pinecastle (32809/32837)",
+      "International Drive & Kingspointe Pkwy",
+      "Sunport Ln / Taft Industrial Park",
+      "Winter Park / Stapoint Ct",
+      "Sand Lake & MCO Airport Logistics"
+    ],
+    "permitShortFlag": "Orlando (Orange County / City Fire): Florida Fire Prevention Code requires NFPA 701 flame certs, PE-stamped wind plans on large clearspans, and permit review 21–30 days ahead. Confirm exact sq ft threshold with local AHJ.",
+    "nearbyMarkets": [
+      "miami",
+      "atlanta",
+      "nashville",
+      "houston"
+    ],
+    "faqs": [
+      {
+        "q": "How do Orlando afternoon thunderstorms affect tent and stage engineering?",
+        "a": "Heavy rain creates instant drainage problems on flat lawns and resort terraces. Use elevated modular flooring or ring-lock subfloors, guttered tent seams, and waterproof outdoor-rated power distribution."
+      },
+      {
+        "q": "Where are most Orlando event production warehouses located?",
+        "a": "Most B2B tent and AV yards sit along South Orange Blossom Trail, Pinecastle, Sunport Lane, and Kingspointe Parkway—within 10–20 minutes of the Orange County Convention Center."
+      },
+      {
+        "q": "Do Florida tent permits require sealed engineering drawings?",
+        "a": "Large clearspan structures and multi-day commercial installs commonly require Florida PE-stamped structural and wind-load drawings alongside NFPA 701 fabric certificates."
+      },
+      {
+        "q": "How do Florida summer storms affect outdoor tents in Orlando?",
+        "a": "Afternoon thunderstorms and high wind gusts are routine from May through October. Specify engineered clearspans with lightning-evacuation plans, raised flooring for drainage on turf, and high-tonnage dehumidifying HVAC for enclosed structures."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "Orange County Fire Rescue / Orlando Fire",
+      "permitLeadTime": "14–30 days",
+      "peakSeasons": "Winter Conventions (Jan–Apr), Fall Trade Shows (Sep–Nov)",
+      "unionAndDockNotes": "Orange County Convention Center and major resort properties assign preferred AV/rigging houses for overhead ceiling points. Outdoor tent yards deliver directly to resort loading docks and golf-course lots with COI on file.",
+      "ballastAndWindSummary": "Afternoon lightning/squalls; storm tie-downs & PE wind-rated clearspans"
+    }
+  },
+  {
+    "slug": "chicago",
+    "name": "Chicago, IL",
+    "shortName": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "regionGroup": "Midwest",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Chicago Clearspan Tent & Event Staging (7 Yards)",
+    "metaDescription": "7 link-checked Chicago tent, staging, rigging & power yards near McCormick Place. Lakefront wind/snow notes, CFD permit guidance & sizing calculator.",
+    "heroSummary": "Chicagoland commercial structure, staging, and AV warehouses supporting McCormick Place, Navy Pier, lakefront festivals, and suburban corporate campuses.",
+    "conventionAnchors": [
+      "McCormick Place Convention Center",
+      "Navy Pier Festival Hall & Polk Bros Park",
+      "Merchandise Mart (theMART)",
+      "Grant Park & Millennium Park",
+      "Donald E. Stephens Convention Center (Rosemont)"
+    ],
+    "weatherAndBallastNotes": "Lake Michigan generates sharp wind gusts along Navy Pier, Grant Park, and waterfront terraces year-round. Late October through April builds require indirect-fired tent heaters, insulated sidewalls/glass doors, and clearspan roofs evaluated for wet snow-load shedding—never standard lightweight pole canopies in winter freeze-thaw conditions. Coordinate salt-free walkways and enclosed heated vestibules for corporate galas.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): City of Chicago Department of Buildings and Chicago Fire Department enforce strict permitting on temporary membrane structures (generally triggered above 400 sq ft / 10+ occupants depending on assembly use), including Chicago-licensed architect/PE stamped drawings, NFPA 701 flame certificates, fire-extinguisher placement, and dedicated electrical/heating inspections. Allow 30+ days for City of Chicago review.",
+    "warehouseCorridors": [
+      "O'Hare / Elk Grove Village / Bensenville",
+      "Schaumburg & Rolling Meadows (NW Suburbs)",
+      "Burr Ridge & Lombard (I-55 / I-88 Corridor)",
+      "Lemont & Southwest Logistics",
+      "St. Charles / Kane County Industrial"
+    ],
+    "permitShortFlag": "Chicago (DOB / CFD): Temporary tents and clearspans face strict structural review, NFPA 701 certs, and winter heater/snow-load checks; allow 30+ days lead time for City of Chicago permits. Confirm with local AHJ.",
+    "nearbyMarkets": [
+      "new-york",
+      "nashville",
+      "atlanta",
+      "dallas"
+    ],
+    "faqs": [
+      {
+        "q": "Can clearspan tents be used for winter corporate events in Chicago?",
+        "a": "Yes, provided the structure uses engineered snow-load rated beams, rigid or insulated sidewalls, vestibules, and thermostatically controlled indirect-fired heaters placed outside the tent footprint."
+      },
+      {
+        "q": "Why do Chicago productions need extra lead time for permits?",
+        "a": "City of Chicago Department of Buildings and Fire Prevention Bureau reviews require detailed scaled drawings, egress calculations, and flame certs—especially for lakefront parks and downtown plazas. Start filings 30+ days out."
+      },
+      {
+        "q": "Where do Chicagoland staging and tent trucks dispatch from?",
+        "a": "Most heavy warehouses operate along the I-90, I-88, and I-55 suburban logistics corridors in Rolling Meadows, Schaumburg, Burr Ridge, Lombard, and Elk Grove Village to keep freight dock access efficient."
+      },
+      {
+        "q": "What should planners know about union load-ins at McCormick Place or Navy Pier?",
+        "a": "Expect union labor jurisdictions for electrical, rigging, freight handling, and carpentry, plus advance marshaling-yard appointments. Confirm whether your rental yard holds union crew capability or hands off at the loading dock."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "Chicago Dept. of Buildings & CFD",
+      "permitLeadTime": "14–30 days (400+ sq ft)",
+      "peakSeasons": "Summer Lakefront (May–Sep), Holiday Galas (Nov–Dec)",
+      "unionAndDockNotes": "McCormick Place and Navy Pier enforce strict union jurisdictions (Carpenters, Riggers, Teamsters, IBEW) and scheduled marshaling-yard check-ins. Check downtown alley clearances and low viaducts for 53ft trailers.",
+      "ballastAndWindSummary": "Lake Michigan gusts; heated sidewalls Oct–Apr; snow-load rated frames"
+    }
+  },
+  {
+    "slug": "new-york",
+    "name": "New York & Tri-State",
+    "shortName": "New York",
+    "state": "NY",
+    "stateName": "New York",
+    "regionGroup": "Northeast",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "NYC Clearspan Tent, Stage & Rigging Rentals (6 Yards)",
+    "metaDescription": "6 link-checked NYC, Long Island & NJ tent, staging, rigging & power yards. DOB/FDNY permit guidance, freight-elevator rules & free sizing calculator.",
+    "heroSummary": "NYC and Tri-State production warehouses operating from Queens, Brooklyn, Long Island, and Northern New Jersey to supply Javits Center, piers, rooftops, and private estates.",
+    "conventionAnchors": [
+      "Javits Center (Midtown West)",
+      "Pier 36 & Hudson River Park Piers",
+      "Hudson Yards & Rockefeller Center Plazas",
+      "Brooklyn Navy Yard & Duggal Greenhouse",
+      "Metropolitan Pavilion & Glasshouse Chelsea"
+    ],
+    "weatherAndBallastNotes": "Manhattan and waterfront piers combine narrow curbside loading windows, strict building freight-elevator dimensions, and Hudson/East River wind funnels. Confirm rooftop live-load PSF ratings with building engineers before specifying concrete ballast or steel-deck subfloors. Nor'easter rain, coastal gusts, and winter freeze protection require clearspan framing with hard-wall or sealed-gutter options from October through April.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): NYC Department of Buildings (DOB) requires Temporary Place of Assembly (TPA) permits and stamped PE filings for large enclosed structures (typically >400 sq ft or >75 occupants depending on occupancy), plus FDNY flame-retardancy compliance (NFPA 701) and open-flame/heater restrictions. Street closures and curbside truck staging require NYC DOT permits. Plan 30–45 days ahead in Manhattan.",
+    "warehouseCorridors": [
+      "Long Island City & Maspeth (Queens)",
+      "Red Hook & Sunset Park (Brooklyn)",
+      "Secaucus & Moonachie (Meadowlands, NJ)",
+      "Long Island (Nassau & Suffolk)",
+      "Stamford & Westchester Tri-State"
+    ],
+    "permitShortFlag": "New York City (DOB / FDNY / DOT): Large tents trigger DOB Temporary Place of Assembly permits, FDNY flame certs, and DOT curbside load-in permits. Plan 30–45 days ahead and confirm with local AHJ.",
+    "nearbyMarkets": [
+      "washington-dc",
+      "chicago",
+      "atlanta",
+      "miami"
+    ],
+    "faqs": [
+      {
+        "q": "Why are most large NYC staging and tent warehouses across the river in NJ or Queens?",
+        "a": "Manhattan lacks affordable ground-level dock warehouses for 40-foot aluminum beams and 53-foot trailers. Staging and tent yards base in Secaucus/NJ, Long Island City, Brooklyn, or Long Island and run timed box-truck shuttles."
+      },
+      {
+        "q": "What is the biggest hidden cost for Manhattan rooftop or loft staging installs?",
+        "a": "Freight elevator bottlenecks, union building engineer standby fees, restricted after-hours load-in windows, and breaking down oversize truss or deck pieces to fit inside passenger/service cabs."
+      },
+      {
+        "q": "Do NYC events need both DOB and FDNY sign-off for tented activations?",
+        "a": "Often yes for commercial tents and Temporary Places of Assembly. Coordinate stamped plans, NFPA 701 fabric certs, and egress lighting early with a licensed expediter and your local AHJ."
+      },
+      {
+        "q": "Why do NYC rooftop and Manhattan tent quotes cost more than suburban installs?",
+        "a": "Night/weekend load-in windows, box-truck shuttles from outer-borough or NJ warehouses, freight-elevator hand carries, NYC DOB/FDNY filing fees, and union labor rules routinely add substantial logistics cost beyond base equipment rental."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "NYC DOB & FDNY",
+      "permitLeadTime": "30–45 days (TPA/TPF)",
+      "peakSeasons": "Upfronts/Galas (Apr–Jun), NYFW & UNGA (Sep), Holiday (Dec)",
+      "unionAndDockNotes": "Javits Center and major Manhattan hotels operate with strict union labor (Local 1/Teamsters), tight curbside loading windows, and freight-elevator size caps. Expect box-truck shuttles from NJ/Long Island yards to Manhattan streets.",
+      "ballastAndWindSummary": "Rooftop PSF live-load checks; compact freight-elevator pole lengths; concrete ballast"
+    }
+  },
+  {
+    "slug": "dallas",
+    "name": "Dallas–Fort Worth, TX",
+    "shortName": "Dallas–Fort Worth",
+    "state": "TX",
+    "stateName": "Texas",
+    "regionGroup": "South",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Dallas–Fort Worth Tent & Stage Rentals (7 Yards)",
+    "metaDescription": "7 link-checked DFW tent, staging, scenic & AV yards across Dallas, Grand Prairie & Fort Worth. Texas storm ballast, fire permits & free sizing tool.",
+    "heroSummary": "North Texas clearspan tent, scenic fabrication, staging, and AV warehouses positioned across Grand Prairie, Carrollton/Addison, Dallas, and Fort Worth.",
+    "conventionAnchors": [
+      "Kay Bailey Hutchison Convention Center Dallas",
+      "Fort Worth Convention Center",
+      "Gaylord Texan Resort (Grapevine)",
+      "Fair Park & Klyde Warren Park",
+      "AT&T Stadium & Arlington Entertainment District"
+    ],
+    "weatherAndBallastNotes": "North Texas sees rapid spring thunderstorm squall lines (60+ mph microbursts) and intense June–September heat exceeding 100°F. Anchor clearspan structures with engineered ballast or approved staking after 811 locates, maintain documented wind-action evacuation plans, and pair sealed white vinyl roofs with oversized spot/package A/C units on dedicated whisper diesel generators.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): Dallas Fire-Rescue and surrounding Tarrant/Collin/Denton County fire marshals generally enforce IFC thresholds (400 sq ft enclosed / 700 sq ft open canopy), NFPA 701 flame-retardancy certificates, exit lighting, fire extinguishers, and site plans showing 20-ft fire-lane clearances. Submit applications 14–30 days prior to build.",
+    "warehouseCorridors": [
+      "Grand Prairie / Roy Orr & I-30 Corridor",
+      "Carrollton & Addison Airport Industrial",
+      "Dallas Design District & Deep Ellum",
+      "Irving / Las Colinas & DFW Airport",
+      "Fort Worth & Arlington Logistics"
+    ],
+    "permitShortFlag": "Dallas–Fort Worth (Dallas Fire-Rescue / IFC): Expect 400 sq ft enclosed / 700 sq ft open canopy permit triggers, NFPA 701 certs, and wind evacuation plans. Confirm with the specific DFW municipality AHJ.",
+    "nearbyMarkets": [
+      "austin",
+      "houston",
+      "phoenix",
+      "atlanta"
+    ],
+    "faqs": [
+      {
+        "q": "Which cities in DFW house the largest event production warehouses?",
+        "a": "Grand Prairie, Carrollton (near Addison Airport), Irving/DFW Airport, and east Dallas/Deep Ellum host the heaviest concentration of clearspan tent, scenic, and national AV production warehouses."
+      },
+      {
+        "q": "Are tent permit rules the same across Dallas, Fort Worth, Frisco, and Irving?",
+        "a": "No—each municipality issues permits through its own fire marshal office. Most follow the IFC 400/700 sq ft baseline, but inspection fees, electrical sign-offs, and submittal lead times vary by city."
+      },
+      {
+        "q": "How do you cool a clearspan tent during a Texas summer corporate event?",
+        "a": "Use opaque block-out white roofs, sealed perimeter walls or glass doors, high-tonnage commercial package A/C units ducted under the eaves, and dedicated power distribution sized above peak afternoon draw."
+      },
+      {
+        "q": "How far in advance should DFW event tents and staging be reserved?",
+        "a": "Book 4–6 weeks out for spring (March–May) and fall (September–November) outdoor corporate seasons. Confirm exact Fire Marshal lead times with the specific municipality—Dallas, Irving, Frisco, and Fort Worth each process permits separately."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "Dallas Fire-Rescue & Fort Worth Fire",
+      "permitLeadTime": "14–21 days",
+      "peakSeasons": "Spring Corporate (Mar–May), State Fair & Fall Galas (Sep–Nov)",
+      "unionAndDockNotes": "DFW is a right-to-work market—Kay Bailey Hutchison Convention Center and private suburban venues allow direct rental-yard truck delivery with fewer union restrictions than northern metros, though hotel AV exclusivity rules still apply.",
+      "ballastAndWindSummary": "Spring storm gusts; non-penetrating concrete ballast on hot asphalt lots"
+    }
+  },
+  {
+    "slug": "austin",
+    "name": "Austin, TX",
+    "shortName": "Austin",
+    "state": "TX",
+    "stateName": "Texas",
+    "regionGroup": "South",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Austin Clearspan Tent & Event Staging (7 Yards)",
+    "metaDescription": "7 link-checked Austin tent, staging, lighting, AV & generator yards serving Downtown, COTA & Hill Country. AFD permit guide & free sizing calculator.",
+    "heroSummary": "Central Texas event production yards built for Downtown brand activations, multi-day tech conferences, Circuit of the Americas builds, and Hill Country estates.",
+    "conventionAnchors": [
+      "Austin Convention Center & Red River District",
+      "Palmer Events Center",
+      "Circuit of the Americas (COTA)",
+      "Q2 Stadium & Moody Center",
+      "Downtown Brand Activation Lots & Hill Country Venues"
+    ],
+    "weatherAndBallastNotes": "Austin experiences intense spring storm cells, flash-flood drainage hazards along creekside parks, and sustained 95–105°F heat from May through September. Hill Country limestone venues often forbid or block deep staking—verify concrete ballast requirements early and use adjustable scaffold subfloors for rocky or sloped terrain. Reserve clearspans 6–12 weeks early for March festival weeks and October race weekends.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): Austin Fire Department (AFD) generally enforces IFC temporary membrane-structure permits above 400 sq ft enclosed / 700 sq ft open canopy, NFPA 701 flame certificates, fire-extinguisher spacing, and strict egress paths. Downtown street closures and amplified sound require Austin Center for Events (ACE) coordination, with longer lead times during peak spring/fall festivals.",
+    "warehouseCorridors": [
+      "Southeast Austin / Smith School Rd & Hwy 71",
+      "North Austin / Metric Blvd & MoPac",
+      "East Austin / FM 969 Corridor",
+      "RR 2222 / Lakeway Approach",
+      "Round Rock & Pflugerville Industrial"
+    ],
+    "permitShortFlag": "Austin (AFD / ACE): Enclosed tents >400 sq ft and open canopies >700 sq ft trigger AFD temporary permits and NFPA 701 certs; peak March/October dates require extended ACE review. Confirm with local AHJ.",
+    "nearbyMarkets": [
+      "dallas",
+      "houston",
+      "phoenix",
+      "nashville"
+    ],
+    "faqs": [
+      {
+        "q": "When do Austin clearspan tents and whisper generators sell out?",
+        "a": "Mid-March (tech/music activation week) and October (Formula 1 race weekend and fall festivals) routinely lock out regional clearspan and generator fleets 8–12+ weeks in advance."
+      },
+      {
+        "q": "Can you stake tents into Austin Hill Country venues?",
+        "a": "Shallow topsoil over solid limestone frequently prevents safe stake embedment. Ask your vendor for a site pull-test or budget non-penetrating concrete ballast blocks."
+      },
+      {
+        "q": "What city agencies review outdoor brand activations in Downtown Austin?",
+        "a": "Most public-facing downtown builds coordinate with the Austin Center for Events (ACE), Austin Fire Department (AFD), and Transportation/Right-of-Way departments for sidewalk or street closures."
+      },
+      {
+        "q": "How early do Austin staging and generator vendors sell out for SXSW and F1?",
+        "a": "Clearspan tents, whisper generators, and modular stages routinely book out 10–14 weeks before SXSW (March) and ACL/Formula 1 (October). Lock equipment holds and Austin Fire Dept permits before finalizing activation floor plans."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "Austin Fire Dept (AFD)",
+      "permitLeadTime": "14–30 days (ACE for street closures)",
+      "peakSeasons": "SXSW (Mar), ACL & F1 (Oct), Spring Weddings/Tech (Apr–May)",
+      "unionAndDockNotes": "Right-to-work labor environment with direct vendor dock access at most venues and Hill Country ranches. Downtown brand activations during SXSW require City of Austin ACE special-event permits and strict street-closure scheduling.",
+      "ballastAndWindSummary": "Flash-storm gusts; limestone/sloped Hill Country terrain needs subfloor leveling"
+    }
+  },
+  {
+    "slug": "houston",
+    "name": "Houston, TX",
+    "shortName": "Houston",
+    "state": "TX",
+    "stateName": "Texas",
+    "regionGroup": "South",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Houston Clearspan Tent & Stage Rentals (7 Yards)",
+    "metaDescription": "7 link-checked Houston tent, industrial structure, staging, AV & power yards serving NRG & GRB. Gulf Coast wind/HVAC notes & sizing calculator.",
+    "heroSummary": "Large-span commercial tenting, industrial structure, staging, and AV warehouses along Beltway 8, Brittmoore, S Post Oak, and Northwest Houston.",
+    "conventionAnchors": [
+      "George R. Brown Convention Center",
+      "NRG Park & NRG Center",
+      "Discovery Green & Buffalo Bayou Park",
+      "The Woodlands Waterway Marriott",
+      "Post Oak & Galleria Corporate Campuses"
+    ],
+    "weatherAndBallastNotes": "Houston's Gulf Coast climate brings high humidity, heavy convective downpours, saturated clay soils, and tropical storm/hurricane-season wind considerations (June–November). Industrial clearspan structures should include engineered wind-load ratings, sealed rain gutters, raised cassette flooring above standing water, and high-capacity dehumidifying HVAC packages powered by sound-attenuated diesel generators.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): City of Houston Fire Department (HFD) Life Safety Bureau / Harris County Fire Marshal generally require permits for enclosed tents over 400 sq ft and open canopies over 700 sq ft (confirm exact commercial assembly thresholds), NFPA 701 flame certificates, fire lanes, and site plans filed 14–30 days in advance. Large semi-permanent industrial structures trigger Houston Permitting Center structural review.",
+    "warehouseCorridors": [
+      "Brittmoore Rd & West Beltway 8",
+      "S Post Oak & Southwest Industrial",
+      "W 11th St / Heights & NW Industrial",
+      "E 40th St / Northside Logistics",
+      "Hammerly Blvd / Humble / IAH Corridor"
+    ],
+    "permitShortFlag": "Houston (HFD / Harris County Fire Marshal): Expect IFC 400/700 sq ft tent permits, NFPA 701 certs, and wind/drainage checks for Gulf Coast weather. Confirm exact triggers with local AHJ.",
+    "nearbyMarkets": [
+      "austin",
+      "dallas",
+      "orlando",
+      "atlanta"
+    ],
+    "faqs": [
+      {
+        "q": "Why do Houston corporate tents often need larger HVAC tonnage than dry-climate cities?",
+        "a": "High latent humidity forces A/C units to remove moisture before dropping air temperature. Undersized units create condensation inside clear-top roofs and muggy airflow during crowded receptions."
+      },
+      {
+        "q": "What should planners check for outdoor tents at NRG Park or Discovery Green?",
+        "a": "Confirm drainage grade, fire-lane clearance widths, concrete ballast requirements on paved plazas, and backup power placement away from noise-sensitive stage mics."
+      },
+      {
+        "q": "Do Houston industrial tent yards serve petrochemical and disaster-response builds too?",
+        "a": "Yes. Several Houston clearspan houses maintain heavy-duty engineered inventory designed for long-term plant turnarounds and temporary warehouses alongside corporate event structures."
+      },
+      {
+        "q": "Do enclosed event tents in Houston require specialized HVAC planning?",
+        "a": "Yes. From April through October, high Gulf Coast humidity requires commercial spot coolers or ducted AC tonnage plus dedicated whisper-generator power—standard fans alone will not control indoor tent condensation or heat."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "Houston Fire Dept (HFD)",
+      "permitLeadTime": "14–30 days",
+      "peakSeasons": "Rodeo & Energy Tech (Feb–May), Fall Galas (Oct–Nov)",
+      "unionAndDockNotes": "George R. Brown Convention Center and NRG Park enforce general-contractor dock scheduling and rigging approvals. Private energy campuses and industrial yards offer wide truck access for heavy clearspan and generator drops.",
+      "ballastAndWindSummary": "Gulf humidity/heavy HVAC loads; coastal wind-rated frames & storm drainage"
+    }
+  },
+  {
+    "slug": "miami",
+    "name": "Miami & South Florida",
+    "shortName": "Miami",
+    "state": "FL",
+    "stateName": "Florida",
+    "regionGroup": "South",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Miami & South FL Tent & Stage Rentals (6 Yards)",
+    "metaDescription": "6 link-checked Miami, Doral & Ft Lauderdale tent, staging, lighting & AV yards. HVHZ wind-load/PE permit rules & free event sizing calculator.",
+    "heroSummary": "South Florida clearspan structure, staging, and AV warehouses positioned in Doral, Miramar, Fort Lauderdale, and Wynwood-adjacent logistics hubs.",
+    "conventionAnchors": [
+      "Miami Beach Convention Center",
+      "Bayfront Park & Museum Park (Downtown)",
+      "Wynwood & Design District Activation Lots",
+      "Broward County Convention Center (Fort Lauderdale)",
+      "Miami Marine Stadium & South Beach Oceanfront"
+    ],
+    "weatherAndBallastNotes": "Miami-Dade and Broward counties sit inside Florida's High-Velocity Hurricane Zone (HVHZ) with extreme coastal salt-air exposure, strong onshore gusts, and sudden tropical squalls. Tented activations near the oceanfront or Intracoastal require PE-engineered wind ratings, galvanized/aluminum frames, heavy concrete ballast (beachfront prohibits deep staking near turtle/dune zones), raised flooring for sudden downpours, and substantial dehumidifying HVAC.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): Miami-Dade, City of Miami, and City of Miami Beach Building & Fire departments enforce strict Florida Building Code / HVHZ standards. Expect temporary tent permits above 100–400 sq ft depending on municipality (Miami Beach is notably strict on oceanfront/Art Basel builds), Florida PE-stamped structural drawings, NFPA 701 flame certs, and 30–45+ day review lead times during peak December–March season.",
+    "warehouseCorridors": [
+      "Doral (NW 21st–67th St Industrial)",
+      "Miramar / West Broward Logistics",
+      "Fort Lauderdale / NW 27th St Corridor",
+      "Hialeah & Medley Freight Yards",
+      "Wynwood / NW 36th St Production Hub"
+    ],
+    "permitShortFlag": "Miami & Miami Beach (HVHZ): South Florida enforces strict wind-load codes, PE-stamped drawings, NFPA 701 certs, and earlier permit filings (30–45+ days during Art Basel/winter peak). Confirm with local AHJ.",
+    "nearbyMarkets": [
+      "orlando",
+      "atlanta",
+      "houston",
+      "new-york"
+    ],
+    "faqs": [
+      {
+        "q": "Why do Miami Beach tent permits take longer than other US cities?",
+        "a": "HVHZ wind-load engineering, coastal environmental reviews, and extreme peak demand (December art fairs, F1 race week, winter galas) drive multi-department reviews. Start engineering drawings 45+ days ahead."
+      },
+      {
+        "q": "Where do South Florida's largest clearspan and AV warehouses operate?",
+        "a": "Doral, Medley, Hialeah, Miramar, and Fort Lauderdale host the majority of heavy staging, clearspan, and corporate AV warehouses serving Miami Beach and Downtown venues."
+      },
+      {
+        "q": "Can clear-top tents be cooled during Miami daytime events?",
+        "a": "Clear vinyl acts like a greenhouse under subtropical sun. Reserve clear-top roofs for evening receptions or add white block-out liner roofs and oversized commercial A/C tonnage for daytime use."
+      },
+      {
+        "q": "Why do Miami tent permits take longer than other US cities?",
+        "a": "Miami-Dade sits in Florida's High-Velocity Hurricane Zone (HVHZ), meaning large clearspans often require site-specific PE-stamped wind-load drawings and municipal building/fire reviews. Start permit paperwork 30–45 days before load-in."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "Miami-Dade Fire Rescue (HVHZ)",
+      "permitLeadTime": "30–45 days (PE-stamped)",
+      "peakSeasons": "Art Basel (Dec), Winter/Resort Season (Jan–Apr), F1 Miami (May)",
+      "unionAndDockNotes": "Miami Beach Convention Center and oceanfront resorts have tight delivery curfews, strict noise ordinances, and preferred in-house rigging teams. Confirm beach-sand vs. concrete ballast access and elevator dimensions early.",
+      "ballastAndWindSummary": "HVHZ high wind-load; PE-stamped drawings & heavy concrete ballast standard"
+    }
+  },
+  {
+    "slug": "atlanta",
+    "name": "Atlanta, GA",
+    "shortName": "Atlanta",
+    "state": "GA",
+    "stateName": "Georgia",
+    "regionGroup": "South",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Atlanta Clearspan Tent & Stage Rentals (7 Yards)",
+    "metaDescription": "7 link-checked Metro Atlanta tent, staging, rigging, lighting & AV yards in Norcross & West Midtown. AFRD permit guide & free sizing calculator.",
+    "heroSummary": "Southeast logistics hub supplying clearspan tents, corporate staging, lighting, and rigging for GWCC, Downtown hotels, film stages, and regional tours.",
+    "conventionAnchors": [
+      "Georgia World Congress Center (GWCC)",
+      "Centennial Olympic Park",
+      "Mercedes-Benz Stadium & State Farm Arena",
+      "AmericasMart Atlanta",
+      "Piedmont Park & Cobb Galleria Centre"
+    ],
+    "weatherAndBallastNotes": "Atlanta combines steep Piedmont hills/red-clay lawns with fast-moving spring/summer thunderstorms and high summer humidity. Sloped park and estate footprints frequently require scaffold subflooring and perimeter drainage trenches. Winter freeze-thaw events are brief but require enclosed heated sidewalls between November and February.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): City of Atlanta Fire Rescue Department and Fulton/DeKalb/Gwinnett County fire marshals generally enforce IFC thresholds (400 sq ft enclosed / 700 sq ft open canopy), NFPA 701 flame certificates, exit signage, and fire extinguisher spacing. Events inside City of Atlanta parks or right-of-way also route through the Mayor's Office of Special Events; allow 21–45 days ahead.",
+    "warehouseCorridors": [
+      "Norcross / Crescent Dr & Best Friend Rd (NE)",
+      "West Midtown / Hills Ave & General Truman",
+      "Great Southwest Pkwy & Fulton Industrial",
+      "Airport South / College Park",
+      "Marietta & Cobb Logistics"
+    ],
+    "permitShortFlag": "Atlanta (Atlanta Fire Rescue / County AHJs): Plan on IFC 400/700 sq ft tent permits, NFPA 701 certs, and Mayor's Office of Special Events filings for park/street activations. Confirm with local AHJ.",
+    "nearbyMarkets": [
+      "nashville",
+      "orlando",
+      "miami",
+      "washington-dc"
+    ],
+    "faqs": [
+      {
+        "q": "Why is Norcross such a major cluster for Atlanta event warehouses?",
+        "a": "I-85 access in Norcross/Gwinnett gives tent, staging, and AV fleets direct highway routing to Downtown Atlanta convention venues as well as Southeast regional tours toward Charlotte, Nashville, and Orlando."
+      },
+      {
+        "q": "Does Atlanta require separate permits for tents inside city parks?",
+        "a": "Yes. Public park events require Mayor's Office of Special Events approval in addition to Fire Rescue membrane-structure permits and underground utility locates prior to staking."
+      },
+      {
+        "q": "What staging considerations apply to Atlanta outdoor festivals?",
+        "a": "Factor in lightning ground-monitoring protocols, weighted ballast on paved plazas around Centennial Olympic Park, and raised waterproof cable runs across red-clay lawns."
+      },
+      {
+        "q": "Which industrial submarkets anchor Atlanta event staging warehouses?",
+        "a": "Large tent, clearspan, and AV production warehouses cluster along the Norcross/Doraville/I-85 corridor, West Midtown, and southwest Atlanta near the airport for fast interstate load-ins to GWCC and downtown hotels."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "Atlanta Fire Rescue Dept (AFRD)",
+      "permitLeadTime": "14–30 days",
+      "peakSeasons": "Spring Corporate (Mar–May), Fall Trade Shows (Sep–Nov)",
+      "unionAndDockNotes": "Georgia World Congress Center handles major convention freight with scheduled dock slots and exclusive rigging rules. Right-to-work market—direct delivery to film stages, Buckhead hotels, and corporate campuses is straightforward.",
+      "ballastAndWindSummary": "Afternoon thunderstorms; concrete ballast on asphalt & red-clay drainage plans"
+    }
+  },
+  {
+    "slug": "san-francisco",
+    "name": "San Francisco Bay Area",
+    "shortName": "San Francisco",
+    "state": "CA",
+    "stateName": "California",
+    "regionGroup": "West",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "San Francisco Bay Tent & Stage Rentals (7 Yards)",
+    "metaDescription": "7 link-checked SF Bay Area tent, staging, lighting & AV yards (Brisbane, Oakland, San Jose). SFFD 400/700 sq ft permits & sizing calculator.",
+    "heroSummary": "Bay Area production warehouses operating from Brisbane, South San Francisco, Oakland, Richmond, and San Jose to supply Moscone Center, piers, and Silicon Valley campuses.",
+    "conventionAnchors": [
+      "Moscone Center (SoMa)",
+      "Fort Mason Center & Pier 27 Cruise Terminal",
+      "The Midway & Pier 70 (Dogpatch)",
+      "Civic Center Plaza & Union Square",
+      "Silicon Valley Corporate Campuses (Mountain View / San Jose)"
+    ],
+    "weatherAndBallastNotes": "San Francisco Bay generates brisk afternoon winds (20–35+ mph along piers and Fort Mason) and sudden marine-layer fog drops of 15–20°F after sunset. Specify wind-rated clearspan frames with perimeter sidewalls, ballasted truss towers, and forced-air heating even during summer months. Tight SoMa dock hours and steep street grades require box trucks rather than 53-foot semis for many urban venues.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): Under California Fire Code enforced by SFFD (and Santa Clara / Alameda / San Mateo fire departments), enclosed tents over 400 sq ft and open-sided canopies over 700 sq ft require temporary membrane-structure permits, California State Fire Marshal (CSFM) flame-retardancy certificates, exit signs, and extinguishers. Pier and waterfront venues also require Port of San Francisco or NPS clearance. File 21–30 days ahead.",
+    "warehouseCorridors": [
+      "Brisbane & South San Francisco (Peninsula)",
+      "Oakland & San Leandro (East Bay)",
+      "Richmond / I-80 Corridor",
+      "San Jose / Hartog Dr (South Bay)",
+      "Hayward & Union City Industrial"
+    ],
+    "permitShortFlag": "San Francisco Bay Area (SFFD / CA Fire Code): Enclosed tents >400 sq ft and open canopies >700 sq ft require permits and CSFM flame certs; piers need Port of SF review. Confirm with local AHJ.",
+    "nearbyMarkets": [
+      "los-angeles",
+      "san-diego",
+      "las-vegas",
+      "phoenix"
+    ],
+    "faqs": [
+      {
+        "q": "Why should San Francisco summer outdoor events still budget tent heaters?",
+        "a": "Marine fog and bay breezes regularly drop waterfront evening temperatures into the low 50s°F even in July and August. Enclosed sidewalls and indirect-fired or patio heaters keep corporate guests comfortable."
+      },
+      {
+        "q": "Where do Bay Area rental fleets stage inventory outside Downtown SF?",
+        "a": "Heavy warehouses operate in Brisbane, South San Francisco, Oakland, Richmond, and San Jose to avoid downtown congestion while keeping 15–45 minute delivery reach to Moscone and Silicon Valley campuses."
+      },
+      {
+        "q": "Are California CSFM flame certificates different from standard NFPA 701 tags?",
+        "a": "Yes—California Fire Marshals look specifically for California State Fire Marshal (CSFM) registration seals or Title 19 compliance on vinyl tops, sidewalls, drapes, and scenic fabrics."
+      },
+      {
+        "q": "Do outdoor events in San Francisco need tent sidewalls and heaters in summer?",
+        "a": "Usually yes. Even in July and August, Bay fog and afternoon marine winds drop waterfront and rooftop temperatures rapidly after 4 PM. Specify weighted sidewalls and thermostatic indirect-fired heaters outside egress lanes."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "San Francisco Fire Dept (SFFD)",
+      "permitLeadTime": "21–30 days",
+      "peakSeasons": "Tech Conferences (Mar–Jun, Sep–Nov), Holiday (Dec)",
+      "unionAndDockNotes": "Moscone Center uses strict union labor (IATSE/Teamsters) and marshaling yards. Downtown SF hills, narrow loading bays, and curbside permit rules mean many jobs shuttle gear from Brisbane/South SF yards via 26ft box trucks.",
+      "ballastAndWindSummary": "Cold Bay wind gusts; enclosed sidewalls + heaters year-round; heavy ballast"
+    }
+  },
+  {
+    "slug": "san-diego",
+    "name": "San Diego, CA",
+    "shortName": "San Diego",
+    "state": "CA",
+    "stateName": "California",
+    "regionGroup": "West",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "San Diego Tent, Stage & Rigging Rentals (6 Yards)",
+    "metaDescription": "6 link-checked San Diego tent, staging, lighting & AV yards in Miramar & Kearny Mesa. SDFD 400/700 sq ft permit guide & free sizing calculator.",
+    "heroSummary": "Coastal and Miramar-corridor warehouses supplying the San Diego Convention Center, Gaslamp activations, Embarcadero Marina Park, and Coronado resorts.",
+    "conventionAnchors": [
+      "San Diego Convention Center (Gaslamp)",
+      "Embarcadero Marina Park North & South",
+      "The Rady Shell at Jacobs Park",
+      "Hotel del Coronado & Resort Lawns",
+      "Liberty Station & Petco Park Plazas"
+    ],
+    "weatherAndBallastNotes": "San Diego enjoys mild year-round weather, but bayfront sites (Embarcadero, Coronado, Mission Bay) see steady afternoon onshore breezes that uplift lightweight pop-ups. Concrete ballast blocks are mandatory on paved Gaslamp streets and piers. Coastal June Gloom brings damp evening air, so warm-white bistro lighting, wind walls, and electric or propane heaters help late-evening buyouts.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): Under the California Fire Code enforced by San Diego Fire-Rescue (SDFD), enclosed tents over 400 sq ft and open-sided canopies over 700 sq ft require temporary membrane-structure permits, CSFM flame certificates, egress signage, and extinguishers. Waterfront builds also coordinate with Port of San Diego Special Events. Allow 21–30 days prior to load-in.",
+    "warehouseCorridors": [
+      "Miramar Rd & Consolidated Way (92121/92126)",
+      "Sorrento Valley & Pacific Heights",
+      "Kearny Mesa Industrial",
+      "National City & Chula Vista",
+      "Carlsbad / North County"
+    ],
+    "permitShortFlag": "San Diego (SDFD / CA Fire Code): Enclosed tents >400 sq ft and open canopies >700 sq ft require temporary permits and CSFM flame certs; waterfront builds need Port of San Diego review. Confirm with local AHJ.",
+    "nearbyMarkets": [
+      "los-angeles",
+      "phoenix",
+      "las-vegas",
+      "san-francisco"
+    ],
+    "faqs": [
+      {
+        "q": "Where are San Diego's main staging, tent, and AV warehouses located?",
+        "a": "Miramar, Sorrento Valley, and Kearny Mesa hold the highest density of commercial tent yards and corporate AV warehouses—typically 20–30 minutes north of the San Diego Convention Center."
+      },
+      {
+        "q": "Do Embarcadero Marina Park events require Port of San Diego approval?",
+        "a": "Yes. Tidelands and bayfront parks fall under Port of San Diego permitting alongside SDFD tent/fire inspections and Coastal Commission considerations for larger multi-day structures."
+      },
+      {
+        "q": "When should I book tenting for peak San Diego convention weeks?",
+        "a": "Major July pop-culture and summer/fall medical conventions tie up Gaslamp lots, waterfront stages, and clearspan structures 2–4+ months ahead."
+      },
+      {
+        "q": "When do San Diego rental yards face peak equipment shortages?",
+        "a": "Comic-Con (July) and major spring/fall biotech and defense conferences pull inventory from both San Diego and Los Angeles County yards. Reserve clearspans, stages, and whisper generators 6–10 weeks ahead for summer downtown builds."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "San Diego Fire-Rescue (SDFD)",
+      "permitLeadTime": "14–30 days",
+      "peakSeasons": "Comic-Con (Jul), Spring/Fall Conferences (Mar–Jun, Sep–Nov)",
+      "unionAndDockNotes": "San Diego Convention Center uses union marshaling and exclusive overhead rigging partners. Bayfront parks (Embarcadero) and coastal resorts require SDFD + Port of San Diego permits plus non-penetrating ballast on pavers.",
+      "ballastAndWindSummary": "Coastal breezes; weighted sidewalls & non-penetrating ballast on bayfront pavers"
+    }
+  },
+  {
+    "slug": "phoenix",
+    "name": "Phoenix & Scottsdale, AZ",
+    "shortName": "Phoenix–Scottsdale",
+    "state": "AZ",
+    "stateName": "Arizona",
+    "regionGroup": "Southwest",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Phoenix & Scottsdale Tent & Stage Rentals (7 Yards)",
+    "metaDescription": "7 link-checked Phoenix & Scottsdale tent, staging, rigging & AV yards. Desert ballast, HVAC heat planning, fire permits & sizing calculator.",
+    "heroSummary": "Valley of the Sun commercial tenting, clearspan, staging, and touring production warehouses supporting Downtown Phoenix, WestWorld of Scottsdale, and resort golf tournaments.",
+    "conventionAnchors": [
+      "Phoenix Convention Center (Downtown)",
+      "WestWorld of Scottsdale",
+      "TPC Scottsdale & Resort Event Lawns",
+      "State Farm Stadium (Glendale)",
+      "Scottsdale Waterfront & Camelback Resort Corridors"
+    ],
+    "weatherAndBallastNotes": "Extreme heat (105–115°F May–September) restricts daytime outdoor builds to shaded, aggressively air-conditioned clearspans and early-morning crew load-ins. Monsoon season (June–September) brings sudden microbursts and haboob dust storms capable of toppling under-ballasted structures. Rocky desert caliche often defeats hand-driven stakes—budget concrete ballast blocks or hydraulic auger anchoring.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): Phoenix Fire Department and Scottsdale Fire Department generally enforce IFC thresholds (400 sq ft enclosed / 700 sq ft open canopy), NFPA 701 flame certificates, fire-lane setbacks, and PE-stamped structural drawings for larger clearspans (especially winter tournament hospitality builds). Submit 21–30 days prior to load-in.",
+    "warehouseCorridors": [
+      "Sky Harbor / E Grant St Industrial",
+      "West Buckeye Rd / SW Phoenix Production",
+      "North Phoenix / N 19th Ave & Deer Valley",
+      "Tempe & Chandler Logistics",
+      "Scottsdale Airpark"
+    ],
+    "permitShortFlag": "Phoenix & Scottsdale (IFC / Local Fire Depts): Expect 400/700 sq ft permit triggers, NFPA 701 certs, PE-stamped wind plans on large clearspans, and heat/monsoon safety plans. Confirm with local AHJ.",
+    "nearbyMarkets": [
+      "las-vegas",
+      "san-diego",
+      "los-angeles",
+      "dallas"
+    ],
+    "faqs": [
+      {
+        "q": "When is peak corporate event and tenting season in Phoenix and Scottsdale?",
+        "a": "October through April is prime outdoor season—especially January–March during major golf tournaments, spring training, and auto auctions, when clearspan inventory books out months early."
+      },
+      {
+        "q": "What wind hazards should planners account for during summer monsoon season?",
+        "a": "Monsoon microbursts hit rapidly with 50–70 mph straight-line gusts and blowing dust. Use engineered clearspans, concrete ballast blocks, sealed sidewalls, and a designated weather-evacuation spotter."
+      },
+      {
+        "q": "Where do Phoenix event production warehouses sit relative to Scottsdale?",
+        "a": "Major structure and rigging yards cluster near Sky Harbor Airport (Grant St), West Buckeye Rd, North Phoenix (19th Ave/Deer Valley), and Tempe—all within 20–35 minutes of Scottsdale resorts and WestWorld."
+      },
+      {
+        "q": "What months are peak season for outdoor events in Phoenix and Scottsdale?",
+        "a": "October through April is prime outdoor season, peaking around January–February major golf and sporting events. May–September outdoor events require shade canopies, misters, or enclosed air-conditioned clearspan structures with heavy generator support."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "Phoenix Fire & Scottsdale Fire",
+      "permitLeadTime": "14–21 days",
+      "peakSeasons": "Peak Resort/Golf (Oct–Apr), Super Bowl/Waste Mgmt (Jan–Feb)",
+      "unionAndDockNotes": "Right-to-work market with wide resort and desert-venue access. Phoenix Convention Center requires dock scheduling and approved rigging vendors; Scottsdale resorts restrict overnight noise and stake holes in manicured lawns.",
+      "ballastAndWindSummary": "Monsoon/dust gusts; hard desert soil blocks; high-tonnage AC Apr–Oct"
+    }
+  },
+  {
+    "slug": "nashville",
+    "name": "Nashville, TN",
+    "shortName": "Nashville",
+    "state": "TN",
+    "stateName": "Tennessee",
+    "regionGroup": "South",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Nashville Tent, Stage & Rigging Rentals (5 Yards)",
+    "metaDescription": "5 link-checked Nashville tent, staging, rigging & AV yards near Music City Center. NFD permit guidance, weather notes & free sizing calculator.",
+    "heroSummary": "Middle Tennessee tenting, touring rigging, staging, and AV production warehouses serving Music City Center, Broadway activations, and corporate resort buyouts.",
+    "conventionAnchors": [
+      "Music City Center (Downtown)",
+      "Gaylord Opryland Resort & Convention Center",
+      "Nissan Stadium & Ascend Amphitheater",
+      "Lower Broadway & Riverfront Park",
+      "Marathon Music Works & Berry Hill Studios"
+    ],
+    "weatherAndBallastNotes": "Nashville sees active severe-weather corridors in spring and fall—including sudden wind shear, heavy downpours, and lightning risk—plus hot, humid summers requiring dehumidifying HVAC. Middle Tennessee karst terrain can present shallow limestone rock beneath thin turf, so verify staking depth before relying on pins for large clearspans and keep concrete ballast options ready.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): Nashville Fire Department (NFD) Fire Marshal's Office generally applies IFC membrane-structure permitting above 400 sq ft enclosed / 700 sq ft open canopy, NFPA 701 flame certificates, illuminated exit signs, and extinguisher coverage. Events closing Downtown streets or riverfront parks coordinate with Metro Nashville Public Works / Special Events. Plan 14–30 days ahead.",
+    "warehouseCorridors": [
+      "Fesslers Pkwy & Elm Hill Pike",
+      "Brick Church Park Dr (North Nashville)",
+      "Centennial Blvd (West Nashville)",
+      "Norris Ave / Berry Hill",
+      "Antioch & La Vergne Logistics"
+    ],
+    "permitShortFlag": "Nashville (NFD / Metro Special Events): Expect IFC 400/700 sq ft tent permit triggers, NFPA 701 certs, and Metro street/park approvals for Broadway and riverfront builds. Confirm with local AHJ.",
+    "nearbyMarkets": [
+      "atlanta",
+      "chicago",
+      "austin",
+      "washington-dc"
+    ],
+    "faqs": [
+      {
+        "q": "What advantages does Nashville have for corporate rigging and AV?",
+        "a": "Because of its deep live-music touring ecosystem, Nashville maintains heavy stock of ETCP-certified riggers, truss, moving lights, and concert-grade audio within 15 minutes of Music City Center."
+      },
+      {
+        "q": "Do Downtown Nashville street activations need Metro Special Events review?",
+        "a": "Yes. Closing sidewalks, parking bays, or riverfront areas around Lower Broadway requires Metro Nashville Special Events and Traffic/Parking coordination alongside NFD tent/fire permits."
+      },
+      {
+        "q": "Where do Nashville's main tent and AV warehouses operate?",
+        "a": "Key B2B hubs cluster along Fesslers Parkway, Brick Church Park Drive, Centennial Boulevard, and Berry Hill/Norris Avenue, keeping dock transit times short to Downtown and Opryland."
+      },
+      {
+        "q": "How far ahead should staging and lighting be booked in Nashville?",
+        "a": "Touring music production overlaps heavily with corporate conferences from April through June and September through November. Reserve modular stages, truss, and clearspan tents 6–8 weeks early—especially around CMA Fest and major downtown awards."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "Nashville Fire Dept (NFD)",
+      "permitLeadTime": "14–21 days",
+      "peakSeasons": "Spring Music/Corp (Apr–Jun), Fall Conferences (Sep–Nov)",
+      "unionAndDockNotes": "Music City Center and Gaylord Opryland maintain dedicated dock schedules and in-house AV/rigging rules. Right-to-work Tennessee market allows direct rental-yard delivery to farms, rooftops, and private Downtown lots.",
+      "ballastAndWindSummary": "Sudden storm gusts; turf flooring for spring rain & concrete ballast on lots"
+    }
+  },
+  {
+    "slug": "washington-dc",
+    "name": "Washington, D.C. & National Harbor",
+    "shortName": "Washington, D.C.",
+    "state": "DC",
+    "stateName": "District of Columbia",
+    "regionGroup": "Northeast",
+    "status": "live",
+    "featuredSlotAvailable": true,
+    "metaTitle": "Washington DC Tent, Stage & AV Rentals (7 Yards)",
+    "metaDescription": "7 link-checked DC, MD & Northern VA tent, staging, rigging & AV yards serving WEWCC & National Harbor. DMV permit notes & free sizing calculator.",
+    "heroSummary": "DMV production warehouses operating from Beltsville, Gaithersburg, Springfield, and Chantilly to serve federal summits, associations, National Harbor, and embassy galas.",
+    "conventionAnchors": [
+      "Walter E. Washington Convention Center",
+      "Gaylord National Resort (National Harbor, MD)",
+      "National Mall & Federal Parkland (NPS)",
+      "The Wharf & Union Market District",
+      "Mellon Auditorium & Ronald Reagan Building"
+    ],
+    "weatherAndBallastNotes": "DC spans four distinct seasons: humid 90°F+ summers requiring sealed clearspan HVAC, winter snow/freeze conditions requiring rated roof beams and indirect-fired heat, and coastal-influenced river gusts along The Wharf and National Harbor. Staking is strictly prohibited on the National Mall, concrete plazas, and historic embassy grounds—non-penetrating ballast blocks or water weights with ground-protection mats are mandatory.",
+    "permittingOverview": "Planning guidance (confirm with local AHJ): Permitting varies by exact jurisdiction: DC DOB & DC FEMS inside the District (generally >400 sq ft enclosed / >700 sq ft open canopy with NFPA 701 certs and structural drawings for large spans), National Park Service (NPS) special-use permits for the National Mall, Prince George's County (MD) for National Harbor, and Fairfax/Arlington (VA) across the Potomac. Allow 30–60+ days for federal/NPS sites.",
+    "warehouseCorridors": [
+      "Beltsville & Landover (Prince George's, MD)",
+      "Gaithersburg & Laytonsville (Montgomery, MD)",
+      "Springfield & Lorton (Fairfax, VA)",
+      "Chantilly & Dulles South (VA)",
+      "Woodbridge / I-95 Corridor"
+    ],
+    "permitShortFlag": "Washington, D.C. / DMV: Jurisdiction splits across DC FEMS/DOB, NPS (National Mall), MD (National Harbor), and VA. Expect NFPA 701 certs, zero staking on federal turf, and 30–60 day lead times on NPS sites.",
+    "nearbyMarkets": [
+      "new-york",
+      "atlanta",
+      "chicago",
+      "nashville"
+    ],
+    "faqs": [
+      {
+        "q": "Can you stake tents into the National Mall or D.C. federal park grounds?",
+        "a": "No. National Park Service (NPS) rules strictly prohibit penetrating turf or stone with stakes. Plan on forklift-free or turf-protected ballast blocks and ground mats approved during NPS permitting."
+      },
+      {
+        "q": "Why do D.C. staging warehouses sit mostly in Maryland and Northern Virginia?",
+        "a": "Limited urban industrial zoning and strict commercial truck routing push large clearspan tent and production yards into Beltsville, Gaithersburg, Laytonsville, Springfield, and Chantilly."
+      },
+      {
+        "q": "How far ahead should association and summit builds file permits in the DMV?",
+        "a": "File DC DOB/FEMS, Prince George's County, or Northern Virginia tent permits 21–30 days ahead; federal parkland, National Mall, and security-sensitive street builds require 45–60+ days."
+      },
+      {
+        "q": "Do tent permits differ between DC, Maryland, and Northern Virginia?",
+        "a": "Yes. Washington, D.C. uses FEMS/DOB (plus National Park Service approvals on federal land), while National Harbor/Prince George's County and Arlington/Fairfax run separate county fire-marshal filings. Confirm the exact AHJ before finalizing drawings."
+      }
+    ],
+    "inventory": {
+      "metroHero": {
+        "available": true,
+        "partnerId": null
+      },
+      "categories": {
+        "tent-and-canopy-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "stage-and-dance-floor-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "corporate-event-lighting-and-av-rentals": {
+          "available": true,
+          "partnerId": null
+        },
+        "event-prop-and-scenic-warehouses": {
+          "available": true,
+          "partnerId": null
+        }
+      }
+    },
+    "localLogistics": {
+      "ahjAuthority": "DC FEMS & DOB",
+      "permitLeadTime": "21–30 days (NPS longer)",
+      "peakSeasons": "Policy/Galas (Apr–Jun, Sep–Nov), Inaugural/Spring (Jan–Apr)",
+      "unionAndDockNotes": "Walter E. Washington Convention Center and National Harbor enforce union freight/rigging schedules. Events on National Park Service land (National Mall) carry separate federal permitting, strict load-in hours, and zero staking rules.",
+      "ballastAndWindSummary": "Zero staking on historic plazas/Mall; strict non-penetrating ballast & security"
+    }
+  }
+]

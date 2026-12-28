@@ -1,0 +1,166 @@
+[
+  {
+    "id": "kirby-rentals-pro-em-orlando",
+    "name": "Kirby Rentals (A PRO EM Company)",
+    "categories": [
+      "tents",
+      "staging",
+      "props-scenic"
+    ],
+    "region": "Sunport / Taft Industrial",
+    "address": "503 Sunport Ln, Orlando, FL 32809",
+    "phone": "(407) 422-1001",
+    "website": "https://proem.org/",
+    "foundedOrScale": "Major Central Florida tent & infrastructure hub",
+    "capabilities": [
+      "Commercial frame and clearspan tent structures",
+      "Event staging and dance floors",
+      "Corporate gala seating and tabletop inventory",
+      "Multi-day convention and outdoor coordination"
+    ],
+    "notes": "Sunport Ln facility near MCO serving OCCC, resorts, and Central Florida campuses.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "orlando-stage-rental",
+    "name": "Orlando Stage Rental",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Winter Park / NE Orlando",
+    "address": "6848 Stapoint Ct, Winter Park, FL 32792",
+    "phone": "(407) 442-0254",
+    "website": "https://www.orlandostagerental.com/",
+    "foundedOrScale": "Dedicated Greater Orlando stage & lighting yard",
+    "capabilities": [
+      "Concert and corporate performance staging",
+      "Moving-head, wash, and LED uplight packages",
+      "PA audio and microphone systems",
+      "Stage skirting, stairs, and structural accessories"
+    ],
+    "notes": "Winter Park warehouse supplying modular decks and production lighting across Orange County.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "american-structure-tent-orlando",
+    "name": "American Structure Tent",
+    "categories": [
+      "tents",
+      "power-climate"
+    ],
+    "region": "Orlando / Regional",
+    "address": "Orlando, FL service hub",
+    "phone": null,
+    "website": "https://americanstructuretent.com/",
+    "foundedOrScale": "Engineered clearspan & temporary building contractor",
+    "capabilities": [
+      "Engineered clearspan fabric structures",
+      "Temporary climate control and HVAC systems",
+      "Corporate festival and trade-show pavilions",
+      "Long-term temporary storage buildings"
+    ],
+    "notes": "Regional structure-tent contractor handling large-span engineered Florida installs.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "mti-sound-lighting-staging",
+    "name": "MTI Sound, Lighting & Staging",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "International Drive",
+    "address": "8015 International Drive, Suite 115, Orlando, FL 32819",
+    "phone": "(407) 330-0906",
+    "website": "https://mtisound.com/",
+    "foundedOrScale": "I-Drive corridor full-service AV & staging house",
+    "capabilities": [
+      "Keynote and concert staging decks",
+      "Line-array audio and wireless microphones",
+      "Stage lighting rigs and DMX control",
+      "Technical show staffing near OCCC"
+    ],
+    "notes": "Positioned directly on International Drive for rapid Orange County Convention Center access.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "rentaland-tents-events-orlando",
+    "name": "Rentaland Tents and Events",
+    "categories": [
+      "tents",
+      "staging",
+      "props-scenic"
+    ],
+    "region": "South OBT (32837)",
+    "address": "11829 S Orange Blossom Trail, Ste B, Orlando, FL 32837",
+    "phone": "(407) 851-7368",
+    "website": "https://rentalandparties.com/",
+    "foundedOrScale": "Orlando commercial tent, flooring & staging yard",
+    "capabilities": [
+      "Commercial tent and canopy rentals",
+      "Event flooring and dance floors",
+      "Modular staging risers and skirting",
+      "Corporate tables, chairs, and lighting"
+    ],
+    "notes": "South Orange Blossom Trail warehouse covering South Orlando, Kissimmee, and resort corridor.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "tentlogix-florida-orlando",
+    "name": "TentLogix",
+    "categories": [
+      "tents",
+      "staging",
+      "power-climate"
+    ],
+    "region": "Orlando / Regional",
+    "address": "Indiantown / Jensen Beach, FL (serves Orlando statewide)",
+    "phone": "(772) 781-4804",
+    "website": "https://www.tentlogix.com/",
+    "foundedOrScale": "Florida large-span clearspan structure contractor",
+    "capabilities": [
+      "25m and 40m engineered clearspan structures",
+      "Elevated cassette flooring and staging decks",
+      "High-tonnage tent HVAC and power generation",
+      "Tent lighting grids and glass/hard sidewalls"
+    ],
+    "notes": "Major Florida clearspan operator handling high-wind corporate builds across Orlando.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "4wall-entertainment-orlando",
+    "name": "4Wall Entertainment (Orlando)",
+    "categories": [
+      "lighting-av",
+      "staging"
+    ],
+    "region": "Orlando / Regional",
+    "address": "Orlando, FL (Central Florida branch)",
+    "phone": null,
+    "website": "https://www.4wall.com/",
+    "foundedOrScale": "National lighting, video & rigging rental house",
+    "capabilities": [
+      "Lighting, truss, motors, and chain hoists",
+      "LED video walls and playback control",
+      "Pro audio systems for corporate keynotes",
+      "Central Florida convention and arena support"
+    ],
+    "notes": "Supplies rigging, lighting, and video inventory to OCCC and major Orlando resorts.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

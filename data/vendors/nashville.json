@@ -1,0 +1,119 @@
+[
+  {
+    "id": "curated-events-nashville",
+    "name": "Curated Events Nashville",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "North & West Nashville",
+    "address": "444 Brick Church Park Dr, Nashville, TN 37207",
+    "phone": "(615) 822-4392",
+    "website": "https://curatedevents.com/",
+    "foundedOrScale": "Major Middle Tennessee tent & staging hub",
+    "capabilities": [
+      "Clearspan, clear-top, and frame structures",
+      "Elevated event flooring and dance floors",
+      "Modular staging decks and risers",
+      "Tent lighting and corporate gala furnishings"
+    ],
+    "notes": "Operates warehouse on Brick Church Park Dr plus West Nashville showroom on Centennial Blvd.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "nashville-tent-and-awning",
+    "name": "Nashville Tent & Awning",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "Nashville Metro",
+    "address": "Nashville, TN (Middle Tennessee headquarters)",
+    "phone": null,
+    "website": "https://ntaco.com/",
+    "foundedOrScale": "Long-running regional tent & Bil-Jax floor yard",
+    "capabilities": [
+      "Heavy-duty commercial clearspan and pole tents",
+      "Bil-Jax event flooring and subfloor decks",
+      "Custom staging installations",
+      "Regional Middle Tennessee logistics"
+    ],
+    "notes": "Legacy Nashville tent contractor handling corporate, civic, and large estate builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "nashville-audio-visual",
+    "name": "Nashville Audio Visual",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Fesslers Pkwy / Downtown",
+    "address": "830 Fesslers Pkwy #119, Nashville, TN 37210",
+    "phone": "(615) 988-4554",
+    "website": "https://nashvilleaudiovisual.com/",
+    "foundedOrScale": "Fesslers Pkwy full production & rigging warehouse",
+    "capabilities": [
+      "Stage lighting rigs and DMX programming",
+      "Box truss, rigging, and hanging points",
+      "Concert/corporate PA audio and LED walls",
+      "Modular staging platforms and decks"
+    ],
+    "notes": "Minutes from Music City Center and Lower Broadway for rapid event load-ins.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "cp-rigging-nashville",
+    "name": "C.P. Rigging",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Downtown / 4th Ave S",
+    "address": "515 4th Ave S, Nashville, TN 37210",
+    "phone": "(615) 232-2525",
+    "website": "https://www.cprigging.com/",
+    "foundedOrScale": "Dedicated Nashville production rigging firm",
+    "capabilities": [
+      "Entertainment and production rigging crews",
+      "Overhead load calculations and inspections",
+      "Industrial rope access and motor rigging",
+      "AV staging structural support"
+    ],
+    "notes": "Downtown Nashville rigging specialist supporting arenas, conventions, and tours.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "nashville-lighting-and-production",
+    "name": "Nashville Lighting & Production",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Nashville Metro",
+    "address": "Nashville, TN",
+    "phone": null,
+    "website": "https://nashvillelightingandproduction.com/",
+    "foundedOrScale": "Corporate & concert production design house",
+    "capabilities": [
+      "Concert and corporate lighting packages",
+      "Audio production and playback systems",
+      "Stage decks and visual backdrops",
+      "Turnkey technical show production"
+    ],
+    "notes": "Serves Nashville corporate summits, awards shows, and live music venues.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

@@ -4,15 +4,15 @@ import path from 'node:path';
 import http from 'node:http';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
+import { CATEGORY_SLOTS, SITE_URL } from './config.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = __dirname;
 const DIST_DIR = process.env.CHECK_DIST_DIR
   ? path.resolve(process.env.CHECK_DIST_DIR)
   : path.join(ROOT, 'dist');
-const VENDORS_PATH = process.env.CHECK_VENDORS_PATH
-  ? path.resolve(process.env.CHECK_VENDORS_PATH)
-  : path.join(ROOT, 'data', 'vendors.json');
+const MARKETS_PATH = path.join(ROOT, 'data', 'markets.json');
+const VENDORS_DIR = path.join(ROOT, 'data', 'vendors');
 const ARTIFACTS_DIR = process.env.CHECK_ARTIFACTS_DIR
   ? path.resolve(process.env.CHECK_ARTIFACTS_DIR)
   : path.join(ROOT, 'artifacts');
@@ -34,25 +34,17 @@ const BANNED_WORDS = [
 
 const PLACEHOLDER_TOKENS = [
   'TODO',
+  'REPLACE_',
   'Lorem ipsum',
   'example.com',
+  'YOURDOMAIN.COM',
   '[Insert',
   'configure-your-',
 ];
 
-const REQUIRED_CATEGORIES = ['tents', 'staging', 'lighting-av', 'props-scenic'];
-
-const REQUIRED_DIST_FILES = [
-  'index.html',
-  'tent-and-canopy-rentals-los-angeles/index.html',
-  'stage-and-dance-floor-rentals-los-angeles/index.html',
-  'corporate-event-lighting-and-av-rentals-los-angeles/index.html',
-  'event-prop-and-scenic-warehouses-los-angeles/index.html',
-  'get-featured/index.html',
-  'sitemap.xml',
-  'robots.txt',
-  '_headers',
-];
+const VALID_CATEGORIES = ['tents', 'staging', 'lighting-av', 'power-climate', 'props-scenic'];
+const REQUIRED_LA_CATEGORIES = ['tents', 'staging', 'lighting-av', 'props-scenic'];
+const LA_CAT_SLUGS = CATEGORY_SLOTS.map((c) => c.slug);
 
 const failures = [];
 
@@ -100,210 +92,390 @@ function stripTagsAndScriptsForProse(html) {
     .replace(/&quot;/gi, '"');
 }
 
-function checkVendorsData() {
-  const relLoc = path.relative(ROOT, VENDORS_PATH) || VENDORS_PATH;
-  if (!fs.existsSync(VENDORS_PATH)) {
-    fail('Existing vendors.json file', 'File missing', relLoc);
-    return;
-  }
-
-  const rawText = fs.readFileSync(VENDORS_PATH, 'utf8');
-
-  for (const token of PLACEHOLDER_TOKENS) {
-    if (rawText.includes(token)) {
-      fail(`Zero placeholder token "${token}"`, `Found "${token}"`, relLoc);
-    }
-  }
-
-  let vendors;
-  try {
-    vendors = JSON.parse(rawText);
-  } catch (err) {
-    fail('Valid JSON array in vendors.json', `JSON parse error: ${err.message}`, relLoc);
-    return;
-  }
-
-  if (!Array.isArray(vendors)) {
-    fail('JSON array of vendors', typeof vendors, relLoc);
-    return;
-  }
-
-  if (vendors.length < 20) {
-    fail('>= 20 verified LA County vendors', `${vendors.length} vendors`, relLoc);
-  }
-
-  const seenUrls = new Map();
-  const seenIds = new Set();
-  const coveredCategories = new Set();
-
-  vendors.forEach((v, idx) => {
-    const loc = `${relLoc}[${idx}] (${v?.id || v?.name || 'unknown'})`;
-    const requiredKeys = [
-      'id',
-      'name',
-      'categories',
-      'region',
-      'address',
-      'website',
-      'foundedOrScale',
-      'capabilities',
-      'featured',
-      'lastChecked',
-      'httpStatus',
-    ];
-    for (const k of requiredKeys) {
-      if (!(k in v) || v[k] === undefined || v[k] === '') {
-        fail(`Non-empty field "${k}"`, String(v[k]), loc);
-      }
-    }
-    if (!('phone' in v)) {
-      fail('Explicit "phone" key (string or null)', 'missing key', loc);
-    }
-    if (v.phone !== null && typeof v.phone !== 'string') {
-      fail('phone is string or null', typeof v.phone, loc);
-    }
-    if (typeof v.phone === 'string' && /(?:^|\D)555-\d{4}/.test(v.phone)) {
-      fail('Real phone number (no 555- placeholder)', v.phone, loc);
-    }
-    if (seenIds.has(v.id)) {
-      fail('Unique vendor id', `Duplicate id "${v.id}"`, loc);
-    }
-    seenIds.add(v.id);
-
-    if (!Array.isArray(v.categories) || v.categories.length === 0) {
-      fail('Non-empty categories array', JSON.stringify(v.categories), loc);
-    } else {
-      for (const c of v.categories) {
-        if (!REQUIRED_CATEGORIES.includes(c)) {
-          fail(`Valid category in ${REQUIRED_CATEGORIES.join(', ')}`, c, loc);
-        }
-        coveredCategories.add(c);
-      }
-    }
-
-    if (!Array.isArray(v.capabilities) || v.capabilities.length < 3 || v.capabilities.length > 5) {
-      fail('3–5 concrete capabilities', `${Array.isArray(v.capabilities) ? v.capabilities.length : typeof v.capabilities}`, loc);
-    }
-
-    if (typeof v.featured !== 'boolean') {
-      fail('boolean featured flag', typeof v.featured, loc);
-    }
-
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(v.lastChecked || ''))) {
-      fail('lastChecked formatted YYYY-MM-DD', String(v.lastChecked), loc);
-    }
-
-    if (typeof v.httpStatus !== 'number' || v.httpStatus < 200 || v.httpStatus >= 400) {
-      fail('Resolved httpStatus (200–399)', String(v.httpStatus), loc);
-    }
-
-    const normUrl = normalizeUrl(v.website);
-    if (!/^https?:\/\//i.test(String(v.website || ''))) {
-      fail('Absolute http(s) website URL', String(v.website), loc);
-    } else if (seenUrls.has(normUrl)) {
-      fail('Unique vendor website URL', `Duplicate of ${seenUrls.get(normUrl)}: ${v.website}`, loc);
-    } else {
-      seenUrls.set(normUrl, v.id);
-    }
-  });
-
-  for (const cat of REQUIRED_CATEGORIES) {
-    if (!coveredCategories.has(cat)) {
-      fail(`At least 1 vendor in category "${cat}"`, '0 vendors', relLoc);
-    }
-  }
-}
-
-function checkDistFilesAndHtml() {
-  if (!fs.existsSync(DIST_DIR)) {
-    fail('Built dist/ directory', 'dist/ directory missing', DIST_DIR);
+function checkMarketsAndVendors() {
+  if (!fs.existsSync(MARKETS_PATH)) {
+    fail('Existing data/markets.json', 'File missing', MARKETS_PATH);
     return [];
   }
 
-  for (const reqFile of REQUIRED_DIST_FILES) {
-    const fullPath = path.join(DIST_DIR, reqFile);
-    if (!fs.existsSync(fullPath)) {
-      fail(`Required output file ${reqFile}`, 'File missing', fullPath);
+  const rawMarkets = fs.readFileSync(MARKETS_PATH, 'utf8');
+  for (const token of PLACEHOLDER_TOKENS) {
+    if (rawMarkets.includes(token)) {
+      fail(`Zero placeholder token "${token}"`, `Found "${token}"`, 'data/markets.json');
+    }
+  }
+
+  let markets;
+  try {
+    markets = JSON.parse(rawMarkets);
+  } catch (err) {
+    fail('Valid JSON in data/markets.json', err.message, 'data/markets.json');
+    return [];
+  }
+
+  if (!Array.isArray(markets) || markets.length !== 15) {
+    fail('15 markets in data/markets.json', `${Array.isArray(markets) ? markets.length : typeof markets}`, 'data/markets.json');
+  }
+
+  const marketSlugs = new Set(markets.map((m) => m.slug));
+  if (marketSlugs.size !== markets.length) {
+    fail('Unique market slugs', `${marketSlugs.size} unique of ${markets.length}`, 'data/markets.json');
+  }
+
+  for (const m of markets) {
+    const loc = `data/markets.json (${m.slug})`;
+    for (const k of [
+      'slug',
+      'name',
+      'shortName',
+      'state',
+      'stateName',
+      'regionGroup',
+      'metaTitle',
+      'metaDescription',
+      'heroSummary',
+      'weatherAndBallastNotes',
+      'permittingOverview',
+      'permitShortFlag',
+    ]) {
+      if (!m[k] || typeof m[k] !== 'string' || !m[k].trim()) {
+        fail(`Non-empty "${k}"`, String(m[k]), loc);
+      }
+    }
+
+    // Validate slot inventory block
+    if (!m.inventory || !m.inventory.metroHero || typeof m.inventory.metroHero.available !== 'boolean') {
+      fail('inventory.metroHero.available boolean', JSON.stringify(m.inventory?.metroHero), loc);
+    }
+    if (!m.inventory?.categories || typeof m.inventory.categories !== 'object') {
+      fail('inventory.categories map', String(m.inventory?.categories), loc);
+    } else {
+      for (const catSlug of LA_CAT_SLUGS) {
+        const slot = m.inventory.categories[catSlug];
+        if (!slot || typeof slot.available !== 'boolean' || !('partnerId' in slot)) {
+          fail(`inventory.categories["${catSlug}"] { available, partnerId }`, JSON.stringify(slot), loc);
+        }
+      }
+    }
+
+    if (!Array.isArray(m.conventionAnchors) || m.conventionAnchors.length < 3) {
+      fail('>= 3 conventionAnchors', `${m.conventionAnchors?.length}`, loc);
+    }
+    if (!Array.isArray(m.warehouseCorridors) || m.warehouseCorridors.length < 3) {
+      fail('>= 3 warehouseCorridors', `${m.warehouseCorridors?.length}`, loc);
+    }
+    if (!Array.isArray(m.faqs) || m.faqs.length < 3) {
+      fail('>= 3 city-specific FAQs', `${m.faqs?.length}`, loc);
+    }
+    if (!m.localLogistics || typeof m.localLogistics !== 'object') {
+      fail('localLogistics object present', String(m.localLogistics), loc);
+    } else {
+      for (const lk of ['ahjAuthority', 'permitLeadTime', 'peakSeasons', 'unionAndDockNotes', 'ballastAndWindSummary']) {
+        if (!m.localLogistics[lk] || typeof m.localLogistics[lk] !== 'string' || !m.localLogistics[lk].trim()) {
+          fail(`Non-empty localLogistics.${lk}`, String(m.localLogistics[lk]), loc);
+        }
+      }
+    }
+    if (!Array.isArray(m.nearbyMarkets) || m.nearbyMarkets.length < 2) {
+      fail('>= 2 nearbyMarkets', `${m.nearbyMarkets?.length}`, loc);
+    } else {
+      for (const nm of m.nearbyMarkets) {
+        if (!marketSlugs.has(nm) || nm === m.slug) {
+          fail('Valid distinct nearbyMarket slug', nm, loc);
+        }
+      }
+    }
+
+    const vPath = path.join(VENDORS_DIR, `${m.slug}.json`);
+    if (!fs.existsSync(vPath)) {
+      fail(`Existing vendor file for ${m.slug}`, 'File missing', vPath);
+      continue;
+    }
+
+    const rawVendors = fs.readFileSync(vPath, 'utf8');
+    for (const token of PLACEHOLDER_TOKENS) {
+      if (rawVendors.includes(token)) {
+        fail(`Zero placeholder token "${token}"`, `Found "${token}"`, `data/vendors/${m.slug}.json`);
+      }
+    }
+
+    let vendors;
+    try {
+      vendors = JSON.parse(rawVendors);
+    } catch (err) {
+      fail('Valid JSON array', err.message, `data/vendors/${m.slug}.json`);
+      continue;
+    }
+
+    const minCount = m.slug === 'los-angeles' ? 24 : 5;
+    if (!Array.isArray(vendors) || vendors.length < minCount) {
+      fail(`>= ${minCount} verified vendors for ${m.slug}`, `${Array.isArray(vendors) ? vendors.length : typeof vendors}`, `data/vendors/${m.slug}.json`);
+      continue;
+    }
+
+    const seenIds = new Set();
+    const seenUrls = new Map();
+    const coveredCats = new Set();
+
+    vendors.forEach((v, idx) => {
+      const vloc = `data/vendors/${m.slug}.json[${idx}] (${v?.id || v?.name || 'unknown'})`;
+      for (const k of [
+        'id',
+        'name',
+        'categories',
+        'region',
+        'address',
+        'website',
+        'foundedOrScale',
+        'capabilities',
+        'featured',
+        'lastChecked',
+        'httpStatus',
+      ]) {
+        if (!(k in v) || v[k] === undefined || v[k] === '') {
+          fail(`Non-empty field "${k}"`, String(v[k]), vloc);
+        }
+      }
+      if (!('phone' in v) || (v.phone !== null && typeof v.phone !== 'string')) {
+        fail('phone is string or null', String(v.phone), vloc);
+      }
+      if (typeof v.phone === 'string' && /(?:^|\D)555-\d{4}/.test(v.phone)) {
+        fail('Real phone number (no 555-)', v.phone, vloc);
+      }
+      if (seenIds.has(v.id)) fail('Unique vendor id', `Duplicate "${v.id}"`, vloc);
+      seenIds.add(v.id);
+
+      if (!Array.isArray(v.categories) || v.categories.length === 0) {
+        fail('Non-empty categories array', JSON.stringify(v.categories), vloc);
+      } else {
+        for (const c of v.categories) {
+          if (!VALID_CATEGORIES.includes(c)) fail('Valid category', c, vloc);
+          coveredCats.add(c);
+        }
+      }
+
+      if (!Array.isArray(v.capabilities) || v.capabilities.length < 3 || v.capabilities.length > 5) {
+        fail('3–5 capabilities', `${v.capabilities?.length}`, vloc);
+      }
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(String(v.lastChecked || ''))) {
+        fail('lastChecked YYYY-MM-DD', String(v.lastChecked), vloc);
+      }
+      if (typeof v.httpStatus !== 'number' || v.httpStatus < 200 || v.httpStatus >= 400) {
+        fail('httpStatus 200–399', String(v.httpStatus), vloc);
+      }
+
+      const normUrl = normalizeUrl(v.website);
+      if (!/^https?:\/\//i.test(String(v.website || ''))) {
+        fail('Absolute http(s) URL', String(v.website), vloc);
+      } else if (seenUrls.has(normUrl)) {
+        fail('Unique vendor URL within market', `Duplicate of ${seenUrls.get(normUrl)}: ${v.website}`, vloc);
+      } else {
+        seenUrls.set(normUrl, v.id);
+      }
+    });
+
+    if (m.slug === 'los-angeles') {
+      for (const reqCat of REQUIRED_LA_CATEGORIES) {
+        if (!coveredCats.has(reqCat)) fail(`LA category "${reqCat}" covered`, '0 vendors', 'data/vendors/los-angeles.json');
+      }
+    }
+  }
+
+  return markets;
+}
+
+function checkDistFilesAndHtml(markets) {
+  if (!fs.existsSync(DIST_DIR)) {
+    fail('Built dist/ directory', 'dist/ missing', DIST_DIR);
+    return [];
+  }
+
+  const requiredFiles = [
+    'index.html',
+    'calculator/index.html',
+    'permits/index.html',
+    'advertise/index.html',
+    'advertise/welcome/index.html',
+    'about/index.html',
+    'contact/index.html',
+    'privacy/index.html',
+    'terms/index.html',
+    '404.html',
+    'favicon.svg',
+    'og-image.png',
+    'sitemap.xml',
+    'robots.txt',
+    '_headers',
+    '_redirects',
+    ...markets.map((m) => `${m.slug}/index.html`),
+    ...LA_CAT_SLUGS.map((s) => `los-angeles/${s}/index.html`),
+  ];
+
+  for (const reqFile of requiredFiles) {
+    const full = path.join(DIST_DIR, reqFile);
+    if (!fs.existsSync(full)) {
+      fail(`Required output file ${reqFile}`, 'File missing', full);
+    }
+  }
+
+  // Verify sitemap lists canonical URLs and EXCLUDES /advertise/welcome/
+  const sitemapPath = path.join(DIST_DIR, 'sitemap.xml');
+  if (fs.existsSync(sitemapPath)) {
+    const sm = fs.readFileSync(sitemapPath, 'utf8');
+    if (!sm.includes(`${SITE_URL}/`)) fail('sitemap.xml contains SITE_URL', 'Missing', 'dist/sitemap.xml');
+    if (sm.includes('/advertise/welcome/')) {
+      fail('sitemap.xml excludes /advertise/welcome/', 'Found welcome route in sitemap.xml', 'dist/sitemap.xml');
+    }
+    if (sm.includes('/404.html')) {
+      fail('sitemap.xml excludes /404.html', 'Found 404.html in sitemap.xml', 'dist/sitemap.xml');
+    }
+    for (const m of markets) {
+      if (!sm.includes(`${SITE_URL}/${m.slug}/`)) {
+        fail(`sitemap.xml contains /${m.slug}/`, 'Missing', 'dist/sitemap.xml');
+      }
+    }
+  }
+
+  // Verify _redirects has legacy LA 301s
+  const redirectsPath = path.join(DIST_DIR, '_redirects');
+  if (fs.existsSync(redirectsPath)) {
+    const rd = fs.readFileSync(redirectsPath, 'utf8');
+    if (!rd.includes('/tent-and-canopy-rentals-los-angeles /los-angeles/tent-and-canopy-rentals/ 301')) {
+      fail('Legacy LA 301 redirects in _redirects', 'Missing redirect rule', 'dist/_redirects');
+    }
+    if (!rd.includes('/get-featured /advertise/ 301')) {
+      fail('Legacy /get-featured 301 redirect in _redirects', 'Missing redirect rule', 'dist/_redirects');
     }
   }
 
   const htmlFiles = walkHtmlFiles(DIST_DIR);
-  if (htmlFiles.length === 0) {
-    fail('At least 1 compiled HTML page in dist/', '0 HTML files', DIST_DIR);
-    return [];
-  }
+  const seenTitles = new Map();
+  const seenDescs = new Map();
+  const seenCanonicals = new Map();
+  const marketSlugSet = new Set(markets.map((m) => m.slug));
 
   for (const filePath of htmlFiles) {
-    const rel = path.relative(DIST_DIR, filePath);
+    const rel = path.relative(DIST_DIR, filePath).replace(/\\/g, '/');
     const html = fs.readFileSync(filePath, 'utf8');
 
-    // Placeholder checks
     for (const token of PLACEHOLDER_TOKENS) {
       if (html.includes(token)) {
         fail(`Zero placeholder token "${token}"`, `Found "${token}"`, `dist/${rel}`);
       }
     }
-
-    // 555- phone check in HTML
     if (/(?:^|\D)555-\d{4}/.test(html)) {
-      fail('Zero 555- placeholder phone numbers', 'Matched 555-XXXX pattern', `dist/${rel}`);
+      fail('Zero 555- placeholder phone numbers', 'Matched 555-XXXX', `dist/${rel}`);
     }
 
-    // Exactly one <h1>
+    if (rel === 'advertise/welcome/index.html' || rel === '404.html') {
+      if (!/<meta\s+[^>]*name=["']robots["'][^>]*content=["']noindex,\s*nofollow["']/i.test(html)) {
+        fail(`noindex, nofollow meta tag on ${rel}`, 'Missing or incorrect robots meta', `dist/${rel}`);
+      }
+    }
+
     const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/gi) || [];
     if (h1Matches.length !== 1) {
-      fail('Exactly 1 <h1> element', `${h1Matches.length} <h1> elements`, `dist/${rel}`);
+      fail('Exactly 1 <h1> element', `${h1Matches.length} <h1>`, `dist/${rel}`);
     }
 
-    // Non-empty <title>
     const titleMatch = html.match(/<title>([\s\S]*?)<\/title>/i);
-    if (!titleMatch || !titleMatch[1].trim()) {
-      fail('Non-empty <title>', titleMatch ? 'Empty <title>' : 'Missing <title>', `dist/${rel}`);
+    const title = titleMatch ? titleMatch[1].trim() : '';
+    if (!title) {
+      fail('Non-empty <title>', 'Missing/empty', `dist/${rel}`);
+    } else if (seenTitles.has(title)) {
+      fail('Unique <title>', `Duplicate of ${seenTitles.get(title)}`, `dist/${rel}`);
+    } else {
+      seenTitles.set(title, rel);
     }
 
-    // Non-empty <meta name="description">
-    const descMatch = html.match(/<meta\s+[^>]*name=["']description["'][^>]*content=["']([^"']+)["'][^>]*>/i)
-      || html.match(/<meta\s+[^>]*content=["']([^"']+)["'][^>]*name=["']description["'][^>]*>/i);
-    if (!descMatch || !descMatch[1].trim()) {
-      fail('Non-empty <meta name="description">', 'Missing or empty', `dist/${rel}`);
+    const descMatch =
+      html.match(/<meta\s+[^>]*name=["']description["'][^>]*content=["']([^"']+)["'][^>]*>/i) ||
+      html.match(/<meta\s+[^>]*content=["']([^"']+)["'][^>]*name=["']description["'][^>]*>/i);
+    const desc = descMatch ? descMatch[1].trim() : '';
+    if (!desc) {
+      fail('Non-empty <meta name="description">', 'Missing/empty', `dist/${rel}`);
+    } else if (seenDescs.has(desc)) {
+      fail('Unique <meta name="description">', `Duplicate of ${seenDescs.get(desc)}`, `dist/${rel}`);
+    } else {
+      seenDescs.set(desc, rel);
     }
 
-    // Canonical & Open Graph
-    if (!/<link\s+[^>]*rel=["']canonical["'][^>]*href=["']https?:\/\/[^"']+["'][^>]*>/i.test(html)) {
-      fail('Valid <link rel="canonical">', 'Missing or invalid canonical link', `dist/${rel}`);
-    }
-    if (!/<meta\s+[^>]*property=["']og:title["'][^>]*content=["'][^"']+["'][^>]*>/i.test(html)) {
-      fail('Open Graph og:title meta tag', 'Missing og:title', `dist/${rel}`);
+    const canonMatch = html.match(/<link\s+[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["'][^>]*>/i);
+    const canonical = canonMatch ? canonMatch[1].trim() : '';
+    const expectedPath =
+      rel === 'index.html'
+        ? '/'
+        : rel === '404.html'
+          ? '/404.html'
+          : `/${rel.replace(/\/index\.html$/, '/')}`;
+    const expectedCanon = `${SITE_URL}${expectedPath}`;
+    if (canonical !== expectedCanon) {
+      fail(`Canonical equals ${expectedCanon}`, canonical || 'missing', `dist/${rel}`);
+    } else if (seenCanonicals.has(canonical)) {
+      fail('Unique canonical tag', `Duplicate of ${seenCanonicals.get(canonical)}`, `dist/${rel}`);
+    } else {
+      seenCanonicals.set(canonical, rel);
     }
 
-    // Valid JSON-LD
+    for (const og of ['og:title', 'og:description', 'og:url', 'og:type', 'og:image']) {
+      if (!new RegExp(`<meta\\s+[^>]*property=["']${og}["'][^>]*content=["'][^"']+["']`, 'i').test(html)) {
+        fail(`OpenGraph ${og}`, 'Missing', `dist/${rel}`);
+      }
+    }
+
+    const isNoindex = rel === '404.html' || rel === 'advertise/welcome/index.html';
+    if (!isNoindex) {
+      const decodedTitle = title.replace(/&amp;/g, '&').replace(/&ndash;/g, '–').replace(/&mdash;/g, '—');
+      const decodedDesc = desc.replace(/&amp;/g, '&').replace(/&ndash;/g, '–').replace(/&mdash;/g, '—');
+      if (decodedTitle.length > 62) {
+        fail('SERP <title> <= 62 chars', `${decodedTitle.length} chars ("${decodedTitle}")`, `dist/${rel}`);
+      }
+      if (decodedDesc.length < 110 || decodedDesc.length > 160) {
+        fail('SERP meta description 110–160 chars', `${decodedDesc.length} chars`, `dist/${rel}`);
+      }
+    }
+
     const ldMatches = [...html.matchAll(/<script\s+[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+    const ldTypes = new Set();
     if (ldMatches.length === 0) {
-      fail('At least 1 JSON-LD script block', '0 JSON-LD blocks', `dist/${rel}`);
+      fail('>= 1 JSON-LD block', '0', `dist/${rel}`);
     } else {
       ldMatches.forEach((m, idx) => {
         try {
           const parsed = JSON.parse(m[1]);
-          if (!parsed || typeof parsed !== 'object') {
-            fail('Valid JSON-LD object', typeof parsed, `dist/${rel} (JSON-LD #${idx + 1})`);
-          }
+          if (parsed && parsed['@type']) ldTypes.add(parsed['@type']);
         } catch (err) {
-          fail('Valid JSON-LD JSON.parse()', err.message, `dist/${rel} (JSON-LD #${idx + 1})`);
+          fail('Valid JSON-LD', err.message, `dist/${rel} (#${idx + 1})`);
         }
       });
     }
 
-    // Banned AI-slop words in visible prose & title/meta
-    const visibleText = `${titleMatch?.[1] || ''} ${descMatch?.[1] || ''} ${stripTagsAndScriptsForProse(html)}`;
+    const topSlug = expectedPath.replace(/^\/|\/$/g, '');
+    if (marketSlugSet.has(topSlug)) {
+      for (const reqType of ['BreadcrumbList', 'ItemList', 'FAQPage']) {
+        if (!ldTypes.has(reqType)) {
+          fail(`JSON-LD @type "${reqType}" on city hub`, `Found: ${Array.from(ldTypes).join(', ')}`, `dist/${rel}`);
+        }
+      }
+    }
+
+    if (rel === 'advertise/index.html' || rel === 'permits/index.html') {
+      for (const reqType of ['BreadcrumbList', 'WebPage', 'FAQPage']) {
+        if (!ldTypes.has(reqType)) {
+          fail(`JSON-LD @type "${reqType}" on /${rel.replace('/index.html', '/')}`, `Found: ${Array.from(ldTypes).join(', ')}`, `dist/${rel}`);
+        }
+      }
+    }
+
+    const visibleText = `${title} ${desc} ${stripTagsAndScriptsForProse(html)}`;
     for (const phrase of BANNED_WORDS) {
       const re = new RegExp(`\\b${escapeRegExp(phrase)}\\b`, 'i');
       const m = visibleText.match(re);
       if (m) {
-        fail(`Zero banned AI-slop phrase "${phrase}"`, `Found "${m[0]}"`, `dist/${rel}`);
+        fail(`Zero banned phrase "${phrase}"`, `Found "${m[0]}"`, `dist/${rel}`);
       }
     }
 
-    // Internal links resolve to existing files in dist/
     const hrefMatches = [...html.matchAll(/\bhref=["']([^"']+)["']/gi)];
     for (const m of hrefMatches) {
       const href = m[1].trim();
@@ -319,59 +491,39 @@ function checkDistFilesAndHtml() {
       }
       const cleanHref = href.split('#')[0].split('?')[0];
       if (!cleanHref) continue;
-
-      let target;
-      if (cleanHref.startsWith('/')) {
-        target = path.join(DIST_DIR, cleanHref);
-      } else {
-        target = path.resolve(path.dirname(filePath), cleanHref);
-      }
-      const candidates = [
-        target,
-        path.join(target, 'index.html'),
-      ];
-      const exists = candidates.some((p) => fs.existsSync(p) && fs.statSync(p).isFile());
+      const target = cleanHref.startsWith('/')
+        ? path.join(DIST_DIR, cleanHref)
+        : path.resolve(path.dirname(filePath), cleanHref);
+      const exists = [target, path.join(target, 'index.html')].some(
+        (p) => fs.existsSync(p) && fs.statSync(p).isFile()
+      );
       if (!exists) {
-        fail(`Internal link "${href}" resolves in dist/`, 'Target file not found', `dist/${rel}`);
+        fail(`Internal link "${href}" resolves`, 'Not found in dist/', `dist/${rel}`);
       }
     }
 
-    // Form control programmatic <label> check
     const labelFors = new Set(
       [...html.matchAll(/<label\b[^>]*\bfor=["']([^"']+)["'][^>]*>/gi)].map((m) => m[1])
     );
-    const wrappedBlocks = [...html.matchAll(/<label\b[^>]*>([\s\S]*?)<\/label>/gi)].map((m) => m[1]);
     const wrappedIds = new Set();
-    for (const block of wrappedBlocks) {
-      for (const idm of block.matchAll(/\bid=["']([^"']+)["']/gi)) {
-        wrappedIds.add(idm[1]);
-      }
+    for (const block of [...html.matchAll(/<label\b[^>]*>([\s\S]*?)<\/label>/gi)].map((m) => m[1])) {
+      for (const idm of block.matchAll(/\bid=["']([^"']+)["']/gi)) wrappedIds.add(idm[1]);
     }
-    const controlTags = [...html.matchAll(/<(input|select|textarea)\b([^>]*)>/gi)];
-    for (const ctrl of controlTags) {
+    for (const ctrl of [...html.matchAll(/<(input|select|textarea)\b([^>]*)>/gi)]) {
       const tagName = ctrl[1].toLowerCase();
       const attrs = ctrl[2];
       const typeMatch = attrs.match(/\btype=["']([^"']+)["']/i);
       const inputType = typeMatch ? typeMatch[1].toLowerCase() : 'text';
-      if (tagName === 'input' && ['hidden', 'submit', 'button', 'reset'].includes(inputType)) {
-        continue;
-      }
+      if (tagName === 'input' && ['hidden', 'submit', 'button', 'reset'].includes(inputType)) continue;
       const idMatch = attrs.match(/\bid=["']([^"']+)["']/i);
       const id = idMatch ? idMatch[1] : null;
-      const hasForLabel = id && labelFors.has(id);
-      const isWrapped = id && wrappedIds.has(id);
-      if (!hasForLabel && !isWrapped) {
-        fail(
-          `Programmatic <label> for <${tagName}>`,
-          `Missing matching <label for="${id || 'NO_ID'}">`,
-          `dist/${rel} (${ctrl[0].slice(0, 80)})`
-        );
+      if (!(id && (labelFors.has(id) || wrappedIds.has(id)))) {
+        fail(`Programmatic <label> for <${tagName}>`, `id="${id || 'NO_ID'}"`, `dist/${rel}`);
       }
     }
 
-    // Partner photography link check in footer (and below calculator on homepage)
     if (!html.includes('https://kyleespeletaphotography.com')) {
-      fail('Partner photography link in page footer', 'Missing kyleespeletaphotography.com link', `dist/${rel}`);
+      fail('Partner photography link in footer', 'Missing', `dist/${rel}`);
     }
   }
 
@@ -384,13 +536,11 @@ function getMimeType(filePath) {
     '.html': 'text/html; charset=utf-8',
     '.css': 'text/css; charset=utf-8',
     '.js': 'application/javascript; charset=utf-8',
-    '.mjs': 'application/javascript; charset=utf-8',
     '.json': 'application/json; charset=utf-8',
     '.xml': 'application/xml; charset=utf-8',
     '.txt': 'text/plain; charset=utf-8',
     '.svg': 'image/svg+xml',
     '.png': 'image/png',
-    '.ico': 'image/x-icon',
   };
   return map[ext] || 'application/octet-stream';
 }
@@ -420,10 +570,18 @@ function startStaticServer(rootDir) {
 }
 
 function resolveChromeExecutable() {
-  if (process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH && fs.existsSync(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH)) {
+  if (
+    process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH &&
+    fs.existsSync(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH)
+  ) {
     return process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH;
   }
-  const candidates = ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'];
+  const candidates = [
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    '/usr/bin/google-chrome',
+    '/usr/bin/chromium',
+    '/usr/bin/chromium-browser',
+  ];
   for (const c of candidates) {
     if (fs.existsSync(c)) return c;
   }
@@ -443,7 +601,7 @@ async function checkBrowserViewports(htmlFiles) {
   try {
     browser = await chromium.launch(launchOpts);
 
-    // 1. Mobile 390x844 across EVERY HTML page
+    // 1. Mobile 390x844 across ALL HTML pages
     const mobileCtx = await browser.newContext({ viewport: { width: 390, height: 844 } });
     const mobilePage = await mobileCtx.newPage();
 
@@ -454,8 +612,10 @@ async function checkBrowserViewports(htmlFiles) {
       mobilePage.removeAllListeners('pageerror');
       mobilePage.on('pageerror', (err) => pageErrors.push(err.message));
 
-      await mobilePage.goto(`${baseUrl}${route}`, { waitUntil: 'networkidle' });
-
+      const res = await mobilePage.goto(`${baseUrl}${route}`, { waitUntil: 'networkidle' });
+      if (!res || res.status() !== 200) {
+        fail('HTTP 200', String(res?.status()), `390x844 ${route}`);
+      }
       if (pageErrors.length > 0) {
         fail('Zero uncaught JS pageerrors', pageErrors.join('; '), `390x844 ${route}`);
       }
@@ -465,22 +625,17 @@ async function checkBrowserViewports(htmlFiles) {
         innerWidth: window.innerWidth,
       }));
       if (overflow.scrollWidth > overflow.innerWidth) {
-        fail(
-          `scrollWidth <= innerWidth (${overflow.innerWidth}px)`,
-          `scrollWidth=${overflow.scrollWidth}px`,
-          `390x844 ${route}`
-        );
+        fail(`scrollWidth <= ${overflow.innerWidth}px`, `scrollWidth=${overflow.scrollWidth}px`, `390x844 ${route}`);
+      }
+
+      if (route === '/' || route === '/calculator/') {
+        const h1Box = await mobilePage.locator('h1').first().boundingBox();
+        if (!h1Box || h1Box.y >= 844 || h1Box.height <= 0) {
+          fail('<h1> visible above fold (y < 844)', JSON.stringify(h1Box), `390x844 ${route} h1`);
+        }
       }
 
       if (route === '/') {
-        const h1Box = await mobilePage.locator('h1').first().boundingBox();
-        if (!h1Box || h1Box.y >= 844 || h1Box.height <= 0) {
-          fail('<h1> visible above fold (y < 844)', JSON.stringify(h1Box), '390x844 / h1');
-        }
-        const calcBox = await mobilePage.locator('#calculator').first().boundingBox();
-        if (!calcBox || calcBox.y >= 844 || calcBox.height <= 0) {
-          fail('#calculator visible above fold (y < 844)', JSON.stringify(calcBox), '390x844 / #calculator');
-        }
         await mobilePage.screenshot({
           path: path.join(ARTIFACTS_DIR, 'qa-mobile.png'),
           fullPage: true,
@@ -489,105 +644,130 @@ async function checkBrowserViewports(htmlFiles) {
     }
     await mobileCtx.close();
 
-    // 2. Desktop 1440x900 checks + interactive calculator verification
+    // 2. Desktop 1440x900 checks + interactive calculator + /advertise/ + filters
     const desktopCtx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
     const desktopPage = await desktopCtx.newPage();
     const desktopErrors = [];
     desktopPage.on('pageerror', (err) => desktopErrors.push(err.message));
 
-    await desktopPage.goto(`${baseUrl}/`, { waitUntil: 'networkidle' });
-
-    if (desktopErrors.length > 0) {
-      fail('Zero uncaught JS pageerrors on desktop', desktopErrors.join('; '), '1440x900 /');
+    for (const route of ['/', '/calculator/', '/permits/', '/los-angeles/', '/chicago/', '/advertise/', '/advertise/welcome/']) {
+      await desktopPage.goto(`${baseUrl}${route}`, { waitUntil: 'networkidle' });
+      const ov = await desktopPage.evaluate(() => ({
+        scrollWidth: document.documentElement.scrollWidth,
+        innerWidth: window.innerWidth,
+      }));
+      if (ov.scrollWidth > ov.innerWidth) {
+        fail(`Desktop scrollWidth <= ${ov.innerWidth}px`, `scrollWidth=${ov.scrollWidth}px`, `1440x900 ${route}`);
+      }
+      if (route === '/') {
+        await desktopPage.screenshot({
+          path: path.join(ARTIFACTS_DIR, 'qa-desktop.png'),
+          fullPage: true,
+        });
+      }
+      if (route === '/advertise/') {
+        await desktopPage.screenshot({
+          path: path.join(ARTIFACTS_DIR, 'qa-advertise-desktop.png'),
+          fullPage: true,
+        });
+      }
     }
 
-    const deskOverflow = await desktopPage.evaluate(() => ({
-      scrollWidth: document.documentElement.scrollWidth,
-      innerWidth: window.innerWidth,
-    }));
-    if (deskOverflow.scrollWidth > deskOverflow.innerWidth) {
-      fail(
-        `scrollWidth <= innerWidth (${deskOverflow.innerWidth}px)`,
-        `scrollWidth=${deskOverflow.scrollWidth}px`,
-        '1440x900 /'
-      );
-    }
-
-    // Capture clean default desktop screenshot first
-    await desktopPage.screenshot({
-      path: path.join(ARTIFACTS_DIR, 'qa-desktop.png'),
-      fullPage: true,
-    });
-
-    // Programmatic calculator interaction: 100 -> 400 guests, Asphalt / Lot, Stage checked
-    const initialSqftText = await desktopPage.locator('#calc-sqft').innerText();
-    const initialSqft = parseInt(initialSqftText.replace(/[^0-9]/g, ''), 10);
-
+    // Calculator interaction test
+    await desktopPage.goto(`${baseUrl}/calculator/`, { waitUntil: 'networkidle' });
+    const initialSqft = parseInt((await desktopPage.locator('#calc-sqft').innerText()).replace(/[^0-9]/g, ''), 10);
     await desktopPage.locator('#calc-guests-input').fill('400');
     await desktopPage.locator('#calc-guests-input').dispatchEvent('input');
     await desktopPage.locator('#calc-surface').selectOption('asphalt');
+    await desktopPage.locator('#calc-market').selectOption('chicago');
     const stageBox = desktopPage.locator('#calc-stage');
-    if (!(await stageBox.isChecked())) {
-      await stageBox.check();
-    }
+    if (!(await stageBox.isChecked())) await stageBox.check();
 
-    const updatedSqftText = await desktopPage.locator('#calc-sqft').innerText();
-    const updatedSqft = parseInt(updatedSqftText.replace(/[^0-9]/g, ''), 10);
+    const updatedSqft = parseInt((await desktopPage.locator('#calc-sqft').innerText()).replace(/[^0-9]/g, ''), 10);
     const permitText = await desktopPage.locator('#calc-permit').innerText();
     const ballastText = await desktopPage.locator('#calc-ballast').innerText();
     const stageText = await desktopPage.locator('#calc-stage-rec').innerText();
     const rfqSpecVal = await desktopPage.locator('#rfq-spec').inputValue();
+    const marketHref = await desktopPage.locator('#calc-market-link').getAttribute('href');
 
     if (!(updatedSqft > initialSqft && updatedSqft >= 3500)) {
-      fail(
-        'Calculated sq ft increases for 400 guests (>= 3500 sq ft)',
-        `initial=${initialSqft}, updated=${updatedSqft} ("${updatedSqftText}")`,
-        '1440x900 / #calc-sqft'
-      );
+      fail('Calculated sq ft >= 3500 for 400 guests', `${updatedSqft}`, '/calculator/ #calc-sqft');
     }
-
-    if (!/400\s*sq\s*ft|permit|fire/i.test(permitText)) {
-      fail(
-        'LA Fire Permit flag shown when tent > 400 sq ft',
-        permitText,
-        '1440x900 / #calc-permit'
-      );
+    if (!/chicago/i.test(permitText)) {
+      fail('Chicago permit flag shown when Chicago selected', permitText, '/calculator/ #calc-permit');
     }
-
-    if (!/ballast|water|concrete|staking/i.test(ballastText)) {
-      fail(
-        'Ballast warning shown for Asphalt / Lot surface',
-        ballastText,
-        '1440x900 / #calc-ballast'
-      );
+    if (!/ballast|staking/i.test(ballastText)) {
+      fail('Ballast warning shown for asphalt', ballastText, '/calculator/ #calc-ballast');
     }
-
     if (!/\d+['′]\s*[×x]\s*\d+['′]/i.test(stageText)) {
-      fail(
-        'Stage dimensions rendered when Stage is checked',
-        stageText,
-        '1440x900 / #calc-stage-rec'
-      );
+      fail('Stage dimensions shown', stageText, '/calculator/ #calc-stage-rec');
+    }
+    if (!rfqSpecVal.includes('400') || !/chicago/i.test(rfqSpecVal)) {
+      fail('RFQ spec includes 400 guests and Chicago', rfqSpecVal, '/calculator/ #rfq-spec');
+    }
+    if (marketHref !== '/chicago/') {
+      fail('#calc-market-link href updates to /chicago/', String(marketHref), '/calculator/ #calc-market-link');
     }
 
-    if (!rfqSpecVal.includes('400') || !/asphalt/i.test(rfqSpecVal) || !/stage/i.test(rfqSpecVal)) {
-      fail(
-        'RFQ spec pre-filled with 400 guests, Asphalt surface, and Stage details',
-        rfqSpecVal,
-        '1440x900 / #rfq-spec'
-      );
+    // Deep-link test: /calculator/?market=miami
+    await desktopPage.goto(`${baseUrl}/calculator/?market=miami`, { waitUntil: 'networkidle' });
+    const miamiVal = await desktopPage.locator('#calc-market').inputValue();
+    const miamiHref = await desktopPage.locator('#calc-market-link').getAttribute('href');
+    if (miamiVal !== 'miami' || miamiHref !== '/miami/') {
+      fail('Query param ?market=miami selects Miami', `val=${miamiVal}, href=${miamiHref}`, '/calculator/?market=miami');
     }
 
-    // Verify directory filter updates rendered vendor count
-    const totalCount = await desktopPage.locator('#vendor-grid .vendor-card:not(.featured-slot-card)').count();
+    // Two-tier /advertise/?market=chicago interactive test
+    await desktopPage.goto(`${baseUrl}/advertise/?market=chicago`, { waitUntil: 'networkidle' });
+    const advMarketVal = await desktopPage.locator('#adv-market').inputValue();
+    const featMarketVal = await desktopPage.locator('#feat-market').inputValue();
+    const availText = await desktopPage.locator('#adv-availability').innerText();
+    const heroMonthlyText = await desktopPage.locator('#hero-price').innerText();
+    const catMonthlyText = await desktopPage.locator('#cat-price').innerText();
+
+    if (advMarketVal !== 'chicago' || featMarketVal !== 'chicago') {
+      fail('/advertise/?market=chicago pre-selects chicago', `adv=${advMarketVal}, feat=${featMarketVal}`, '/advertise/?market=chicago');
+    }
+    if (!availText.includes('OPEN (1 of 1)')) {
+      fail('Availability matrix shows OPEN (1 of 1)', availText, '/advertise/ #adv-availability');
+    }
+    if (heroMonthlyText.trim() !== '$199' || catMonthlyText.trim() !== '$149') {
+      fail('Monthly prices are $199 and $149', `hero=${heroMonthlyText}, cat=${catMonthlyText}`, '/advertise/');
+    }
+
+    await desktopPage.locator('[data-billing="annual"]').click();
+    const heroAnnualText = await desktopPage.locator('#hero-price').innerText();
+    const catAnnualText = await desktopPage.locator('#cat-price').innerText();
+    const featBillingVal = await desktopPage.locator('#feat-billing').inputValue();
+    if (heroAnnualText.trim() !== '$1,990' || catAnnualText.trim() !== '$1,490' || featBillingVal !== 'annual') {
+      fail('Annual toggle updates prices to $1,990/$1,490 and form billing', `hero=${heroAnnualText}, cat=${catAnnualText}, billing=${featBillingVal}`, '/advertise/');
+    }
+
+    await desktopPage.locator('#cat-cta').click();
+    const featTierVal = await desktopPage.locator('#feat-tier').inputValue();
+    if (featTierVal !== 'category-featured') {
+      fail('Clicking #cat-cta sets #feat-tier to category-featured', featTierVal, '/advertise/ #feat-tier');
+    }
+
+    // Directory filter test on /los-angeles/ and /las-vegas/
+    await desktopPage.goto(`${baseUrl}/los-angeles/`, { waitUntil: 'networkidle' });
+    const laTotal = await desktopPage.locator('#vendor-grid .vendor-card:not(.featured-slot-card)').count();
     await desktopPage.locator('[data-filter-category="props-scenic"]').click();
-    const propCount = await desktopPage.locator('#vendor-grid .vendor-card:not(.featured-slot-card):not([hidden])').count();
-    if (!(propCount > 0 && propCount < totalCount)) {
-      fail(
-        'Category filter narrows visible vendor cards (0 < filtered < total)',
-        `total=${totalCount}, props-scenic=${propCount}`,
-        '1440x900 / #vendor-grid'
-      );
+    const laProps = await desktopPage.locator('#vendor-grid .vendor-card:not(.featured-slot-card):not([hidden])').count();
+    if (!(laProps > 0 && laProps < laTotal)) {
+      fail('LA category filter narrows cards', `total=${laTotal}, props=${laProps}`, '/los-angeles/');
+    }
+
+    await desktopPage.goto(`${baseUrl}/las-vegas/`, { waitUntil: 'networkidle' });
+    const lvTotal = await desktopPage.locator('#vendor-grid .vendor-card:not(.featured-slot-card)').count();
+    await desktopPage.locator('[data-filter-category="tents"]').click();
+    const lvTents = await desktopPage.locator('#vendor-grid .vendor-card:not(.featured-slot-card):not([hidden])').count();
+    if (!(lvTents > 0 && lvTents < lvTotal)) {
+      fail('Las Vegas category filter narrows cards', `total=${lvTotal}, tents=${lvTents}`, '/las-vegas/');
+    }
+
+    if (desktopErrors.length > 0) {
+      fail('Zero uncaught JS pageerrors on desktop', desktopErrors.join('; '), '1440x900');
     }
 
     await desktopCtx.close();
@@ -598,8 +778,8 @@ async function checkBrowserViewports(htmlFiles) {
 }
 
 async function main() {
-  checkVendorsData();
-  const htmlFiles = checkDistFilesAndHtml();
+  const markets = checkMarketsAndVendors();
+  const htmlFiles = checkDistFilesAndHtml(markets);
   if (!process.env.SKIP_BROWSER_CHECK) {
     await checkBrowserViewports(htmlFiles);
   }
@@ -614,12 +794,14 @@ async function main() {
     process.exit(1);
   }
 
-  console.log(`PASS: All data, SEO, copy, accessibility, and Playwright viewport checks passed (${htmlFiles.length} HTML pages verified).`);
+  console.log(
+    `PASS: All ${markets.length} markets, inventory schema, unique SEO/canonical/JSON-LD, /advertise/ two-tier & welcome noindex, copy, accessibility, redirects, and Playwright viewport checks passed (${htmlFiles.length} HTML pages verified).`
+  );
   process.exit(0);
 }
 
 main().catch((err) => {
-  console.error(`EXPECTED | SAW | LOCATION`);
+  console.error('EXPECTED | SAW | LOCATION');
   console.error(`Clean check execution | Unhandled error: ${err.message} | check.mjs`);
   process.exit(1);
 });

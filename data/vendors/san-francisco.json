@@ -1,0 +1,171 @@
+[
+  {
+    "id": "bright-event-rentals-sf",
+    "name": "Bright Event Rentals (San Francisco Bay Area)",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Brisbane / Peninsula",
+    "address": "145 Park Lane, Brisbane, CA 94005",
+    "phone": "(415) 570-0470",
+    "website": "https://bright.com/",
+    "foundedOrScale": "Peninsula flagship commercial tent warehouse",
+    "capabilities": [
+      "Commercial clearspan and structure tents",
+      "Staging decks, subflooring, and dance floors",
+      "Power distribution and event lighting",
+      "Corporate gala seating and tabletop inventory"
+    ],
+    "notes": "Brisbane yard minutes south of SoMa, Moscone Center, and Pier 27.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "standard-event-rentals-bay-area",
+    "name": "Standard Event Rentals",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Richmond / East Bay",
+    "address": "Richmond, CA (serving greater SF Bay Area)",
+    "phone": "(510) 232-5030",
+    "website": "https://www.standardeventrentals.com/",
+    "foundedOrScale": "Northern California clearspan & subfloor yard",
+    "capabilities": [
+      "Clear-top and frame structure tents",
+      "Leveling subflooring and modular staging",
+      "Market and production tent lighting",
+      "Corporate AV and rigging coordination"
+    ],
+    "notes": "East Bay hub serving San Francisco waterfront piers, Napa, and Silicon Valley.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "event-magic-oakland",
+    "name": "Event Magic",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Oakland / East Bay",
+    "address": "2909 Chapman St, Oakland, CA 94601",
+    "phone": "(510) 434-0406",
+    "website": "https://eventmagic.com/",
+    "foundedOrScale": "Oakland full-service corporate production yard",
+    "capabilities": [
+      "Festival and corporate tenting packages",
+      "Staging decks, risers, and pipe-and-drape",
+      "Event lighting and audio support",
+      "Scenic props and themed activation builds"
+    ],
+    "notes": "Chapman St warehouse in Oakland serving East Bay campuses and downtown SF events.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "gn-event-rental-san-jose",
+    "name": "GN Event Rental",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av"
+    ],
+    "region": "San Jose / South Bay",
+    "address": "1991 Hartog Dr, San Jose, CA 95131",
+    "phone": "(408) 859-4080",
+    "website": "https://gneventrental.com/",
+    "foundedOrScale": "Silicon Valley commercial event rental hub",
+    "capabilities": [
+      "Frame tents and commercial canopies",
+      "Modular staging and event flooring",
+      "Conference setups and seating inventory",
+      "Event lighting packages"
+    ],
+    "notes": "San Jose Hartog Dr facility covering South Bay tech campuses and Peninsula venues.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "stage-lights-and-sound-bay-area",
+    "name": "Stage, Lights and Sound",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "power-climate"
+    ],
+    "region": "East Bay / SF Metro",
+    "address": "Richmond & San Leandro, CA (by appointment)",
+    "phone": "(415) 920-2023",
+    "website": "https://www.stagelightsandsound.com/",
+    "foundedOrScale": "Bay Area technical production & tent yard",
+    "capabilities": [
+      "Aztec and Tentnology commercial structures",
+      "Portable stages, box truss, and rigging",
+      "Pro audio, LED video walls, and lighting",
+      "Towable power generators and distro"
+    ],
+    "notes": "Multi-warehouse East Bay production house handling outdoor festivals and corporate builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "venegeest-south-sf",
+    "name": "Venegeest",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "South San Francisco / Peninsula",
+    "address": "436 N Canal St, South San Francisco, CA 94080",
+    "phone": null,
+    "website": "https://venegeest.com/",
+    "foundedOrScale": "South SF staging, lighting & LED rental house",
+    "capabilities": [
+      "Portable modular staging platforms",
+      "Stage lighting and truss rigging",
+      "Commercial PA sound systems",
+      "LED video wall rentals"
+    ],
+    "notes": "South San Francisco warehouse near SFO and Peninsula corporate event centers.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "bay-area-stage-rental",
+    "name": "Bay Area Stage Rental",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "San Francisco City",
+    "address": "San Francisco, CA",
+    "phone": "(415) 906-0179",
+    "website": "https://bayareastagerental.com/",
+    "foundedOrScale": "SF modular staging & LED production supplier",
+    "capabilities": [
+      "Modular stage decks and aluminum truss",
+      "Intelligent moving lighting packages",
+      "High-refresh LED video walls",
+      "On-site technical production crews"
+    ],
+    "notes": "Serves Downtown San Francisco venues, tech summits, and Bay Area conferences.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

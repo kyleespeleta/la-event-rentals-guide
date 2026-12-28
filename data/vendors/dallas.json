@@ -1,0 +1,168 @@
+[
+  {
+    "id": "bright-event-rentals-dallas",
+    "name": "Bright Event Rentals (Dallas / Fort Worth)",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Grand Prairie / I-30 Corridor",
+    "address": "2250 Lion Country Pkwy, Bldg 2, Ste 160, Grand Prairie, TX 75050",
+    "phone": "(972) 602-3303",
+    "website": "https://www.bright.com/locations/dallas-fort-worth",
+    "foundedOrScale": "Multi-region commercial event & tent warehouse",
+    "capabilities": [
+      "Commercial frame and clearspan structure tents",
+      "Modular staging, decking, and dance floors",
+      "Event lighting and power distribution",
+      "Corporate gala seating and tabletop inventory"
+    ],
+    "notes": "Grand Prairie distribution hub centered between Downtown Dallas and Fort Worth.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "dallas-stage-rentals",
+    "name": "Dallas Stage Rentals",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Carrollton / Addison",
+    "address": "3237 Commander Dr, Suite B, Carrollton, TX 75006",
+    "phone": "(214) 239-3052",
+    "website": "https://dallasstagerentals.com/",
+    "foundedOrScale": "North Dallas staging, truss & rigging yard",
+    "capabilities": [
+      "Portable modular staging and risers",
+      "Trussing, chain motors, and rigging",
+      "Concert audio and PA packages",
+      "Intelligent stage lighting systems"
+    ],
+    "notes": "Carrollton warehouse next to Addison Airport serving DFW corporate and festival builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "big-d-party-rentals",
+    "name": "Big D Party Rentals",
+    "categories": [
+      "tents",
+      "staging",
+      "props-scenic"
+    ],
+    "region": "Carrollton / Addison",
+    "address": "3237 Commander Dr, Carrollton, TX 75006",
+    "phone": "(214) 239-3054",
+    "website": "https://bigdpartyrentals.com/",
+    "foundedOrScale": "DFW engineered clearspan & corporate tent hub",
+    "capabilities": [
+      "Engineered clearspan structure tents",
+      "Elevated event flooring and dance floors",
+      "Tent lighting, liners, and staging",
+      "High-volume corporate gala furniture"
+    ],
+    "notes": "North Dallas clearspan specialist handling corporate campuses, golf events, and galas.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "sandone-productions-dallas",
+    "name": "Sandone Productions",
+    "categories": [
+      "tents",
+      "staging",
+      "props-scenic"
+    ],
+    "region": "Deep Ellum / East Dallas",
+    "address": "403 S Haskell Ave, Dallas, TX 75226",
+    "phone": "(214) 637-6334",
+    "website": "https://sandoneproductions.com/",
+    "foundedOrScale": "Dallas custom structural & clearspan specialist",
+    "capabilities": [
+      "Custom clearspan tent installations",
+      "Architectural structural buildouts and facades",
+      "Flooring, decking, and stage integration",
+      "Corporate and luxury outdoor environments"
+    ],
+    "notes": "East Dallas production yard focused on custom tented environments across Texas.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "prg-dallas",
+    "name": "PRG Gear (Dallas Hub)",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Grand Prairie / I-30 Corridor",
+    "address": "3110 Roy Orr Blvd, Suite 200, Grand Prairie, TX 75050",
+    "phone": "(214) 260-1295",
+    "website": "https://prggear.com/",
+    "foundedOrScale": "Major national production & rigging warehouse",
+    "capabilities": [
+      "Large-scale overhead rigging and truss",
+      "Touring audio, video, and LED wall inventory",
+      "Automated lighting and console packages",
+      "Dedicated staging and crew services"
+    ],
+    "notes": "Regional Grand Prairie warehouse supporting conventions, arenas, and tours.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "dallas-stage-scenery",
+    "name": "Dallas Stage Scenery",
+    "categories": [
+      "staging",
+      "props-scenic"
+    ],
+    "region": "Deep Ellum / East Dallas",
+    "address": "3917 Willow St, Dallas, TX 75226",
+    "phone": "(214) 821-0002",
+    "website": "https://www.dallasstage.com/",
+    "foundedOrScale": "Established Dallas scenic & theatrical shop",
+    "capabilities": [
+      "Custom scenic fabrication and flats",
+      "Theatrical stage backdrops and drapery",
+      "Modular staging decks and risers",
+      "Corporate keynote set rentals"
+    ],
+    "notes": "Willow St fabrication warehouse near Downtown Dallas and Fair Park.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "kelly-rentals-dfw",
+    "name": "Kelly Rentals (DFW)",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Fort Worth",
+    "address": "2748 Ludelle St, Fort Worth, TX 76105",
+    "phone": "(214) 915-2475",
+    "website": "https://kellyrentals.org/",
+    "foundedOrScale": "Fort Worth multi-category event rental yard",
+    "capabilities": [
+      "Commercial tents and canopies",
+      "Modular staging and crowd barricades",
+      "Audio, video, and lighting packages",
+      "DFW-wide commercial delivery"
+    ],
+    "notes": "Fort Worth yard serving Tarrant County and Dallas Metroplex outdoor productions.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

@@ -33,14 +33,14 @@ function htmlResponse(title, message, status = 200, backUrl = '/') {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${esc(title)} | LA Event Staging &amp; Tent Guide</title>
+  <title>${esc(title)} | Event Staging Guide</title>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <main class="section">
     <div class="container" style="max-width:640px;">
       <div class="panel">
-        <p class="eyebrow">LA EVENT STAGING &amp; TENT GUIDE</p>
+        <p class="eyebrow">EVENT STAGING GUIDE</p>
         <h1 style="font-size:1.5rem;">${esc(title)}</h1>
         <p class="hero-sub" style="margin-bottom:18px;">${esc(message)}</p>
         <a class="btn btn-primary" href="${esc(backUrl)}">&larr; Return to Guide</a>
@@ -109,25 +109,38 @@ async function parsePayload(request) {
   return { data };
 }
 
-function buildEmailText(data) {
-  const isFeatured =
+function isFeaturedInquiry(data) {
+  return (
+    data.inquiryType === 'featured-slot' ||
     data.inquiryType === 'featured_slot_199' ||
-    data.form_type === 'featured_warehouse_onboarding';
+    data.form_type === 'featured_warehouse_onboarding'
+  );
+}
+
+function buildEmailText(data) {
+  const isFeatured = isFeaturedInquiry(data);
+  const marketLabel = data.market || 'national';
 
   if (isFeatured) {
+    const tierLabel = data.tier || 'metro-hero';
+    const billingLabel = data.billing_cycle || 'monthly';
     return {
-      subject: `[Featured Slot Inquiry $199/mo] ${data.warehouse_name || 'LA Warehouse'}`,
+      subject: `[Featured Slot | ${marketLabel} | ${tierLabel} (${billingLabel})] ${data.warehouse_name || 'Warehouse'}`,
       body: [
-        'New Featured Warehouse Slot Inquiry ($199/mo)',
-        '---------------------------------------------',
-        `Inquiry Type: ${data.inquiryType || 'featured_slot_199'}`,
+        'New Featured Warehouse Partner Slot Reservation',
+        '-----------------------------------------------',
+        `Inquiry Type: ${data.inquiryType || 'featured-slot'}`,
+        `Target Metro Market: ${marketLabel}`,
+        `Tier: ${tierLabel}`,
+        `Billing Cycle: ${billingLabel}`,
+        `Category Slot: ${data.primary_category || 'N/A'}`,
         `Warehouse / Company: ${data.warehouse_name || 'N/A'}`,
-        `Primary Category: ${data.primary_category || 'N/A'}`,
+        `Warehouse Website URL: ${data.warehouse_url || 'N/A'}`,
         `Contact Email: ${data.contact_email || 'N/A'}`,
         `Submitted At (UTC): ${new Date().toISOString()}`,
       ].join('\n'),
       replyTo: data.contact_email || undefined,
-      backUrl: '/get-featured/',
+      backUrl: '/advertise/',
     };
   }
 
@@ -136,14 +149,15 @@ function buildEmailText(data) {
     : undefined;
 
   return {
-    subject: `[LA Event RFQ] ${data.company || data.name || 'Production Inquiry'} — ${data.event_date || 'Date TBD'}`,
+    subject: `[Event RFQ | ${marketLabel}] ${data.company || data.name || 'Production Inquiry'} — ${data.event_date || 'Date TBD'}`,
     body: [
-      'New LA Event Staging & Tent Guide RFQ',
-      '-------------------------------------',
+      'New Event Staging Guide RFQ',
+      '---------------------------',
+      `Metro Market: ${marketLabel}`,
       `Name: ${data.name || 'N/A'}`,
       `Company / Agency: ${data.company || 'N/A'}`,
       `Event Date: ${data.event_date || 'N/A'}`,
-      `LA Neighborhood / Venue: ${data.venue_location || 'N/A'}`,
+      `Venue / Neighborhood: ${data.venue_location || 'N/A'}`,
       `Contact (Email/Phone): ${data.contact || 'N/A'}`,
       '',
       'Calculated Production Spec:',
@@ -152,7 +166,7 @@ function buildEmailText(data) {
       `Submitted At (UTC): ${new Date().toISOString()}`,
     ].join('\n'),
     replyTo,
-    backUrl: '/#calculator',
+    backUrl: '/calculator/',
   };
 }
 
@@ -197,23 +211,21 @@ export async function onRequestPost(context) {
       : htmlResponse('Submission Received', okMsg, 200);
   }
 
-  const isFeatured =
-    data.inquiryType === 'featured_slot_199' ||
-    data.form_type === 'featured_warehouse_onboarding';
+  const isFeatured = isFeaturedInquiry(data);
 
   if (isFeatured) {
     if (!data.warehouse_name || !data.contact_email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.contact_email)) {
       const msg = 'Warehouse name and a valid contact email are required.';
       return asJson
         ? jsonResponse({ ok: false, error: msg }, 400)
-        : htmlResponse('Missing Required Fields', msg, 400, '/get-featured/');
+        : htmlResponse('Missing Required Fields', msg, 400, '/advertise/');
     }
   } else {
     if (!data.name || !data.contact || !data.spec_summary) {
       const msg = 'Name, contact email or phone, and production spec summary are required.';
       return asJson
         ? jsonResponse({ ok: false, error: msg }, 400)
-        : htmlResponse('Missing Required Fields', msg, 400, '/#calculator');
+        : htmlResponse('Missing Required Fields', msg, 400, '/calculator/');
     }
   }
 
@@ -221,7 +233,7 @@ export async function onRequestPost(context) {
 
   // Primary provider: Resend API (free tier)
   if (env.RESEND_API_KEY && env.NOTIFY_EMAIL) {
-    const fromAddr = env.RESEND_FROM_EMAIL || 'LA Event Staging Guide <onboarding@resend.dev>';
+    const fromAddr = env.RESEND_FROM_EMAIL || 'Event Staging Guide <onboarding@resend.dev>';
     const resendPayload = {
       from: fromAddr,
       to: [env.NOTIFY_EMAIL],
@@ -247,11 +259,11 @@ export async function onRequestPost(context) {
     }
 
     const okMsg = isFeatured
-      ? 'Featured warehouse inquiry received. We will follow up with slot availability and Stripe billing details.'
-      : 'Production spec received. Our dispatch desk will route it to matching Los Angeles County warehouses.';
+      ? 'Featured warehouse slot reservation received. We verify physical warehouse eligibility within 1 business day and send your Stripe checkout link.'
+      : 'Production spec received. Our dispatch desk will route it to matching local warehouses.';
     return asJson
       ? jsonResponse({ ok: true, message: okMsg }, 200)
-      : htmlResponse('Spec Submitted', okMsg, 200, email.backUrl);
+      : htmlResponse('Reservation Received', okMsg, 200, email.backUrl);
   }
 
   // Fallback provider: Web3Forms (free tier)
@@ -265,7 +277,7 @@ export async function onRequestPost(context) {
       body: JSON.stringify({
         access_key: env.WEB3FORMS_ACCESS_KEY,
         subject: email.subject,
-        from_name: 'LA Event Staging & Tent Guide',
+        from_name: 'Event Staging Guide',
         message: email.body,
         ...(email.replyTo ? { replyto: email.replyTo } : {}),
       }),
@@ -279,11 +291,11 @@ export async function onRequestPost(context) {
     }
 
     const okMsg = isFeatured
-      ? 'Featured warehouse inquiry received. We will follow up with slot availability and Stripe billing details.'
-      : 'Production spec received. Our dispatch desk will route it to matching Los Angeles County warehouses.';
+      ? 'Featured warehouse slot reservation received. We verify physical warehouse eligibility within 1 business day and send your Stripe checkout link.'
+      : 'Production spec received. Our dispatch desk will route it to matching local warehouses.';
     return asJson
       ? jsonResponse({ ok: true, message: okMsg }, 200)
-      : htmlResponse('Spec Submitted', okMsg, 200, email.backUrl);
+      : htmlResponse('Reservation Received', okMsg, 200, email.backUrl);
   }
 
   const unconfiguredMsg =

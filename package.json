@@ -10,6 +10,6 @@
     "verify:vendors": "node scripts/verify-vendors.mjs"
   },
   "devDependencies": {
-    "playwright": "^1.52.0"
+    "playwright": "1.52.0"
   }
 }

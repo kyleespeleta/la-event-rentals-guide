@@ -1,0 +1,144 @@
+[
+  {
+    "id": "bright-event-rentals-sd",
+    "name": "Bright Event Rentals (San Diego)",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Miramar / Consolidated Way",
+    "address": "7069 Consolidated Way, San Diego, CA 92121",
+    "phone": "(858) 496-9700",
+    "website": "https://www.bright.com/locations/san-diego",
+    "foundedOrScale": "San Diego Miramar commercial tent hub",
+    "capabilities": [
+      "Clearspan and commercial structure tents",
+      "Modular staging, decking, and dance floors",
+      "Perimeter and bistro tent lighting",
+      "Corporate gala and bayfront event inventory"
+    ],
+    "notes": "Miramar warehouse serving San Diego Convention Center, Gaslamp, and Coronado resorts.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "raphaels-party-rentals-sd",
+    "name": "Raphael's Party Rentals",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "power-climate"
+    ],
+    "region": "Miramar / Miramar Rd",
+    "address": "8606 Miramar Rd, San Diego, CA 92126",
+    "phone": "(858) 689-7368",
+    "website": "https://raphaels.com/",
+    "foundedOrScale": "Established San Diego Miramar rental yard",
+    "capabilities": [
+      "Commercial tents and CSFM-certified canopies",
+      "Stage risers and modular dance floors",
+      "Event lighting and portable power distro",
+      "Large-volume corporate seating and tabletop"
+    ],
+    "notes": "High-capacity Miramar Rd showroom and warehouse serving San Diego County.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "gse-audio-visual-sd",
+    "name": "GSE Audio Visual (San Diego)",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Sorrento Valley",
+    "address": "11494 Sorrento Valley Rd, San Diego, CA 92121",
+    "phone": "(888) 573-6847",
+    "website": "https://gseav.com/",
+    "foundedOrScale": "National trade-show AV & lighting branch",
+    "capabilities": [
+      "LED video walls and high-brightness displays",
+      "Truss, rigging, and stage lighting rigs",
+      "Corporate conference staging and audio",
+      "San Diego Convention Center show support"
+    ],
+    "notes": "Sorrento Valley branch serving Gaslamp conventions, hotels, and corporate keynotes.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "cti-audiovisual-sd",
+    "name": "CTI Audiovisual (San Diego)",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Sorrento Valley / Pacific Heights",
+    "address": "9883 Pacific Heights Blvd, Ste B, San Diego, CA 92121",
+    "phone": "(619) 730-0209",
+    "website": "https://www.cti.com/",
+    "foundedOrScale": "Corporate AV rental & staging integration office",
+    "capabilities": [
+      "Corporate event AV equipment rentals",
+      "Production staging and presentation rigs",
+      "Conferencing audio and video walls",
+      "On-site technical engineering crews"
+    ],
+    "notes": "Pacific Heights Blvd facility serving San Diego corporate campuses and hotels.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "all-pro-audio-visual-sd",
+    "name": "All Pro Audio Visual",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "San Diego Metro",
+    "address": "San Diego, CA",
+    "phone": null,
+    "website": "https://allproaudiovisual.com/",
+    "foundedOrScale": "Full-service San Diego AV & rigging house",
+    "capabilities": [
+      "Line-array audio and wireless PA systems",
+      "Theatrical stage lighting and moving heads",
+      "Box truss, rigging, and LED video walls",
+      "Turnkey corporate and gala production"
+    ],
+    "notes": "Dispatches AV, truss, and lighting rigs across Downtown San Diego and North County.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "brilliant-event-lighting-sd",
+    "name": "Brilliant Event Lighting",
+    "categories": [
+      "lighting-av",
+      "staging"
+    ],
+    "region": "San Diego Metro",
+    "address": "San Diego, CA",
+    "phone": null,
+    "website": "https://www.brillianteventlighting.com/",
+    "foundedOrScale": "San Diego event lighting & rigging provider",
+    "capabilities": [
+      "Theatrical stage and event lighting packages",
+      "Truss, rigging, and bistro string runs",
+      "Corporate keynote and gala illumination",
+      "Battery uplighting and DMX programming"
+    ],
+    "notes": "Serves San Diego waterfront venues, hotel ballrooms, and outdoor tented buyouts.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

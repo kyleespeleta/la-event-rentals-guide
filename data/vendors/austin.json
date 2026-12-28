@@ -1,0 +1,171 @@
+[
+  {
+    "id": "bright-event-rentals-austin",
+    "name": "Bright Event Rentals (Austin)",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "Southeast Austin / Smith School",
+    "address": "4101 Smith School Rd, Austin, TX 78744",
+    "phone": "(512) 821-1994",
+    "website": "https://www.bright.com/locations/austin",
+    "foundedOrScale": "Major Central Texas structure & tent hub",
+    "capabilities": [
+      "Large clearspan and engineered hybrid tents",
+      "Staging decks and elevated dance floors",
+      "Bistro, chandelier, and perimeter lighting",
+      "High-volume corporate gala furnishings"
+    ],
+    "notes": "Southeast Austin warehouse near AUS Airport and Circuit of the Americas.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "ld-systems-austin",
+    "name": "LD Systems (Austin)",
+    "categories": [
+      "staging",
+      "lighting-av",
+      "power-climate"
+    ],
+    "region": "Southeast Austin / Pleasant Valley",
+    "address": "4500 S Pleasant Valley Rd, Bldg 3, Ste 300, Austin, TX 78744",
+    "phone": "(512) 440-7045",
+    "website": "https://ldsystems.com/",
+    "foundedOrScale": "Full-scale Texas AV, rigging & generator warehouse",
+    "capabilities": [
+      "Rigging, truss, and concert staging systems",
+      "Line-array audio, lighting, and LED walls",
+      "Towable generators and power distribution",
+      "Corporate and festival technical production"
+    ],
+    "notes": "South Austin production hub supporting major tech summits, festivals, and arena tours.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "premiere-events-austin",
+    "name": "Premiere Events",
+    "categories": [
+      "tents",
+      "staging",
+      "props-scenic"
+    ],
+    "region": "North Austin / Metric Blvd",
+    "address": "11002 Metric Blvd, Suite B, Austin, TX 78758",
+    "phone": "(512) 870-8552",
+    "website": "https://premiereeventsonline.com/",
+    "foundedOrScale": "North & South Austin showrooms",
+    "capabilities": [
+      "Clear-top and commercial structure tents",
+      "Custom staging decks and dance floors",
+      "Tent lighting and drapery packages",
+      "Central Texas corporate event furnishings"
+    ],
+    "notes": "Dual-branch Austin operator covering Downtown, Domain, and Hill Country venues.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "star-of-texas-tents-events",
+    "name": "Star of Texas Tents and Events",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av"
+    ],
+    "region": "East Austin / FM 969",
+    "address": "7803 FM 969, Austin, TX 78724",
+    "phone": "(512) 926-8368",
+    "website": "https://startexasevents.com/",
+    "foundedOrScale": "Austin corporate festival & structure yard",
+    "capabilities": [
+      "Engineered tents and large festival structures",
+      "Staging decks and outdoor bleachers",
+      "Perimeter and tent event lighting",
+      "High-capacity corporate event logistics"
+    ],
+    "notes": "East Austin yard near SH-130 serving COTA, downtown festivals, and campus builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "whim-event-rentals-austin",
+    "name": "Whim Event Rentals",
+    "categories": [
+      "tents",
+      "staging",
+      "props-scenic"
+    ],
+    "region": "Central Austin / Dripping Springs",
+    "address": "1804 W 35th St, Austin, TX 78703",
+    "phone": "(512) 858-9446",
+    "website": "https://www.whimhospitality.com/",
+    "foundedOrScale": "Austin & Hill Country tent/design house",
+    "capabilities": [
+      "Clear-top, sailcloth, and frame tents",
+      "Staging and raised event flooring",
+      "Tent lighting and specialty furnishings",
+      "Large-scale Hill Country logistics"
+    ],
+    "notes": "Serves Downtown Austin corporate buyouts and Hill Country ranch/estate properties.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "lux-event-rentals-austin",
+    "name": "LUX Event Rentals",
+    "categories": [
+      "tents",
+      "staging",
+      "lighting-av",
+      "props-scenic"
+    ],
+    "region": "West Austin / RR 2222",
+    "address": "11401 Ranch Road 2222, Austin, TX 78730",
+    "phone": "(512) 551-2186",
+    "website": "https://www.luxeventrentals.net/",
+    "foundedOrScale": "West Austin corporate & activation rental house",
+    "capabilities": [
+      "Commercial tents and dance floors",
+      "Staging, pipe-and-drape, and lounge builds",
+      "Audio, video, and event lighting",
+      "Corporate activation rental packages"
+    ],
+    "notes": "Covers Northwest Austin, Lakeway, and Downtown corporate event venues.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "kelly-rentals-austin",
+    "name": "Kelly Rentals (Austin)",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "North Austin / MoPac",
+    "address": "14205 N Mopac Expy, Austin, TX 78728",
+    "phone": "(512) 856-9558",
+    "website": "https://kellyrentalsatx.com/",
+    "foundedOrScale": "Austin production staging & truss supplier",
+    "capabilities": [
+      "Modular staging and aluminum trussing",
+      "Audio systems and event lighting",
+      "Crowd control barricades and site gear",
+      "Greater Austin festival logistics"
+    ],
+    "notes": "North Austin dispatch covering Downtown tech activations and suburban campuses.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]

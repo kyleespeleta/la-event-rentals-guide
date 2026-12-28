@@ -1,0 +1,187 @@
+[
+  {
+    "id": "spectrum-production-services-lv",
+    "name": "Spectrum Production Services",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Arville / Industrial Rd",
+    "address": "8050 Arville St #111, Las Vegas, NV 89139",
+    "phone": "(702) 451-5555",
+    "website": "https://www.spectrumproductionservices.com/",
+    "foundedOrScale": "Las Vegas staging, scaffold & rigging warehouse",
+    "capabilities": [
+      "Heavy-duty modular staging and festival decks",
+      "Entertainment scaffolding and roof systems",
+      "Box truss structures and rigging hardware",
+      "Corporate and concert load-in crews"
+    ],
+    "notes": "Arville corridor warehouse serving Las Vegas Strip venues, festivals, and outdoor builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "choura-las-vegas",
+    "name": "Choura (Las Vegas)",
+    "categories": [
+      "tents",
+      "staging",
+      "props-scenic"
+    ],
+    "region": "North Las Vegas / N Pecos",
+    "address": "4168 N Pecos Rd, Las Vegas, NV 89115",
+    "phone": "(310) 320-6200",
+    "website": "https://www.choura.co/",
+    "foundedOrScale": "Regional large-span structure & build operator",
+    "capabilities": [
+      "Engineered clearspan tents and temporary pavilions",
+      "Temporary warehouse structures for activations",
+      "Decking, elevated flooring, and staging",
+      "Large-scale outdoor site production"
+    ],
+    "notes": "North Las Vegas Pecos Rd yard handling multi-day brand activations and clearspan builds.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "smartstage-las-vegas",
+    "name": "Smartstage",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Las Vegas Metro",
+    "address": "Las Vegas, NV (local inventory & national hub)",
+    "phone": "(702) 880-0011",
+    "website": "https://www.smartstage.com/",
+    "foundedOrScale": "Trade show & convention staging specialist",
+    "capabilities": [
+      "Modular staging decks and general-session risers",
+      "Revolving stages and custom turntables",
+      "ADA access ramps and stage railings",
+      "Truss support products for exhibits and activations"
+    ],
+    "notes": "Supplies Las Vegas convention halls and trade-show floors with modular decks and turntables.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "expert-staging-productions-lv",
+    "name": "Expert Staging Productions",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "Las Vegas Metro",
+    "address": "Las Vegas, NV (local fabrication & W-2 crew)",
+    "phone": "(702) 483-9250",
+    "website": "https://expertstagingproductions.com/",
+    "foundedOrScale": "Local Las Vegas W-2 crew & staging shop",
+    "capabilities": [
+      "Concert stages and keynote platforms",
+      "Runway and catwalk stage builds",
+      "General-session risers and fascia",
+      "Structural rigging support for Strip venues"
+    ],
+    "notes": "Services Las Vegas Convention Center and Strip resort ballrooms with in-house crews.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "events-unlimited-lv",
+    "name": "Events Unlimited",
+    "categories": [
+      "tents",
+      "staging"
+    ],
+    "region": "West of Strip / Lindell",
+    "address": "3651 Lindell Rd Suite D144, Las Vegas, NV 89103",
+    "phone": "(702) 701-5696",
+    "website": "https://www.eventsunlimited.com/",
+    "foundedOrScale": "Clearspan & temporary structure supplier",
+    "capabilities": [
+      "Clearspan temporary structures and roll-up doors",
+      "Festival and corporate event tents",
+      "Vehicle-access activation pavilions",
+      "Outdoor event infrastructure coordination"
+    ],
+    "notes": "West-of-Strip office coordinating clearspan builds across Clark County lots.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "jr-lighting-grip-lv",
+    "name": "JR Lighting & Grip",
+    "categories": [
+      "lighting-av",
+      "power-climate"
+    ],
+    "region": "Edmond / SW Industrial",
+    "address": "5636 S Edmond St, Las Vegas, NV 89118",
+    "phone": "(702) 649-5555",
+    "website": "https://jrlighting.com/",
+    "foundedOrScale": "Production lighting, grip & generator house",
+    "capabilities": [
+      "Movie-quiet towable production generators",
+      "Production lighting and grip equipment packages",
+      "Pre-loaded lighting/grip truck rentals",
+      "Temporary power distribution cabling"
+    ],
+    "notes": "SW Las Vegas Edmond St facility supporting corporate activations and film crews.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "smartsource-av-las-vegas",
+    "name": "SmartSource Computer & AV Rentals",
+    "categories": [
+      "staging",
+      "lighting-av"
+    ],
+    "region": "SW Las Vegas / Jones Blvd",
+    "address": "6425 S Jones Blvd, Suite 103, Las Vegas, NV 89118",
+    "phone": "(702) 791-2500",
+    "website": "https://www.thesmartsource.com/",
+    "foundedOrScale": "National event technology & trade-show AV branch",
+    "capabilities": [
+      "LED video walls and trade-show displays",
+      "Modular staging decks and truss rigging",
+      "Stage lighting and conference audio systems",
+      "Technical show staffing across Strip venues"
+    ],
+    "notes": "Jones Blvd warehouse supporting Las Vegas trade shows, conventions, and corporate keynotes.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  },
+  {
+    "id": "extreme-lighting-grip-lv",
+    "name": "Extreme Lighting & Grip",
+    "categories": [
+      "lighting-av",
+      "power-climate"
+    ],
+    "region": "Sunset / Airport Industrial",
+    "address": "7170 Placid St, Las Vegas, NV 89119",
+    "phone": "(702) 631-6546",
+    "website": "https://www.extremelightingandgrip.com/",
+    "foundedOrScale": "Las Vegas lighting, grip & generator rental house",
+    "capabilities": [
+      "Quiet towable generators and power distro",
+      "Commercial and motion-picture lighting packages",
+      "Grip rigging hardware and expendables",
+      "Loading-dock will-call and delivery"
+    ],
+    "notes": "Placid St facility near Harry Reid International Airport for rapid Strip dispatch.",
+    "featured": false,
+    "lastChecked": "2026-12-27",
+    "httpStatus": 200
+  }
+]
