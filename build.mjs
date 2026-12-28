@@ -903,10 +903,95 @@ function buildCalculatorPage(markets, vendorsByMarket, totalVendors, latestCheck
         </div>
       </div>
     </section>
+
+    <section class="section" id="sizing-reference">
+      <div class="container">
+        <div class="section-header">
+          <h2 style="margin: 0;">Commercial Clearspan Tent, Stage &amp; Generator Quick-Reference</h2>
+          <span class="section-meta">PLANNING BASELINES</span>
+        </div>
+        <div class="table-wrap" style="margin-bottom: 14px;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Guest Count</th>
+                <th>Seated Dining Sq Ft</th>
+                <th>Typical Clearspan Size</th>
+                <th>Modular Stage Size</th>
+                <th>Whisper Generator</th>
+                <th>Fire Permit Trigger</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>100 guests</strong></td><td>1,200–1,500 sq ft</td><td>30' &times; 50' / 40' &times; 40'</td><td>12' &times; 16' (192 sq ft)</td><td>25–45 kVA</td><td>Likely required (&gt;400/700 sq ft)</td></tr>
+              <tr><td><strong>250 guests</strong></td><td>3,000–3,750 sq ft</td><td>40' &times; 100' / 50' &times; 80'</td><td>16' &times; 24' (384 sq ft)</td><td>70–100 kVA</td><td>Permit + NFPA 701 cert</td></tr>
+              <tr><td><strong>500 guests</strong></td><td>6,000–7,500 sq ft</td><td>60' &times; 120' / 66' &times; 115'</td><td>20' &times; 32' (640 sq ft)</td><td>150–200 kVA</td><td>Permit + stamped drawings</td></tr>
+              <tr><td><strong>1,000 guests</strong></td><td>12,000–15,000 sq ft</td><td>80' &times; 180' / 100' &times; 150'</td><td>24' &times; 40' (960 sq ft)</td><td>250–350 kVA</td><td>PE drawings + AHJ inspection</td></tr>
+              <tr><td><strong>1,500 guests</strong></td><td>18,000–22,500 sq ft</td><td>100' &times; 210' / 130' &times; 175'</td><td>32' &times; 48' (1,536 sq ft)</td><td>400–500 kVA</td><td>PE drawings + exit plan</td></tr>
+              <tr><td><strong>2,500 guests</strong></td><td>30,000–37,500 sq ft</td><td>130' &times; 260' / Multi-bay</td><td>40' &times; 60' (2,400 sq ft)</td><td>2 &times; 350–500 kVA</td><td>Multi-department review</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="vendor-notes">Note: Baselines allow 12–15 sq ft per seated dining guest plus circulation; cocktail receptions typically use 6–8 sq ft per guest. Always verify final footprints, ballast weight per leg, HVAC tonnage, and permitting with your local fire marshal (AHJ) and licensed tent engineer.</p>
+      </div>
+    </section>
+
+    <section class="section" id="calc-faq" aria-labelledby="calc-faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="calc-faq-heading" style="margin: 0;">Event Tent, Stage &amp; Power Sizing FAQs</h2>
+          <span class="section-meta">FIELD GUIDANCE</span>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>How many square feet per guest do I need for a tented corporate event?</h3>
+            <p>Plan 12–15 sq ft per guest for seated round-table dining, 6–8 sq ft for standing cocktail receptions, and 10–12 sq ft for theater seating—then add extra square footage for stages, bars, buffet lines, AV control (FOH), and ADA egress aisles.</p>
+          </article>
+          <article class="faq-item">
+            <h3>When does a commercial tent require a fire marshal permit?</h3>
+            <p>Under the International Fire Code (IFC), most US cities trigger permits at 400 sq ft for enclosed tents (with sidewalls) and 700 sq ft for open canopies. Some jurisdictions (such as LAFD, FDNY, and South Florida HVHZ) apply stricter wind-load or stamped engineering rules.</p>
+          </article>
+          <article class="faq-item">
+            <h3>How much ballast do you need when staking into asphalt is prohibited?</h3>
+            <p>Concrete jersey barriers, water barrels, or engineered block ballast depend on tent clearspan width, eave height, sidewalls, and local wind-speed ratings. Large clearspans routinely require 1,000–5,000+ lbs per leg—always follow the tent manufacturer&rsquo;s PE-stamped ballast chart.</p>
+          </article>
+          <article class="faq-item">
+            <h3>What size whisper generator runs tent lighting, audio, catering, and HVAC?</h3>
+            <p>A 25–45 kVA towable quiet generator covers small LED lighting and basic PA, while 150–350+ kVA units are typical once catering ovens, concert-grade audio/video, and package HVAC chillers are added. Balance loads across phases and confirm 4/0 Cam-Lok feeder distance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
   `;
 
   const jsonLdBlocks = [
     breadcrumbJsonLd(breadcrumbs),
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'How many square feet per guest do I need for a tented corporate event?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Plan 12–15 sq ft per guest for seated round-table dining, 6–8 sq ft for standing cocktail receptions, and 10–12 sq ft for theater seating—then add extra square footage for stages, bars, buffet lines, AV control (FOH), and ADA egress aisles.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'When does a commercial tent require a fire marshal permit?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Under the International Fire Code (IFC), most US cities trigger permits at 400 sq ft for enclosed tents (with sidewalls) and 700 sq ft for open canopies. Some jurisdictions (such as LAFD, FDNY, and South Florida HVHZ) apply stricter wind-load or stamped engineering rules.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'How much ballast do you need when staking into asphalt is prohibited?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Concrete jersey barriers, water barrels, or engineered block ballast depend on tent clearspan width, eave height, sidewalls, and local wind-speed ratings. Large clearspans routinely require 1,000–5,000+ lbs per leg—always follow the tent manufacturer\'s PE-stamped ballast chart.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'What size whisper generator runs tent lighting, audio, catering, and HVAC?',
+          acceptedAnswer: { '@type': 'Answer', text: 'A 25–45 kVA towable quiet generator covers small LED lighting and basic PA, while 150–350+ kVA units are typical once catering ovens, concert-grade audio/video, and package HVAC chillers are added. Balance loads across phases and confirm 4/0 Cam-Lok feeder distance.' },
+        },
+      ],
+    },
     {
       '@context': 'https://schema.org',
       '@type': 'WebApplication',
@@ -1681,7 +1766,7 @@ function buildAdvertisePage(markets, totalVendors, latestCheck) {
             <article class="step-card">
               <div class="step-num">STEP 01</div>
               <h3>Reserve Your Metro Slot</h3>
-              <p class="vendor-notes">Select your metro, tier, and billing cycle. Submit your yard details via the fast-track reservation form below (or complete Stripe checkout when live).</p>
+              <p class="vendor-notes">Select your metro, tier, and billing cycle, then click Reserve above for instant Stripe checkout&mdash;or use the form below for invoicing or LA pilot questions.</p>
             </article>
             <article class="step-card">
               <div class="step-num">STEP 02</div>
@@ -1699,7 +1784,7 @@ function buildAdvertisePage(markets, totalVendors, latestCheck) {
         <div class="panel" id="reserve" style="margin-bottom: 28px;">
           <h2>Fast-Track Slot Reservation</h2>
           <p class="notice-box neutral" style="margin-bottom: 14px;"><strong>Founding Los Angeles Warehouse Pilot:</strong> Los Angeles commercial rental yards can request a free 60-day lead trial before paying anything&mdash;just note &ldquo;LA 60-day pilot&rdquo; with your warehouse name below.</p>
-          <p class="vendor-notes" style="margin-bottom: 16px;">Lock your preferred metro and tier below. We verify physical warehouse eligibility within 1 business day and send your flat-rate Stripe checkout link—zero obligation before approval.</p>
+          <p class="vendor-notes" style="margin-bottom: 16px;">Prefer to confirm warehouse eligibility, request an invoice, or ask about a founding LA pilot before checking out via Stripe above? Submit your yard details below&mdash;zero obligation.</p>
           <form action="${escapeHtml(SITE_CONFIG.RFQ_FORM_ENDPOINT)}" method="POST" class="rfq-grid" data-rfq-form="true">
             ${SITE_CONFIG.WEB3FORMS_ACCESS_KEY ? `<input type="hidden" name="access_key" value="${escapeHtml(SITE_CONFIG.WEB3FORMS_ACCESS_KEY)}">
             <input type="hidden" name="from_name" value="${escapeHtml(SITE_CONFIG.siteName)}">
