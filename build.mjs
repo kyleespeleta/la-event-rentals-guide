@@ -1946,7 +1946,7 @@ function buildAboutPage(markets, totalVendors, latestCheck) {
   ];
 
   return renderPageShell({
-    metaTitle: `About | ${SITE_CONFIG.siteName}`,
+    metaTitle: `About & Link-Check Policy | ${SITE_CONFIG.siteName}`,
     metaDescription: `About ${SITE_CONFIG.siteName}: an independent Los Angeles-built event staging and tent warehouse index explaining monthly HTTP link checks and editorial policy.`,
     canonicalPath: '/about/',
     activePath: '/about/',
@@ -2024,7 +2024,7 @@ function buildContactPage(markets, totalVendors, latestCheck) {
   ];
 
   return renderPageShell({
-    metaTitle: `Contact | ${SITE_CONFIG.siteName}`,
+    metaTitle: `Contact Editorial Desk | ${SITE_CONFIG.siteName}`,
     metaDescription: `Contact ${SITE_CONFIG.siteName} to fix a listing URL, request removal, ask a directory question, or join the free 60-day Los Angeles pilot.`,
     canonicalPath: '/contact/',
     activePath: '/contact/',
