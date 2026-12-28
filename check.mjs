@@ -735,6 +735,15 @@ async function checkBrowserViewports(htmlFiles) {
       fail('Monthly prices are $199 and $149', `hero=${heroMonthlyText}, cat=${catMonthlyText}`, '/advertise/');
     }
 
+    const heroMonthlyHref = await desktopPage.locator('#hero-cta').getAttribute('href');
+    const catMonthlyHref = await desktopPage.locator('#cat-cta').getAttribute('href');
+    if (!heroMonthlyHref?.startsWith('https://buy.stripe.com/dRm7sNgjhckjbZf2iWbEA08?client_reference_id=')) {
+      fail('Monthly #hero-cta points to live Stripe Hero Monthly link', heroMonthlyHref, '/advertise/ #hero-cta');
+    }
+    if (!catMonthlyHref?.startsWith('https://buy.stripe.com/dRm8wRgjhbgf4wNe1EbEA0a?client_reference_id=')) {
+      fail('Monthly #cat-cta points to live Stripe Cat Monthly link', catMonthlyHref, '/advertise/ #cat-cta');
+    }
+
     await desktopPage.locator('[data-billing="annual"]').click();
     const heroAnnualText = await desktopPage.locator('#hero-price').innerText();
     const catAnnualText = await desktopPage.locator('#cat-price').innerText();
@@ -743,10 +752,13 @@ async function checkBrowserViewports(htmlFiles) {
       fail('Annual toggle updates prices to $1,990/$1,490 and form billing', `hero=${heroAnnualText}, cat=${catAnnualText}, billing=${featBillingVal}`, '/advertise/');
     }
 
-    await desktopPage.locator('#cat-cta').click();
-    const featTierVal = await desktopPage.locator('#feat-tier').inputValue();
-    if (featTierVal !== 'category-featured') {
-      fail('Clicking #cat-cta sets #feat-tier to category-featured', featTierVal, '/advertise/ #feat-tier');
+    const heroAnnualHref = await desktopPage.locator('#hero-cta').getAttribute('href');
+    const catAnnualHref = await desktopPage.locator('#cat-cta').getAttribute('href');
+    if (!heroAnnualHref?.startsWith('https://buy.stripe.com/3cIcN7eb90BBfbraPsbEA0k?client_reference_id=')) {
+      fail('Annual #hero-cta points to live Stripe Hero Annual link', heroAnnualHref, '/advertise/ #hero-cta');
+    }
+    if (!catAnnualHref?.startsWith('https://buy.stripe.com/14A3cx8QP5VV2oF8HkbEA0b?client_reference_id=')) {
+      fail('Annual #cat-cta points to live Stripe Cat Annual link', catAnnualHref, '/advertise/ #cat-cta');
     }
 
     // Directory filter test on /los-angeles/ and /las-vegas/
