@@ -37,8 +37,14 @@ export const ADVERTISING_CONFIG = {
       monthlyPrice: 199,
       annualPrice: 1990,
       annualSavings: 398,
-      stripeMonthlyUrl: (process.env.STRIPE_HERO_MONTHLY || '').trim(),
-      stripeAnnualUrl: (process.env.STRIPE_HERO_ANNUAL || '').trim(),
+      stripeMonthlyUrl: (
+        process.env.STRIPE_HERO_MONTHLY ||
+        'https://buy.stripe.com/dRm7sNgjhckjbZf2iWbEA08'
+      ).trim(),
+      stripeAnnualUrl: (
+        process.env.STRIPE_HERO_ANNUAL ||
+        'https://buy.stripe.com/3cIcN7eb90BBfbraPsbEA0k'
+      ).trim(),
     },
     category: {
       id: 'category-featured',
@@ -46,8 +52,14 @@ export const ADVERTISING_CONFIG = {
       monthlyPrice: 149,
       annualPrice: 1490,
       annualSavings: 298,
-      stripeMonthlyUrl: (process.env.STRIPE_CAT_MONTHLY || '').trim(),
-      stripeAnnualUrl: (process.env.STRIPE_CAT_ANNUAL || '').trim(),
+      stripeMonthlyUrl: (
+        process.env.STRIPE_CAT_MONTHLY ||
+        'https://buy.stripe.com/dRm8wRgjhbgf4wNe1EbEA0a'
+      ).trim(),
+      stripeAnnualUrl: (
+        process.env.STRIPE_CAT_ANNUAL ||
+        'https://buy.stripe.com/14A3cx8QP5VV2oF8HkbEA0b'
+      ).trim(),
     },
   },
   fallbackFormAnchor: '#reserve',
